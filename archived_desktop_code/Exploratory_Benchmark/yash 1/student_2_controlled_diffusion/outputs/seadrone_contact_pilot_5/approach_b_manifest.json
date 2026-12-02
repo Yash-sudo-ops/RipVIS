@@ -1,0 +1,165 @@
+{
+  "method_note": "No diffusion: real person preserved; stronger narrow water-contact harmonization",
+  "samples": [
+    {
+      "sample_id": 0,
+      "approach": "B_reference_preserving_contact_harmonization",
+      "diffusion_used": false,
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/images/approach_b_sea_00000.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/labels/approach_b_sea_00000.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/previews/approach_b_sea_00000_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00000_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00000_contact.png",
+      "bbox_xywh": [
+        772,
+        245,
+        134,
+        115
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21953_4468.png",
+      "source_sequence": "DJI_0057.MP4",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_19_frames/frame_0000.jpg",
+      "placement_xy": [
+        838,
+        302
+      ],
+      "target_extent_px": 145,
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.6698,
+        "zoom_person_confidence": 0.6937,
+        "full_frame_person_confidence": 0.6402,
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 1,
+      "approach": "B_reference_preserving_contact_harmonization",
+      "diffusion_used": false,
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/images/approach_b_sea_00001.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/labels/approach_b_sea_00001.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/previews/approach_b_sea_00001_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00001_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00001_contact.png",
+      "bbox_xywh": [
+        239,
+        285,
+        144,
+        90
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21934_4463.png",
+      "source_sequence": "DJI_0057.MP4",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        310,
+        329
+      ],
+      "target_extent_px": 155,
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.8302,
+        "zoom_person_confidence": 0.8616,
+        "full_frame_person_confidence": 0.0599,
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 2,
+      "approach": "B_reference_preserving_contact_harmonization",
+      "diffusion_used": false,
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/images/approach_b_sea_00002.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/labels/approach_b_sea_00002.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/previews/approach_b_sea_00002_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00002_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00002_contact.png",
+      "bbox_xywh": [
+        253,
+        279,
+        139,
+        74
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21998_4478.png",
+      "source_sequence": "DJI_0057.MP4",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        322,
+        315
+      ],
+      "target_extent_px": 150,
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.7193,
+        "zoom_person_confidence": 0.1239,
+        "full_frame_person_confidence": 0.1319,
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 3,
+      "approach": "B_reference_preserving_contact_harmonization",
+      "diffusion_used": false,
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/images/approach_b_sea_00003.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/labels/approach_b_sea_00003.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/previews/approach_b_sea_00003_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00003_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00003_contact.png",
+      "bbox_xywh": [
+        257,
+        302,
+        152,
+        61
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_22011_4480.png",
+      "source_sequence": "DJI_0057.MP4",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        332,
+        332
+      ],
+      "target_extent_px": 165,
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.8833,
+        "zoom_person_confidence": 0.0,
+        "full_frame_person_confidence": 0.0,
+        "passed": false
+      }
+    },
+    {
+      "sample_id": 4,
+      "approach": "B_reference_preserving_contact_harmonization",
+      "diffusion_used": false,
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/images/approach_b_sea_00004.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/labels/approach_b_sea_00004.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/previews/approach_b_sea_00004_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00004_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_2_controlled_diffusion/outputs/seadrone_contact_pilot_5/mask_reviews/approach_b_sea_00004_contact.png",
+      "bbox_xywh": [
+        227,
+        250,
+        89,
+        124
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21933_4463.png",
+      "source_sequence": "DJI_0057.MP4",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0010.jpg",
+      "placement_xy": [
+        271,
+        311
+      ],
+      "target_extent_px": 135,
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.6042,
+        "zoom_person_confidence": 0.7817,
+        "full_frame_person_confidence": 0.0738,
+        "passed": true
+      }
+    }
+  ]
+}

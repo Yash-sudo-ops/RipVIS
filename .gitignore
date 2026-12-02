@@ -15,8 +15,8 @@ venv/
 /Saved_Chat_History/
 
 # Data, videos, and large archives
-data/
-datasets/
+/data/
+/datasets/
 *.tar
 *.tar.gz
 *.zip
@@ -33,9 +33,9 @@ datasets/
 *.ckpt
 *.safetensors
 *.onnx
-checkpoints/
-weights/
-runs/
-outputs/
-logs/
-wandb/
+/checkpoints/
+/weights/
+/runs/
+/outputs/
+/logs/
+/wandb/

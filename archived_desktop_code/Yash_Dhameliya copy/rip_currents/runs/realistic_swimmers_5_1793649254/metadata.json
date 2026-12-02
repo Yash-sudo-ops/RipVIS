@@ -1,0 +1,155 @@
+{
+  "dataset_name": "Realistic Submerged Swimmer Benchmark (RipVIS Open Ocean)",
+  "pipeline_description": "Authentic photographic human swimmer subjects seamlessly composited into RipVIS open ocean plates. Head/torso crisply lit in sunlight outside water; limbs submerged with Beer-Lambert optical depth attenuation.",
+  "total_samples": 5,
+  "classes": [
+    "swimmer_in_water"
+  ],
+  "samples": [
+    {
+      "candidate_id": 0,
+      "image": "candidate_00.jpg",
+      "label": "candidate_00.txt",
+      "preview": "preview_candidate_00.jpg",
+      "zoom_crop": "zoom_candidate_00.jpg",
+      "subject_crop": "crop_71686_10358.png",
+      "subject_description": "Freestyle crawl (male swimmer, bare torso, flutter kick)",
+      "ripvis_background": "video_106_frames_frame_0012.jpg",
+      "center_xy": [
+        264,
+        809
+      ],
+      "bbox_px": [
+        209,
+        782,
+        319,
+        837
+      ],
+      "yolo_normalized": [
+        0.1375,
+        0.749537,
+        0.057292,
+        0.050926
+      ],
+      "target_length_px": 110,
+      "waterline_fraction": 0.26,
+      "yolo_confidence": "0.89"
+    },
+    {
+      "candidate_id": 1,
+      "image": "candidate_01.jpg",
+      "label": "candidate_01.txt",
+      "preview": "preview_candidate_01.jpg",
+      "zoom_crop": "zoom_candidate_01.jpg",
+      "subject_crop": "crop_22011_4480.png",
+      "subject_description": "Breaststroke glide (female swimmer, bright suit, arm sweep)",
+      "ripvis_background": "video_106_frames_frame_0048.jpg",
+      "center_xy": [
+        993,
+        385
+      ],
+      "bbox_px": [
+        941,
+        361,
+        1046,
+        409
+      ],
+      "yolo_normalized": [
+        0.517448,
+        0.356481,
+        0.054688,
+        0.044444
+      ],
+      "target_length_px": 105,
+      "waterline_fraction": 0.28,
+      "yolo_confidence": "0.61"
+    },
+    {
+      "candidate_id": 2,
+      "image": "candidate_02.jpg",
+      "label": "candidate_02.txt",
+      "preview": "preview_candidate_02.jpg",
+      "zoom_crop": "zoom_candidate_02.jpg",
+      "subject_crop": "crop_71712_10360.png",
+      "subject_description": "Surface swimmer (orange safety vest, high contrast, prone)",
+      "ripvis_background": "video_19_frames_frame_0024.jpg",
+      "center_xy": [
+        1040,
+        761
+      ],
+      "bbox_px": [
+        984,
+        723,
+        1096,
+        800
+      ],
+      "yolo_normalized": [
+        0.541667,
+        0.705093,
+        0.058333,
+        0.071296
+      ],
+      "target_length_px": 112,
+      "waterline_fraction": 0.24,
+      "yolo_confidence": "0.80"
+    },
+    {
+      "candidate_id": 3,
+      "image": "candidate_03.jpg",
+      "label": "candidate_03.txt",
+      "preview": "preview_candidate_03.jpg",
+      "zoom_crop": "zoom_candidate_03.jpg",
+      "subject_crop": "crop_70718_10284.png",
+      "subject_description": "Treading water / head raised (fitted rashguard, submerged legs)",
+      "ripvis_background": "video_22_frames_frame_0000.jpg",
+      "center_xy": [
+        1646,
+        175
+      ],
+      "bbox_px": [
+        1607,
+        125,
+        1686,
+        225
+      ],
+      "yolo_normalized": [
+        0.857552,
+        0.162037,
+        0.041146,
+        0.092593
+      ],
+      "target_length_px": 100,
+      "waterline_fraction": 0.3,
+      "yolo_confidence": "0.76"
+    },
+    {
+      "candidate_id": 4,
+      "image": "candidate_04.jpg",
+      "label": "candidate_04.txt",
+      "preview": "preview_candidate_04.jpg",
+      "zoom_crop": "zoom_candidate_04.jpg",
+      "subject_crop": "crop_70706_10283.png",
+      "subject_description": "Relaxed float / backstroke (dark swim trunks, kicking legs)",
+      "ripvis_background": "video_22_frames_frame_0036.jpg",
+      "center_xy": [
+        1758,
+        343
+      ],
+      "bbox_px": [
+        1704,
+        298,
+        1812,
+        388
+      ],
+      "yolo_normalized": [
+        0.915625,
+        0.317593,
+        0.05625,
+        0.083333
+      ],
+      "target_length_px": 108,
+      "waterline_fraction": 0.26,
+      "yolo_confidence": "0.88"
+    }
+  ]
+}

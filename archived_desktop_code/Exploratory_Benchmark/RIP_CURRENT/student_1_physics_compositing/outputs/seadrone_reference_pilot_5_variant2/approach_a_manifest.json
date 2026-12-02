@@ -1,0 +1,289 @@
+{
+  "dataset_audit": {
+    "source": "SeaDronesSee",
+    "target_backgrounds": "RipVIS",
+    "counts": {
+      "train": 359,
+      "validation": 108,
+      "test": 29,
+      "ripvis": 400
+    },
+    "reviewed_masks": {
+      "train": 196,
+      "validation": 58,
+      "test": 24
+    },
+    "sequences": {
+      "train": [
+        "DJI_0057.MP4",
+        "NorthSea_Sat_DJI_0126.MP4"
+      ],
+      "validation": [
+        "NorthSea_Fri_DJI_0112.MP4"
+      ],
+      "test": [
+        "NorthSea_Thu_DJI_0109.MP4"
+      ]
+    },
+    "source_dataset": "SeaDronesSee",
+    "target_background_dataset": "RipVIS",
+    "pilot_variant": 2,
+    "pilot_source_sequences": [
+      "DJI_0057.MP4",
+      "NorthSea_Sat_DJI_0126.MP4"
+    ],
+    "provenance_note": "All person pixels come from reviewed SeaDronesSee crops"
+  },
+  "samples": [
+    {
+      "sample_id": 0,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/images/approach_a_seadrone_00000.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/labels/approach_a_seadrone_00000.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/previews/approach_a_seadrone_00000_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00000_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00000_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00000_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        316,
+        327
+      ],
+      "target_extent_px": 155,
+      "bbox_xywh": [
+        245,
+        300,
+        144,
+        55
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21943_4464.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 15,
+      "mask_metrics": {
+        "body_fraction": 0.1628808864265928,
+        "elongation": 4.569146837212172,
+        "angle_deg": -21.898193359375,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.0,
+        "zoom_person_confidence": 0.2685,
+        "full_frame_person_confidence": 0.0516,
+        "review_box_xyxy": [
+          242.9,
+          300.9,
+          385.9,
+          360.3
+        ],
+        "review_confidence": 0.0516,
+        "review_source": "full_frame",
+        "passed": false
+      }
+    },
+    {
+      "sample_id": 1,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/images/approach_a_seadrone_00001.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/labels/approach_a_seadrone_00001.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/previews/approach_a_seadrone_00001_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00001_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00001_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00001_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        310,
+        329
+      ],
+      "target_extent_px": 155,
+      "bbox_xywh": [
+        239,
+        301,
+        144,
+        58
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21975_4474.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 480,
+      "mask_metrics": {
+        "body_fraction": 0.195212033710506,
+        "elongation": 4.000829359489845,
+        "angle_deg": -17.315635681152344,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.7306,
+        "zoom_person_confidence": 0.4095,
+        "full_frame_person_confidence": 0.3796,
+        "review_box_xyxy": [
+          284.2,
+          306.0,
+          381.1,
+          350.2
+        ],
+        "review_confidence": 0.3796,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 2,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/images/approach_a_seadrone_00002.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/labels/approach_a_seadrone_00002.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/previews/approach_a_seadrone_00002_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00002_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00002_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00002_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        307,
+        317
+      ],
+      "target_extent_px": 145,
+      "bbox_xywh": [
+        284,
+        251,
+        47,
+        134
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_70712_10283.png",
+      "source_sequence": "NorthSea_Sat_DJI_0126.MP4",
+      "source_frame": 3960,
+      "mask_metrics": {
+        "body_fraction": 0.25376114081996437,
+        "elongation": 2.9753187280082227,
+        "angle_deg": -89.06844329833984,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.0,
+        "zoom_person_confidence": 0.4819,
+        "full_frame_person_confidence": 0.5032,
+        "review_box_xyxy": [
+          285.7,
+          254.5,
+          328.5,
+          383.6
+        ],
+        "review_confidence": 0.5032,
+        "review_source": "full_frame",
+        "passed": false
+      }
+    },
+    {
+      "sample_id": 3,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/images/approach_a_seadrone_00003.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/labels/approach_a_seadrone_00003.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/previews/approach_a_seadrone_00003_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00003_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00003_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00003_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        304,
+        329
+      ],
+      "target_extent_px": 150,
+      "bbox_xywh": [
+        235,
+        303,
+        139,
+        53
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_71727_10361.png",
+      "source_sequence": "NorthSea_Sat_DJI_0126.MP4",
+      "source_frame": 5130,
+      "mask_metrics": {
+        "body_fraction": 0.1567852976689929,
+        "elongation": 2.6311983872494253,
+        "angle_deg": -1.22757887840271,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.8366,
+        "zoom_person_confidence": 0.4237,
+        "full_frame_person_confidence": 0.293,
+        "review_box_xyxy": [
+          291.7,
+          304.4,
+          369.3,
+          346.3
+        ],
+        "review_confidence": 0.293,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 4,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/images/approach_a_seadrone_00004.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/labels/approach_a_seadrone_00004.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/previews/approach_a_seadrone_00004_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00004_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00004_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/seadrone_reference_pilot_5_variant2/mask_reviews/approach_a_seadrone_00004_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0010.jpg",
+      "placement_xy": [
+        315,
+        299
+      ],
+      "target_extent_px": 145,
+      "bbox_xywh": [
+        265,
+        233,
+        101,
+        134
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_70580_10273.png",
+      "source_sequence": "NorthSea_Sat_DJI_0126.MP4",
+      "source_frame": 3810,
+      "mask_metrics": {
+        "body_fraction": 0.15460300712213138,
+        "elongation": 2.695298198477855,
+        "angle_deg": -35.97238540649414,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.2671,
+        "zoom_person_confidence": 0.248,
+        "full_frame_person_confidence": 0.0937,
+        "review_box_xyxy": [
+          268.3,
+          248.2,
+          358.4,
+          359.9
+        ],
+        "review_confidence": 0.0937,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "sample_id": 0,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00000.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00000.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_108_frames/frame_0044.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21951_4466.png",
+    "bbox": [
+      1015,
+      606,
+      1269,
+      705
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9979,
+      "psnr_full_db": 34.81,
+      "sharpness_orig": 647.71,
+      "sharpness_gen": 649.03,
+      "sharpness_gain": 1.002,
+      "roi_ssim": 0.8629,
+      "roi_sharpness": 335.37,
+      "sample_id": 0,
+      "filename": "ripvis_synthetic_00000.jpg"
+    }
+  },
+  {
+    "sample_id": 1,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00001.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00001.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_106_frames/frame_0008.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21949_4465.png",
+    "bbox": [
+      1525,
+      242,
+      1751,
+      346
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9984,
+      "psnr_full_db": 35.64,
+      "sharpness_orig": 486.36,
+      "sharpness_gen": 488.35,
+      "sharpness_gain": 1.004,
+      "roi_ssim": 0.8836,
+      "roi_sharpness": 357.06,
+      "sample_id": 1,
+      "filename": "ripvis_synthetic_00001.jpg"
+    }
+  },
+  {
+    "sample_id": 2,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00002.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00002.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_106_frames/frame_0024.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21941_4464.png",
+    "bbox": [
+      1403,
+      496,
+      1532,
+      748
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9974,
+      "psnr_full_db": 35.98,
+      "sharpness_orig": 391.49,
+      "sharpness_gen": 394.72,
+      "sharpness_gain": 1.008,
+      "roi_ssim": 0.8604,
+      "roi_sharpness": 485.3,
+      "sample_id": 2,
+      "filename": "ripvis_synthetic_00002.jpg"
+    }
+  },
+  {
+    "sample_id": 3,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00003.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00003.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_105_frames/frame_0041.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21936_4463.png",
+    "bbox": [
+      1411,
+      406,
+      1541,
+      651
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9976,
+      "psnr_full_db": 37.56,
+      "sharpness_orig": 271.77,
+      "sharpness_gen": 271.61,
+      "sharpness_gain": 0.999,
+      "roi_ssim": 0.8703,
+      "roi_sharpness": 635.06,
+      "sample_id": 3,
+      "filename": "ripvis_synthetic_00003.jpg"
+    }
+  },
+  {
+    "sample_id": 4,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00004.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00004.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_108_frames/frame_0048.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21959_4470.png",
+    "bbox": [
+      758,
+      548,
+      1010,
+      710
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9972,
+      "psnr_full_db": 34.6,
+      "sharpness_orig": 664.9,
+      "sharpness_gen": 682.59,
+      "sharpness_gain": 1.027,
+      "roi_ssim": 0.8787,
+      "roi_sharpness": 1061.15,
+      "sample_id": 4,
+      "filename": "ripvis_synthetic_00004.jpg"
+    }
+  },
+  {
+    "sample_id": 5,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00005.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00005.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_105_frames/frame_0000.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21949_4465.png",
+    "bbox": [
+      1427,
+      536,
+      1677,
+      651
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.998,
+      "psnr_full_db": 37.63,
+      "sharpness_orig": 227.25,
+      "sharpness_gen": 228.86,
+      "sharpness_gain": 1.007,
+      "roi_ssim": 0.8852,
+      "roi_sharpness": 467.73,
+      "sample_id": 5,
+      "filename": "ripvis_synthetic_00005.jpg"
+    }
+  },
+  {
+    "sample_id": 6,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00006.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00006.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_108_frames/frame_0048.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21993_4477.png",
+    "bbox": [
+      1240,
+      213,
+      1459,
+      442
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9961,
+      "psnr_full_db": 33.37,
+      "sharpness_orig": 664.9,
+      "sharpness_gen": 674.45,
+      "sharpness_gain": 1.014,
+      "roi_ssim": 0.8607,
+      "roi_sharpness": 353.73,
+      "sample_id": 6,
+      "filename": "ripvis_synthetic_00006.jpg"
+    }
+  },
+  {
+    "sample_id": 7,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00007.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00007.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_105_frames/frame_0037.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21934_4463.png",
+    "bbox": [
+      10,
+      563,
+      264,
+      726
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9966,
+      "psnr_full_db": 36.34,
+      "sharpness_orig": 277.67,
+      "sharpness_gen": 280.84,
+      "sharpness_gain": 1.011,
+      "roi_ssim": 0.859,
+      "roi_sharpness": 403.39,
+      "sample_id": 7,
+      "filename": "ripvis_synthetic_00007.jpg"
+    }
+  },
+  {
+    "sample_id": 8,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00008.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00008.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_105_frames/frame_0025.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21975_4474.png",
+    "bbox": [
+      199,
+      518,
+      447,
+      622
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9981,
+      "psnr_full_db": 37.39,
+      "sharpness_orig": 252.77,
+      "sharpness_gen": 260.74,
+      "sharpness_gain": 1.032,
+      "roi_ssim": 0.8794,
+      "roi_sharpness": 852.27,
+      "sample_id": 8,
+      "filename": "ripvis_synthetic_00008.jpg"
+    }
+  },
+  {
+    "sample_id": 9,
+    "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/synthetic_images/ripvis_synthetic_00009.jpg",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/GAN_RipCurrents_Pipeline/outputs/previews/comparison_preview_00009.jpg",
+    "bg_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_108_frames/frame_0043.jpg",
+    "crop_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_22016_4480.png",
+    "bbox": [
+      453,
+      824,
+      729,
+      1029
+    ],
+    "width": 1920,
+    "height": 1080,
+    "metrics": {
+      "ssim_full": 0.9944,
+      "psnr_full_db": 32.15,
+      "sharpness_orig": 577.93,
+      "sharpness_gen": 575.02,
+      "sharpness_gain": 0.995,
+      "roi_ssim": 0.8219,
+      "roi_sharpness": 766.12,
+      "sample_id": 9,
+      "filename": "ripvis_synthetic_00009.jpg"
+    }
+  }
+]

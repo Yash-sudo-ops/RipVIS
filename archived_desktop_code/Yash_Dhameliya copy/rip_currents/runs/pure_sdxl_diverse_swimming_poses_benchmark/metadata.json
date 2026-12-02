@@ -1,0 +1,172 @@
+{
+  "dataset_name": "Pure Single-Model SDXL Swimmer Benchmark (RipVIS Ocean)",
+  "generator_type": "Pure Neural Diffusion (SDXL Inpainting + Trained Swimmer LoRA)",
+  "controlnet_used": false,
+  "cut_and_blend_used": false,
+  "total_samples": 5,
+  "classes": [
+    "swimmer_in_water"
+  ],
+  "samples": [
+    {
+      "candidate_id": 1,
+      "pose_name": "Freestyle Crawl",
+      "pose_id": "freestyle_crawl",
+      "image": "pure_sdxl_pose_01_freestyle_crawl.jpg",
+      "label": "pure_sdxl_pose_01_freestyle_crawl.txt",
+      "preview": "preview_pure_sdxl_pose_01_freestyle_crawl.jpg",
+      "zoom_crop": "zoom_pure_sdxl_pose_01_freestyle_crawl.jpg",
+      "raw_1024": "raw_pure_sdxl_pose_01_freestyle_crawl.jpg",
+      "winning_seed": 42100,
+      "yolo_confidence": 0.942,
+      "target_length_px": 105,
+      "action_prompt": "front crawl swimming stroke, one arm reaching forward into water, other elbow raised high, kicking legs",
+      "attire_prompt": "male swimmer with bare torso and dark swim trunks",
+      "ripvis_background": "video_106_frames_frame_0024.jpg",
+      "center_xy": [
+        1383,
+        340
+      ],
+      "bbox_px": [
+        1331,
+        288,
+        1436,
+        393
+      ],
+      "yolo_normalized": [
+        0.720573,
+        0.315278,
+        0.054688,
+        0.097222
+      ]
+    },
+    {
+      "candidate_id": 2,
+      "pose_name": "Breaststroke",
+      "pose_id": "breaststroke",
+      "image": "pure_sdxl_pose_02_breaststroke.jpg",
+      "label": "pure_sdxl_pose_02_breaststroke.txt",
+      "preview": "preview_pure_sdxl_pose_02_breaststroke.jpg",
+      "zoom_crop": "zoom_pure_sdxl_pose_02_breaststroke.jpg",
+      "raw_1024": "raw_pure_sdxl_pose_02_breaststroke.jpg",
+      "winning_seed": 52107,
+      "yolo_confidence": 0.908,
+      "target_length_px": 100,
+      "action_prompt": "breaststroke swimming stroke, two bent arms symmetrically sweeping outward at water surface, separated frog-kick legs",
+      "attire_prompt": "swimmer wearing bright red competitive swimsuit",
+      "ripvis_background": "video_19_frames_frame_0000.jpg",
+      "center_xy": [
+        875,
+        647
+      ],
+      "bbox_px": [
+        825,
+        597,
+        925,
+        697
+      ],
+      "yolo_normalized": [
+        0.455729,
+        0.599074,
+        0.052083,
+        0.092593
+      ]
+    },
+    {
+      "candidate_id": 3,
+      "pose_name": "Backstroke",
+      "pose_id": "backstroke",
+      "image": "pure_sdxl_pose_03_backstroke.jpg",
+      "label": "pure_sdxl_pose_03_backstroke.txt",
+      "preview": "preview_pure_sdxl_pose_03_backstroke.jpg",
+      "zoom_crop": "zoom_pure_sdxl_pose_03_backstroke.jpg",
+      "raw_1024": "raw_pure_sdxl_pose_03_backstroke.jpg",
+      "winning_seed": 62114,
+      "yolo_confidence": 0.598,
+      "target_length_px": 108,
+      "action_prompt": "backstroke swimming on ocean surface, face and chest upward, straight kicking legs in water",
+      "attire_prompt": "swimmer wearing fitted navy blue rashguard",
+      "ripvis_background": "video_19_frames_frame_0036.jpg",
+      "center_xy": [
+        745,
+        644
+      ],
+      "bbox_px": [
+        691,
+        590,
+        799,
+        698
+      ],
+      "yolo_normalized": [
+        0.388021,
+        0.596296,
+        0.05625,
+        0.1
+      ]
+    },
+    {
+      "candidate_id": 4,
+      "pose_name": "Relaxed Surface Float",
+      "pose_id": "relaxed_surface_float",
+      "image": "pure_sdxl_pose_04_relaxed_surface_float.jpg",
+      "label": "pure_sdxl_pose_04_relaxed_surface_float.txt",
+      "preview": "preview_pure_sdxl_pose_04_relaxed_surface_float.jpg",
+      "zoom_crop": "zoom_pure_sdxl_pose_04_relaxed_surface_float.jpg",
+      "raw_1024": "raw_pure_sdxl_pose_04_relaxed_surface_float.jpg",
+      "winning_seed": 73134,
+      "yolo_confidence": 0.871,
+      "target_length_px": 110,
+      "action_prompt": "relaxed horizontal surface float, face upward, arms gently beside body, legs floating in water",
+      "attire_prompt": "swimmer wearing high-vis orange safety life vest",
+      "ripvis_background": "video_22_frames_frame_0012.jpg",
+      "center_xy": [
+        999,
+        244
+      ],
+      "bbox_px": [
+        944,
+        189,
+        1054,
+        299
+      ],
+      "yolo_normalized": [
+        0.520312,
+        0.225926,
+        0.057292,
+        0.101852
+      ]
+    },
+    {
+      "candidate_id": 5,
+      "pose_name": "Streamline Glide",
+      "pose_id": "streamline_glide",
+      "image": "pure_sdxl_pose_05_streamline_glide.jpg",
+      "label": "pure_sdxl_pose_05_streamline_glide.txt",
+      "preview": "preview_pure_sdxl_pose_05_streamline_glide.jpg",
+      "zoom_crop": "zoom_pure_sdxl_pose_05_streamline_glide.jpg",
+      "raw_1024": "raw_pure_sdxl_pose_05_streamline_glide.jpg",
+      "winning_seed": 82128,
+      "yolo_confidence": 0.918,
+      "target_length_px": 112,
+      "action_prompt": "streamline glide stroke, face down at water surface, arms extended straight overhead, legs together",
+      "attire_prompt": "swimmer wearing full-body black wetsuit",
+      "ripvis_background": "video_22_frames_frame_0048.jpg",
+      "center_xy": [
+        480,
+        481
+      ],
+      "bbox_px": [
+        424,
+        425,
+        536,
+        537
+      ],
+      "yolo_normalized": [
+        0.25,
+        0.44537,
+        0.058333,
+        0.103704
+      ]
+    }
+  ]
+}

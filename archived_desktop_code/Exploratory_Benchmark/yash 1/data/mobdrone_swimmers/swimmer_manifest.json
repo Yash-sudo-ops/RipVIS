@@ -1,0 +1,5312 @@
+[
+  {
+    "filename": "mob_crop_1_DJI_0804_0004_20m_60.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_1_DJI_0804_0004_20m_60.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 100,
+    "width": 52,
+    "aspect_ratio": 0.52
+  },
+  {
+    "filename": "mob_crop_2_DJI_0804_0004_20m_90.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_2_DJI_0804_0004_20m_90.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 68,
+    "aspect_ratio": 0.459
+  },
+  {
+    "filename": "mob_crop_3_DJI_0804_0004_20m_90.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_3_DJI_0804_0004_20m_90.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 160,
+    "width": 53,
+    "aspect_ratio": 0.331
+  },
+  {
+    "filename": "mob_crop_4_DJI_0804_0004_20m_120.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_4_DJI_0804_0004_20m_120.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 46,
+    "aspect_ratio": 0.43
+  },
+  {
+    "filename": "mob_crop_5_DJI_0804_0004_20m_120.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_5_DJI_0804_0004_20m_120.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 60,
+    "aspect_ratio": 0.508
+  },
+  {
+    "filename": "mob_crop_6_DJI_0804_0004_20m_150.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_6_DJI_0804_0004_20m_150.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 65,
+    "aspect_ratio": 0.625
+  },
+  {
+    "filename": "mob_crop_7_DJI_0804_0004_20m_150.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_7_DJI_0804_0004_20m_150.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 61,
+    "aspect_ratio": 0.462
+  },
+  {
+    "filename": "mob_crop_8_DJI_0804_0004_20m_150.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_8_DJI_0804_0004_20m_150.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 64,
+    "aspect_ratio": 0.542
+  },
+  {
+    "filename": "mob_crop_9_DJI_0804_0004_20m_180.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_9_DJI_0804_0004_20m_180.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 52,
+    "aspect_ratio": 0.444
+  },
+  {
+    "filename": "mob_crop_10_DJI_0804_0004_20m_180.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_10_DJI_0804_0004_20m_180.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 129,
+    "width": 56,
+    "aspect_ratio": 0.434
+  },
+  {
+    "filename": "mob_crop_11_DJI_0804_0004_20m_180.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_11_DJI_0804_0004_20m_180.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 64,
+    "width": 58,
+    "aspect_ratio": 0.906
+  },
+  {
+    "filename": "mob_crop_12_DJI_0804_0004_20m_1050.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_12_DJI_0804_0004_20m_1050.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 77,
+    "aspect_ratio": 0.733
+  },
+  {
+    "filename": "mob_crop_13_DJI_0804_0004_20m_1110.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_13_DJI_0804_0004_20m_1110.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 54,
+    "aspect_ratio": 0.375
+  },
+  {
+    "filename": "mob_crop_14_DJI_0804_0004_20m_1110.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_14_DJI_0804_0004_20m_1110.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 78,
+    "width": 50,
+    "aspect_ratio": 0.641
+  },
+  {
+    "filename": "mob_crop_15_DJI_0804_0004_20m_1140.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_15_DJI_0804_0004_20m_1140.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 62,
+    "aspect_ratio": 0.564
+  },
+  {
+    "filename": "mob_crop_16_DJI_0804_0008_20m_660.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_16_DJI_0804_0008_20m_660.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 56,
+    "width": 72,
+    "aspect_ratio": 1.286
+  },
+  {
+    "filename": "mob_crop_17_DJI_0915_0007_40_3150.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_17_DJI_0915_0007_40_3150.png",
+    "alt_m": 40.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 71,
+    "width": 44,
+    "aspect_ratio": 0.62
+  },
+  {
+    "filename": "mob_crop_18_DJI_0915_0007_40_3240.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_18_DJI_0915_0007_40_3240.png",
+    "alt_m": 40.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 72,
+    "width": 54,
+    "aspect_ratio": 0.75
+  },
+  {
+    "filename": "mob_crop_19_DJI_0915_0007_40_3390.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_19_DJI_0915_0007_40_3390.png",
+    "alt_m": 40.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 75,
+    "width": 53,
+    "aspect_ratio": 0.707
+  },
+  {
+    "filename": "mob_crop_20_DJI_0915_0007_40_3450.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_20_DJI_0915_0007_40_3450.png",
+    "alt_m": 40.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 75,
+    "width": 51,
+    "aspect_ratio": 0.68
+  },
+  {
+    "filename": "mob_crop_21_DJI_0915_0011_30m_2400.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_21_DJI_0915_0011_30m_2400.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 73,
+    "width": 75,
+    "aspect_ratio": 1.027
+  },
+  {
+    "filename": "mob_crop_22_DJI_0915_0011_30m_3780.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_22_DJI_0915_0011_30m_3780.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 93,
+    "width": 45,
+    "aspect_ratio": 0.484
+  },
+  {
+    "filename": "mob_crop_23_DJI_0915_0011_30m_3870.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_23_DJI_0915_0011_30m_3870.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 95,
+    "width": 47,
+    "aspect_ratio": 0.495
+  },
+  {
+    "filename": "mob_crop_24_DJI_0915_0011_30m_3930.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_24_DJI_0915_0011_30m_3930.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 93,
+    "width": 49,
+    "aspect_ratio": 0.527
+  },
+  {
+    "filename": "mob_crop_25_DJI_0915_0011_30m_6810.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_25_DJI_0915_0011_30m_6810.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 82,
+    "width": 76,
+    "aspect_ratio": 0.927
+  },
+  {
+    "filename": "mob_crop_26_DJI_0915_0012_30m_180.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_26_DJI_0915_0012_30m_180.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 93,
+    "width": 90,
+    "aspect_ratio": 0.968
+  },
+  {
+    "filename": "mob_crop_27_DJI_0915_0012_30m_270.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_27_DJI_0915_0012_30m_270.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 76,
+    "width": 83,
+    "aspect_ratio": 1.092
+  },
+  {
+    "filename": "mob_crop_28_DJI_0915_0012_30m_300.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_28_DJI_0915_0012_30m_300.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 90,
+    "width": 74,
+    "aspect_ratio": 0.822
+  },
+  {
+    "filename": "mob_crop_29_DJI_0915_0012_30m_330.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_29_DJI_0915_0012_30m_330.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 97,
+    "width": 74,
+    "aspect_ratio": 0.763
+  },
+  {
+    "filename": "mob_crop_30_DJI_0915_0012_30m_360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_30_DJI_0915_0012_30m_360.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 92,
+    "width": 72,
+    "aspect_ratio": 0.783
+  },
+  {
+    "filename": "mob_crop_31_DJI_0915_0012_30m_390.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_31_DJI_0915_0012_30m_390.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 85,
+    "width": 86,
+    "aspect_ratio": 1.012
+  },
+  {
+    "filename": "mob_crop_32_DJI_0915_0012_30m_810.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_32_DJI_0915_0012_30m_810.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 100,
+    "width": 77,
+    "aspect_ratio": 0.77
+  },
+  {
+    "filename": "mob_crop_33_DJI_0915_0012_30m_840.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_33_DJI_0915_0012_30m_840.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 93,
+    "width": 61,
+    "aspect_ratio": 0.656
+  },
+  {
+    "filename": "mob_crop_34_DJI_0915_0012_30m_870.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_34_DJI_0915_0012_30m_870.png",
+    "alt_m": 30.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 93,
+    "width": 48,
+    "aspect_ratio": 0.516
+  },
+  {
+    "filename": "mob_crop_35_DJI_0915_0031_20m_1290.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/mob_crop_35_DJI_0915_0031_20m_1290.png",
+    "alt_m": 20.0,
+    "pitch_deg": 45.0,
+    "pose_state": "active_swim",
+    "height": 89,
+    "width": 121,
+    "aspect_ratio": 1.36
+  },
+  {
+    "filename": "crop_21933_4463.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21933_4463.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 323,
+    "width": 240,
+    "aspect_ratio": 0.743
+  },
+  {
+    "filename": "crop_21934_4463.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21934_4463.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 227,
+    "width": 351,
+    "aspect_ratio": 1.546
+  },
+  {
+    "filename": "crop_21935_4463.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21935_4463.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 210,
+    "width": 167,
+    "aspect_ratio": 0.795
+  },
+  {
+    "filename": "crop_21936_4463.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21936_4463.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 297,
+    "width": 158,
+    "aspect_ratio": 0.532
+  },
+  {
+    "filename": "crop_21937_4463.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21937_4463.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 287,
+    "aspect_ratio": 2.708
+  },
+  {
+    "filename": "crop_21938_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21938_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 410,
+    "width": 288,
+    "aspect_ratio": 0.702
+  },
+  {
+    "filename": "crop_21939_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21939_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 288,
+    "width": 379,
+    "aspect_ratio": 1.316
+  },
+  {
+    "filename": "crop_21940_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21940_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 256,
+    "width": 298,
+    "aspect_ratio": 1.164
+  },
+  {
+    "filename": "crop_21941_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21941_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 342,
+    "width": 176,
+    "aspect_ratio": 0.515
+  },
+  {
+    "filename": "crop_21942_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21942_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 271,
+    "aspect_ratio": 1.993
+  },
+  {
+    "filename": "crop_21943_4464.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21943_4464.png",
+    "alt_m": 11.299448948491314,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 165,
+    "width": 361,
+    "aspect_ratio": 2.188
+  },
+  {
+    "filename": "crop_21944_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21944_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 322,
+    "width": 452,
+    "aspect_ratio": 1.404
+  },
+  {
+    "filename": "crop_21945_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21945_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 289,
+    "width": 280,
+    "aspect_ratio": 0.969
+  },
+  {
+    "filename": "crop_21946_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21946_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 431,
+    "width": 255,
+    "aspect_ratio": 0.592
+  },
+  {
+    "filename": "crop_21947_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21947_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 160,
+    "width": 218,
+    "aspect_ratio": 1.363
+  },
+  {
+    "filename": "crop_21948_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21948_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 226,
+    "width": 426,
+    "aspect_ratio": 1.885
+  },
+  {
+    "filename": "crop_21949_4465.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21949_4465.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 162,
+    "width": 353,
+    "aspect_ratio": 2.179
+  },
+  {
+    "filename": "crop_21950_4466.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21950_4466.png",
+    "alt_m": 11.199453825053336,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 312,
+    "width": 573,
+    "aspect_ratio": 1.837
+  },
+  {
+    "filename": "crop_21952_4467.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21952_4467.png",
+    "alt_m": 11.099458701615362,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 238,
+    "width": 533,
+    "aspect_ratio": 2.239
+  },
+  {
+    "filename": "crop_21953_4468.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21953_4468.png",
+    "alt_m": 8.599580615665955,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 486,
+    "width": 563,
+    "aspect_ratio": 1.158
+  },
+  {
+    "filename": "crop_21954_4468.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21954_4468.png",
+    "alt_m": 8.599580615665955,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 234,
+    "width": 174,
+    "aspect_ratio": 0.744
+  },
+  {
+    "filename": "crop_21958_4469.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21958_4469.png",
+    "alt_m": 8.599580615665955,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 226,
+    "width": 386,
+    "aspect_ratio": 1.708
+  },
+  {
+    "filename": "crop_21959_4470.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21959_4470.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 347,
+    "width": 538,
+    "aspect_ratio": 1.55
+  },
+  {
+    "filename": "crop_21960_4470.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21960_4470.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 163,
+    "width": 343,
+    "aspect_ratio": 2.104
+  },
+  {
+    "filename": "crop_21961_4470.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21961_4470.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 186,
+    "width": 297,
+    "aspect_ratio": 1.597
+  },
+  {
+    "filename": "crop_21962_4470.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21962_4470.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 205,
+    "width": 505,
+    "aspect_ratio": 2.463
+  },
+  {
+    "filename": "crop_21963_4471.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21963_4471.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 344,
+    "width": 523,
+    "aspect_ratio": 1.52
+  },
+  {
+    "filename": "crop_21964_4471.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21964_4471.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 147,
+    "width": 325,
+    "aspect_ratio": 2.211
+  },
+  {
+    "filename": "crop_21965_4471.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21965_4471.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 149,
+    "width": 260,
+    "aspect_ratio": 1.745
+  },
+  {
+    "filename": "crop_21966_4471.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21966_4471.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 212,
+    "width": 463,
+    "aspect_ratio": 2.184
+  },
+  {
+    "filename": "crop_21967_4472.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21967_4472.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 351,
+    "width": 516,
+    "aspect_ratio": 1.47
+  },
+  {
+    "filename": "crop_21968_4472.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21968_4472.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 316,
+    "aspect_ratio": 2.135
+  },
+  {
+    "filename": "crop_21969_4472.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21969_4472.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 231,
+    "width": 461,
+    "aspect_ratio": 1.996
+  },
+  {
+    "filename": "crop_21970_4473.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21970_4473.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 404,
+    "width": 533,
+    "aspect_ratio": 1.319
+  },
+  {
+    "filename": "crop_21971_4473.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21971_4473.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 153,
+    "width": 373,
+    "aspect_ratio": 2.438
+  },
+  {
+    "filename": "crop_21972_4473.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21972_4473.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 193,
+    "width": 272,
+    "aspect_ratio": 1.409
+  },
+  {
+    "filename": "crop_21973_4473.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21973_4473.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 222,
+    "width": 477,
+    "aspect_ratio": 2.149
+  },
+  {
+    "filename": "crop_21974_4474.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21974_4474.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 470,
+    "width": 569,
+    "aspect_ratio": 1.211
+  },
+  {
+    "filename": "crop_21975_4474.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21975_4474.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 158,
+    "width": 377,
+    "aspect_ratio": 2.386
+  },
+  {
+    "filename": "crop_21976_4474.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21976_4474.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 283,
+    "width": 296,
+    "aspect_ratio": 1.046
+  },
+  {
+    "filename": "crop_21977_4474.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21977_4474.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 270,
+    "width": 436,
+    "aspect_ratio": 1.615
+  },
+  {
+    "filename": "crop_21978_4474.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21978_4474.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 100,
+    "aspect_ratio": 0.8
+  },
+  {
+    "filename": "crop_21979_4475.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21979_4475.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 508,
+    "width": 547,
+    "aspect_ratio": 1.077
+  },
+  {
+    "filename": "crop_21980_4475.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21980_4475.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 175,
+    "width": 382,
+    "aspect_ratio": 2.183
+  },
+  {
+    "filename": "crop_21981_4475.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21981_4475.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 230,
+    "width": 226,
+    "aspect_ratio": 0.983
+  },
+  {
+    "filename": "crop_21982_4475.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21982_4475.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 247,
+    "width": 370,
+    "aspect_ratio": 1.498
+  },
+  {
+    "filename": "crop_21983_4475.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21983_4475.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 185,
+    "aspect_ratio": 1.36
+  },
+  {
+    "filename": "crop_21985_4476.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21985_4476.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 551,
+    "width": 522,
+    "aspect_ratio": 0.947
+  },
+  {
+    "filename": "crop_21986_4476.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21986_4476.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 162,
+    "width": 367,
+    "aspect_ratio": 2.265
+  },
+  {
+    "filename": "crop_21987_4476.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21987_4476.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 305,
+    "width": 305,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_21988_4476.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21988_4476.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 253,
+    "width": 401,
+    "aspect_ratio": 1.585
+  },
+  {
+    "filename": "crop_21989_4476.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21989_4476.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 149,
+    "aspect_ratio": 1.007
+  },
+  {
+    "filename": "crop_21991_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21991_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 363,
+    "width": 576,
+    "aspect_ratio": 1.587
+  },
+  {
+    "filename": "crop_21992_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21992_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 212,
+    "width": 419,
+    "aspect_ratio": 1.976
+  },
+  {
+    "filename": "crop_21993_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21993_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 331,
+    "width": 316,
+    "aspect_ratio": 0.955
+  },
+  {
+    "filename": "crop_21994_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21994_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 295,
+    "width": 531,
+    "aspect_ratio": 1.8
+  },
+  {
+    "filename": "crop_21995_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21995_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 211,
+    "aspect_ratio": 1.575
+  },
+  {
+    "filename": "crop_21997_4477.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21997_4477.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 143,
+    "aspect_ratio": 1.163
+  },
+  {
+    "filename": "crop_21998_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21998_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 249,
+    "width": 429,
+    "aspect_ratio": 1.723
+  },
+  {
+    "filename": "crop_21999_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_21999_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 375,
+    "width": 316,
+    "aspect_ratio": 0.843
+  },
+  {
+    "filename": "crop_22000_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22000_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 313,
+    "width": 567,
+    "aspect_ratio": 1.812
+  },
+  {
+    "filename": "crop_22001_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22001_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 179,
+    "width": 184,
+    "aspect_ratio": 1.028
+  },
+  {
+    "filename": "crop_22002_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22002_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 217,
+    "aspect_ratio": 1.839
+  },
+  {
+    "filename": "crop_22003_4478.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22003_4478.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 160,
+    "aspect_ratio": 1.301
+  },
+  {
+    "filename": "crop_22004_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22004_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 238,
+    "width": 472,
+    "aspect_ratio": 1.983
+  },
+  {
+    "filename": "crop_22005_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22005_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 410,
+    "width": 325,
+    "aspect_ratio": 0.793
+  },
+  {
+    "filename": "crop_22006_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22006_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 370,
+    "width": 620,
+    "aspect_ratio": 1.676
+  },
+  {
+    "filename": "crop_22007_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22007_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 186,
+    "width": 263,
+    "aspect_ratio": 1.414
+  },
+  {
+    "filename": "crop_22008_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22008_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 141,
+    "width": 265,
+    "aspect_ratio": 1.879
+  },
+  {
+    "filename": "crop_22009_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22009_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 139,
+    "width": 184,
+    "aspect_ratio": 1.324
+  },
+  {
+    "filename": "crop_22010_4479.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22010_4479.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 159,
+    "width": 203,
+    "aspect_ratio": 1.277
+  },
+  {
+    "filename": "crop_22011_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22011_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 262,
+    "width": 573,
+    "aspect_ratio": 2.187
+  },
+  {
+    "filename": "crop_22012_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22012_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 376,
+    "width": 399,
+    "aspect_ratio": 1.061
+  },
+  {
+    "filename": "crop_22013_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22013_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 343,
+    "width": 484,
+    "aspect_ratio": 1.411
+  },
+  {
+    "filename": "crop_22014_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22014_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 197,
+    "width": 243,
+    "aspect_ratio": 1.234
+  },
+  {
+    "filename": "crop_22015_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22015_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 295,
+    "aspect_ratio": 1.967
+  },
+  {
+    "filename": "crop_22016_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22016_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 195,
+    "aspect_ratio": 1.354
+  },
+  {
+    "filename": "crop_22017_4480.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22017_4480.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 177,
+    "width": 249,
+    "aspect_ratio": 1.407
+  },
+  {
+    "filename": "crop_22018_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22018_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 327,
+    "width": 599,
+    "aspect_ratio": 1.832
+  },
+  {
+    "filename": "crop_22019_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22019_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 408,
+    "width": 233,
+    "aspect_ratio": 0.571
+  },
+  {
+    "filename": "crop_22020_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22020_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 235,
+    "width": 306,
+    "aspect_ratio": 1.302
+  },
+  {
+    "filename": "crop_22021_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22021_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 169,
+    "width": 273,
+    "aspect_ratio": 1.615
+  },
+  {
+    "filename": "crop_22022_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22022_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 156,
+    "width": 202,
+    "aspect_ratio": 1.295
+  },
+  {
+    "filename": "crop_22023_4481.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_22023_4481.png",
+    "alt_m": 8.699575739103931,
+    "pitch_deg": 45.4,
+    "pose_state": "active_swim",
+    "height": 179,
+    "width": 195,
+    "aspect_ratio": 1.089
+  },
+  {
+    "filename": "crop_23407_4683.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23407_4683.png",
+    "alt_m": 19.09906857665346,
+    "pitch_deg": 35.6,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 183,
+    "aspect_ratio": 1.694
+  },
+  {
+    "filename": "crop_23410_4684.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23410_4684.png",
+    "alt_m": 19.09906857665346,
+    "pitch_deg": 39.1,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 185,
+    "aspect_ratio": 1.623
+  },
+  {
+    "filename": "crop_23413_4685.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23413_4685.png",
+    "alt_m": 19.09906857665346,
+    "pitch_deg": 39.1,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 219,
+    "aspect_ratio": 1.46
+  },
+  {
+    "filename": "crop_23415_4686.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23415_4686.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 40.5,
+    "pose_state": "active_swim",
+    "height": 166,
+    "width": 213,
+    "aspect_ratio": 1.283
+  },
+  {
+    "filename": "crop_23417_4687.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23417_4687.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 40.5,
+    "pose_state": "active_swim",
+    "height": 157,
+    "width": 201,
+    "aspect_ratio": 1.28
+  },
+  {
+    "filename": "crop_23419_4688.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23419_4688.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 58.2,
+    "pose_state": "active_swim",
+    "height": 193,
+    "width": 256,
+    "aspect_ratio": 1.326
+  },
+  {
+    "filename": "crop_23420_4688.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23420_4688.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 58.2,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 254,
+    "aspect_ratio": 2.016
+  },
+  {
+    "filename": "crop_23421_4689.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23421_4689.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 58.2,
+    "pose_state": "active_swim",
+    "height": 193,
+    "width": 240,
+    "aspect_ratio": 1.244
+  },
+  {
+    "filename": "crop_23423_4690.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23423_4690.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 68.8,
+    "pose_state": "active_swim",
+    "height": 188,
+    "width": 243,
+    "aspect_ratio": 1.293
+  },
+  {
+    "filename": "crop_23424_4690.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23424_4690.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 68.8,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 245,
+    "aspect_ratio": 2.269
+  },
+  {
+    "filename": "crop_23425_4691.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23425_4691.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 68.8,
+    "pose_state": "active_swim",
+    "height": 239,
+    "width": 243,
+    "aspect_ratio": 1.017
+  },
+  {
+    "filename": "crop_23426_4691.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23426_4691.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 68.8,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 221,
+    "aspect_ratio": 2.028
+  },
+  {
+    "filename": "crop_23481_4712.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23481_4712.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 35.5,
+    "pose_state": "active_swim",
+    "height": 253,
+    "width": 312,
+    "aspect_ratio": 1.233
+  },
+  {
+    "filename": "crop_23482_4713.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23482_4713.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 35.5,
+    "pose_state": "active_swim",
+    "height": 252,
+    "width": 262,
+    "aspect_ratio": 1.04
+  },
+  {
+    "filename": "crop_23483_4713.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23483_4713.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 35.5,
+    "pose_state": "active_swim",
+    "height": 156,
+    "width": 211,
+    "aspect_ratio": 1.353
+  },
+  {
+    "filename": "crop_23484_4714.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23484_4714.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 57.0,
+    "pose_state": "active_swim",
+    "height": 287,
+    "width": 254,
+    "aspect_ratio": 0.885
+  },
+  {
+    "filename": "crop_23485_4714.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23485_4714.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 57.0,
+    "pose_state": "active_swim",
+    "height": 175,
+    "width": 265,
+    "aspect_ratio": 1.514
+  },
+  {
+    "filename": "crop_23486_4715.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23486_4715.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 57.0,
+    "pose_state": "active_swim",
+    "height": 227,
+    "width": 306,
+    "aspect_ratio": 1.348
+  },
+  {
+    "filename": "crop_23487_4715.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23487_4715.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 57.0,
+    "pose_state": "active_swim",
+    "height": 152,
+    "width": 223,
+    "aspect_ratio": 1.467
+  },
+  {
+    "filename": "crop_23642_4793.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23642_4793.png",
+    "alt_m": 19.999024687595245,
+    "pitch_deg": 69.8,
+    "pose_state": "active_swim",
+    "height": 141,
+    "width": 197,
+    "aspect_ratio": 1.397
+  },
+  {
+    "filename": "crop_23644_4794.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23644_4794.png",
+    "alt_m": 19.999024687595245,
+    "pitch_deg": 69.8,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 188,
+    "aspect_ratio": 1.725
+  },
+  {
+    "filename": "crop_23646_4794.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23646_4794.png",
+    "alt_m": 19.999024687595245,
+    "pitch_deg": 69.8,
+    "pose_state": "active_swim",
+    "height": 128,
+    "width": 168,
+    "aspect_ratio": 1.312
+  },
+  {
+    "filename": "crop_23649_4795.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23649_4795.png",
+    "alt_m": 19.999024687595245,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 140,
+    "aspect_ratio": 1.273
+  },
+  {
+    "filename": "crop_23650_4795.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23650_4795.png",
+    "alt_m": 19.999024687595245,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 177,
+    "aspect_ratio": 1.609
+  },
+  {
+    "filename": "crop_23665_4800.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23665_4800.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 157,
+    "aspect_ratio": 1.256
+  },
+  {
+    "filename": "crop_23668_4801.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23668_4801.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 115,
+    "aspect_ratio": 0.878
+  },
+  {
+    "filename": "crop_23677_4804.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23677_4804.png",
+    "alt_m": 20.29901005790917,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 115,
+    "aspect_ratio": 1.075
+  },
+  {
+    "filename": "crop_23680_4805.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23680_4805.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 105,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_23683_4806.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23683_4806.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 99,
+    "aspect_ratio": 0.943
+  },
+  {
+    "filename": "crop_23689_4808.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23689_4808.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 101,
+    "aspect_ratio": 0.962
+  },
+  {
+    "filename": "crop_23692_4809.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23692_4809.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 106,
+    "aspect_ratio": 0.972
+  },
+  {
+    "filename": "crop_23693_4810.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23693_4810.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 122,
+    "aspect_ratio": 0.871
+  },
+  {
+    "filename": "crop_23695_4810.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23695_4810.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 97,
+    "aspect_ratio": 0.89
+  },
+  {
+    "filename": "crop_23696_4811.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23696_4811.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 109,
+    "aspect_ratio": 0.879
+  },
+  {
+    "filename": "crop_23698_4811.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23698_4811.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 106,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_23701_4812.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23701_4812.png",
+    "alt_m": 20.199014934471197,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 104,
+    "aspect_ratio": 0.897
+  },
+  {
+    "filename": "crop_23704_4813.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23704_4813.png",
+    "alt_m": 19.79903444071929,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 80,
+    "aspect_ratio": 0.755
+  },
+  {
+    "filename": "crop_23705_4814.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23705_4814.png",
+    "alt_m": 19.79903444071929,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 119,
+    "aspect_ratio": 0.908
+  },
+  {
+    "filename": "crop_23707_4814.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23707_4814.png",
+    "alt_m": 19.79903444071929,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 73,
+    "aspect_ratio": 0.702
+  },
+  {
+    "filename": "crop_23708_4815.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23708_4815.png",
+    "alt_m": 18.899078329777506,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 114,
+    "aspect_ratio": 0.898
+  },
+  {
+    "filename": "crop_23710_4815.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23710_4815.png",
+    "alt_m": 18.899078329777506,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 78,
+    "aspect_ratio": 0.736
+  },
+  {
+    "filename": "crop_23711_4816.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23711_4816.png",
+    "alt_m": 18.899078329777506,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 106,
+    "aspect_ratio": 0.791
+  },
+  {
+    "filename": "crop_23714_4817.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23714_4817.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 114,
+    "aspect_ratio": 0.991
+  },
+  {
+    "filename": "crop_23717_4818.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23717_4818.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 110,
+    "aspect_ratio": 0.902
+  },
+  {
+    "filename": "crop_23720_4819.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23720_4819.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 106,
+    "aspect_ratio": 0.803
+  },
+  {
+    "filename": "crop_23723_4820.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23723_4820.png",
+    "alt_m": 19.199063700091436,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 93,
+    "aspect_ratio": 0.744
+  },
+  {
+    "filename": "crop_23726_4821.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23726_4821.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 99,
+    "aspect_ratio": 0.792
+  },
+  {
+    "filename": "crop_23729_4822.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23729_4822.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 100,
+    "aspect_ratio": 0.855
+  },
+  {
+    "filename": "crop_23731_4822.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23731_4822.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 80,
+    "aspect_ratio": 0.741
+  },
+  {
+    "filename": "crop_23732_4823.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23732_4823.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 97,
+    "aspect_ratio": 0.724
+  },
+  {
+    "filename": "crop_23734_4823.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23734_4823.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 72,
+    "aspect_ratio": 0.679
+  },
+  {
+    "filename": "crop_23735_4824.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23735_4824.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 123,
+    "aspect_ratio": 0.925
+  },
+  {
+    "filename": "crop_23738_4825.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23738_4825.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 118,
+    "aspect_ratio": 0.901
+  },
+  {
+    "filename": "crop_23741_4826.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23741_4826.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 105,
+    "aspect_ratio": 0.795
+  },
+  {
+    "filename": "crop_23744_4827.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23744_4827.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 110,
+    "aspect_ratio": 0.866
+  },
+  {
+    "filename": "crop_23747_4828.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23747_4828.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 106,
+    "aspect_ratio": 0.906
+  },
+  {
+    "filename": "crop_23750_4829.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23750_4829.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 165,
+    "aspect_ratio": 1.138
+  },
+  {
+    "filename": "crop_23753_4830.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23753_4830.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 144,
+    "aspect_ratio": 1.161
+  },
+  {
+    "filename": "crop_23777_4838.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23777_4838.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 133,
+    "aspect_ratio": 1.209
+  },
+  {
+    "filename": "crop_23779_4838.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23779_4838.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 135,
+    "aspect_ratio": 1.286
+  },
+  {
+    "filename": "crop_23780_4839.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23780_4839.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 144,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_23782_4839.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23782_4839.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 211,
+    "aspect_ratio": 2.029
+  },
+  {
+    "filename": "crop_23783_4840.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23783_4840.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 144,
+    "aspect_ratio": 0.973
+  },
+  {
+    "filename": "crop_23786_4841.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23786_4841.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 157,
+    "aspect_ratio": 1.18
+  },
+  {
+    "filename": "crop_23788_4841.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23788_4841.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 165,
+    "aspect_ratio": 1.435
+  },
+  {
+    "filename": "crop_23789_4842.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23789_4842.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 167,
+    "aspect_ratio": 1.128
+  },
+  {
+    "filename": "crop_23792_4843.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23792_4843.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 157,
+    "aspect_ratio": 1.172
+  },
+  {
+    "filename": "crop_23795_4844.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23795_4844.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 157,
+    "aspect_ratio": 1.121
+  },
+  {
+    "filename": "crop_23798_4845.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23798_4845.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 160,
+    "aspect_ratio": 1.143
+  },
+  {
+    "filename": "crop_23800_4845.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23800_4845.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 161,
+    "aspect_ratio": 1.425
+  },
+  {
+    "filename": "crop_23801_4846.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23801_4846.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 141,
+    "width": 185,
+    "aspect_ratio": 1.312
+  },
+  {
+    "filename": "crop_23803_4846.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23803_4846.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 170,
+    "aspect_ratio": 1.635
+  },
+  {
+    "filename": "crop_23804_4847.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23804_4847.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 211,
+    "aspect_ratio": 1.586
+  },
+  {
+    "filename": "crop_23806_4847.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23806_4847.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 151,
+    "aspect_ratio": 1.28
+  },
+  {
+    "filename": "crop_23807_4848.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23807_4848.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 175,
+    "aspect_ratio": 1.4
+  },
+  {
+    "filename": "crop_23809_4848.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23809_4848.png",
+    "alt_m": 19.29905882352941,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 158,
+    "aspect_ratio": 1.398
+  },
+  {
+    "filename": "crop_23810_4849.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23810_4849.png",
+    "alt_m": 18.999073453215484,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 166,
+    "aspect_ratio": 1.431
+  },
+  {
+    "filename": "crop_23812_4849.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23812_4849.png",
+    "alt_m": 18.999073453215484,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 159,
+    "aspect_ratio": 1.359
+  },
+  {
+    "filename": "crop_23813_4850.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23813_4850.png",
+    "alt_m": 18.999073453215484,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 177,
+    "aspect_ratio": 1.702
+  },
+  {
+    "filename": "crop_23815_4850.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23815_4850.png",
+    "alt_m": 18.999073453215484,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 152,
+    "aspect_ratio": 1.086
+  },
+  {
+    "filename": "crop_23816_4851.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23816_4851.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 178,
+    "aspect_ratio": 1.664
+  },
+  {
+    "filename": "crop_23818_4851.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23818_4851.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 158,
+    "aspect_ratio": 1.206
+  },
+  {
+    "filename": "crop_23819_4852.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23819_4852.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 175,
+    "aspect_ratio": 1.606
+  },
+  {
+    "filename": "crop_23821_4852.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23821_4852.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 142,
+    "width": 141,
+    "aspect_ratio": 0.993
+  },
+  {
+    "filename": "crop_23822_4853.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23822_4853.png",
+    "alt_m": 18.099117342273697,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 209,
+    "aspect_ratio": 1.646
+  },
+  {
+    "filename": "crop_23824_4853.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23824_4853.png",
+    "alt_m": 18.099117342273697,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 139,
+    "width": 145,
+    "aspect_ratio": 1.043
+  },
+  {
+    "filename": "crop_23825_4854.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23825_4854.png",
+    "alt_m": 18.099117342273697,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 212,
+    "aspect_ratio": 1.594
+  },
+  {
+    "filename": "crop_23827_4854.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23827_4854.png",
+    "alt_m": 18.099117342273697,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 132,
+    "aspect_ratio": 0.943
+  },
+  {
+    "filename": "crop_23828_4855.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23828_4855.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 203,
+    "aspect_ratio": 1.538
+  },
+  {
+    "filename": "crop_23830_4855.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23830_4855.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 151,
+    "width": 122,
+    "aspect_ratio": 0.808
+  },
+  {
+    "filename": "crop_23831_4856.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23831_4856.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 169,
+    "aspect_ratio": 1.28
+  },
+  {
+    "filename": "crop_23833_4856.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23833_4856.png",
+    "alt_m": 18.29910758914965,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 115,
+    "aspect_ratio": 0.793
+  },
+  {
+    "filename": "crop_23834_4857.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23834_4857.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 186,
+    "aspect_ratio": 1.398
+  },
+  {
+    "filename": "crop_23836_4857.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23836_4857.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 114,
+    "aspect_ratio": 0.838
+  },
+  {
+    "filename": "crop_23837_4858.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23837_4858.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 196,
+    "aspect_ratio": 1.485
+  },
+  {
+    "filename": "crop_23839_4858.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23839_4858.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 109,
+    "aspect_ratio": 0.82
+  },
+  {
+    "filename": "crop_23840_4859.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23840_4859.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 185,
+    "aspect_ratio": 1.504
+  },
+  {
+    "filename": "crop_23842_4859.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23842_4859.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 130,
+    "width": 100,
+    "aspect_ratio": 0.769
+  },
+  {
+    "filename": "crop_23843_4860.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23843_4860.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 174,
+    "aspect_ratio": 1.5
+  },
+  {
+    "filename": "crop_23845_4860.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23845_4860.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 182,
+    "width": 90,
+    "aspect_ratio": 0.495
+  },
+  {
+    "filename": "crop_23846_4861.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23846_4861.png",
+    "alt_m": 23.998829625114293,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 167,
+    "aspect_ratio": 1.518
+  },
+  {
+    "filename": "crop_23848_4861.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23848_4861.png",
+    "alt_m": 23.998829625114293,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 162,
+    "width": 88,
+    "aspect_ratio": 0.543
+  },
+  {
+    "filename": "crop_23849_4862.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23849_4862.png",
+    "alt_m": 23.998829625114293,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 168,
+    "aspect_ratio": 1.487
+  },
+  {
+    "filename": "crop_23851_4862.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23851_4862.png",
+    "alt_m": 23.998829625114293,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 165,
+    "width": 89,
+    "aspect_ratio": 0.539
+  },
+  {
+    "filename": "crop_23852_4863.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23852_4863.png",
+    "alt_m": 25.398761353245963,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 170,
+    "aspect_ratio": 1.466
+  },
+  {
+    "filename": "crop_23854_4863.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23854_4863.png",
+    "alt_m": 25.398761353245963,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 152,
+    "width": 78,
+    "aspect_ratio": 0.513
+  },
+  {
+    "filename": "crop_23855_4864.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23855_4864.png",
+    "alt_m": 25.398761353245963,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 171,
+    "aspect_ratio": 1.513
+  },
+  {
+    "filename": "crop_23857_4864.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_23857_4864.png",
+    "alt_m": 25.398761353245963,
+    "pitch_deg": 51.6,
+    "pose_state": "active_swim",
+    "height": 143,
+    "width": 71,
+    "aspect_ratio": 0.497
+  },
+  {
+    "filename": "crop_69942_10221.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_69942_10221.png",
+    "alt_m": 12.499390429747027,
+    "pitch_deg": 31.4,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 160,
+    "aspect_ratio": 1.368
+  },
+  {
+    "filename": "crop_69963_10222.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_69963_10222.png",
+    "alt_m": 12.599385553185003,
+    "pitch_deg": 31.4,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 91,
+    "aspect_ratio": 0.867
+  },
+  {
+    "filename": "crop_69993_10225.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_69993_10225.png",
+    "alt_m": 13.099361170374886,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 122,
+    "aspect_ratio": 0.924
+  },
+  {
+    "filename": "crop_70006_10226.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70006_10226.png",
+    "alt_m": 13.199356293812862,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 149,
+    "width": 126,
+    "aspect_ratio": 0.846
+  },
+  {
+    "filename": "crop_70020_10227.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70020_10227.png",
+    "alt_m": 13.199356293812862,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 65,
+    "aspect_ratio": 0.556
+  },
+  {
+    "filename": "crop_70075_10231.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70075_10231.png",
+    "alt_m": 13.199356293812862,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 100,
+    "aspect_ratio": 0.667
+  },
+  {
+    "filename": "crop_70089_10232.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70089_10232.png",
+    "alt_m": 13.399346540688814,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 110,
+    "aspect_ratio": 1.028
+  },
+  {
+    "filename": "crop_70128_10235.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70128_10235.png",
+    "alt_m": 13.99931728131667,
+    "pitch_deg": 31.5,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 93,
+    "aspect_ratio": 0.823
+  },
+  {
+    "filename": "crop_70268_10246.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70268_10246.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 40.7,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 54,
+    "aspect_ratio": 0.478
+  },
+  {
+    "filename": "crop_70276_10247.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70276_10247.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 40.7,
+    "pose_state": "active_swim",
+    "height": 130,
+    "width": 65,
+    "aspect_ratio": 0.5
+  },
+  {
+    "filename": "crop_70311_10249.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70311_10249.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 40.7,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 104,
+    "aspect_ratio": 0.839
+  },
+  {
+    "filename": "crop_70323_10250.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70323_10250.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 142,
+    "width": 91,
+    "aspect_ratio": 0.641
+  },
+  {
+    "filename": "crop_70359_10253.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70359_10253.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 146,
+    "width": 104,
+    "aspect_ratio": 0.712
+  },
+  {
+    "filename": "crop_70360_10254.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70360_10254.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 108,
+    "aspect_ratio": 1.019
+  },
+  {
+    "filename": "crop_70371_10254.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70371_10254.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 251,
+    "width": 141,
+    "aspect_ratio": 0.562
+  },
+  {
+    "filename": "crop_70383_10255.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70383_10255.png",
+    "alt_m": 18.79908320633953,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 256,
+    "width": 108,
+    "aspect_ratio": 0.422
+  },
+  {
+    "filename": "crop_70395_10256.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70395_10256.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 201,
+    "width": 122,
+    "aspect_ratio": 0.607
+  },
+  {
+    "filename": "crop_70407_10257.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70407_10257.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 89,
+    "aspect_ratio": 0.73
+  },
+  {
+    "filename": "crop_70418_10258.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70418_10258.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 88,
+    "aspect_ratio": 0.779
+  },
+  {
+    "filename": "crop_70428_10259.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70428_10259.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 65,
+    "aspect_ratio": 0.625
+  },
+  {
+    "filename": "crop_70438_10260.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70438_10260.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 83,
+    "aspect_ratio": 0.624
+  },
+  {
+    "filename": "crop_70449_10261.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70449_10261.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 126,
+    "aspect_ratio": 1.2
+  },
+  {
+    "filename": "crop_70461_10262.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70461_10262.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 133,
+    "aspect_ratio": 1.177
+  },
+  {
+    "filename": "crop_70463_10262.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70463_10262.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 124,
+    "aspect_ratio": 1.181
+  },
+  {
+    "filename": "crop_70465_10262.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70465_10262.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 127,
+    "aspect_ratio": 1.176
+  },
+  {
+    "filename": "crop_70471_10263.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70471_10263.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 46.4,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 97,
+    "aspect_ratio": 0.836
+  },
+  {
+    "filename": "crop_70479_10264.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70479_10264.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 98,
+    "aspect_ratio": 0.86
+  },
+  {
+    "filename": "crop_70480_10264.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70480_10264.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 87,
+    "aspect_ratio": 0.757
+  },
+  {
+    "filename": "crop_70481_10264.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70481_10264.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 140,
+    "aspect_ratio": 1.346
+  },
+  {
+    "filename": "crop_70484_10264.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70484_10264.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 138,
+    "width": 130,
+    "aspect_ratio": 0.942
+  },
+  {
+    "filename": "crop_70491_10265.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70491_10265.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 209,
+    "width": 166,
+    "aspect_ratio": 0.794
+  },
+  {
+    "filename": "crop_70492_10265.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70492_10265.png",
+    "alt_m": 18.599092959463576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 92,
+    "aspect_ratio": 0.773
+  },
+  {
+    "filename": "crop_70496_10266.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70496_10266.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 202,
+    "aspect_ratio": 1.772
+  },
+  {
+    "filename": "crop_70497_10266.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70497_10266.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 126,
+    "aspect_ratio": 1.156
+  },
+  {
+    "filename": "crop_70499_10266.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70499_10266.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 165,
+    "width": 88,
+    "aspect_ratio": 0.533
+  },
+  {
+    "filename": "crop_70500_10266.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70500_10266.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 66,
+    "aspect_ratio": 0.569
+  },
+  {
+    "filename": "crop_70505_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70505_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 208,
+    "aspect_ratio": 1.705
+  },
+  {
+    "filename": "crop_70506_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70506_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 101,
+    "aspect_ratio": 0.918
+  },
+  {
+    "filename": "crop_70508_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70508_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 106,
+    "aspect_ratio": 0.736
+  },
+  {
+    "filename": "crop_70509_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70509_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 64,
+    "aspect_ratio": 0.582
+  },
+  {
+    "filename": "crop_70511_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70511_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 156,
+    "width": 165,
+    "aspect_ratio": 1.058
+  },
+  {
+    "filename": "crop_70512_10267.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70512_10267.png",
+    "alt_m": 18.4990978360256,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 141,
+    "aspect_ratio": 1.185
+  },
+  {
+    "filename": "crop_70517_10268.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70517_10268.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 157,
+    "aspect_ratio": 1.266
+  },
+  {
+    "filename": "crop_70518_10268.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70518_10268.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 177,
+    "width": 92,
+    "aspect_ratio": 0.52
+  },
+  {
+    "filename": "crop_70520_10268.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70520_10268.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 134,
+    "aspect_ratio": 1.276
+  },
+  {
+    "filename": "crop_70521_10268.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70521_10268.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 135,
+    "width": 156,
+    "aspect_ratio": 1.156
+  },
+  {
+    "filename": "crop_70526_10269.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70526_10269.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 175,
+    "width": 114,
+    "aspect_ratio": 0.651
+  },
+  {
+    "filename": "crop_70529_10269.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70529_10269.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 116,
+    "aspect_ratio": 1.084
+  },
+  {
+    "filename": "crop_70532_10269.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70532_10269.png",
+    "alt_m": 17.899127095397745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 174,
+    "aspect_ratio": 1.475
+  },
+  {
+    "filename": "crop_70541_10270.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70541_10270.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 139,
+    "aspect_ratio": 1.168
+  },
+  {
+    "filename": "crop_70542_10270.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70542_10270.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 116,
+    "aspect_ratio": 0.885
+  },
+  {
+    "filename": "crop_70544_10270.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70544_10270.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 141,
+    "width": 179,
+    "aspect_ratio": 1.27
+  },
+  {
+    "filename": "crop_70545_10270.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70545_10270.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 140,
+    "aspect_ratio": 1.197
+  },
+  {
+    "filename": "crop_70554_10271.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70554_10271.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 141,
+    "aspect_ratio": 1.185
+  },
+  {
+    "filename": "crop_70555_10271.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70555_10271.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 191,
+    "aspect_ratio": 1.553
+  },
+  {
+    "filename": "crop_70558_10271.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70558_10271.png",
+    "alt_m": 16.3992002438281,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 130,
+    "aspect_ratio": 1.066
+  },
+  {
+    "filename": "crop_70565_10272.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70565_10272.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 130,
+    "aspect_ratio": 1.238
+  },
+  {
+    "filename": "crop_70566_10272.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70566_10272.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 183,
+    "aspect_ratio": 1.464
+  },
+  {
+    "filename": "crop_70568_10272.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70568_10272.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 178,
+    "aspect_ratio": 1.359
+  },
+  {
+    "filename": "crop_70574_10272.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70574_10272.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 130,
+    "aspect_ratio": 1.215
+  },
+  {
+    "filename": "crop_70580_10273.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70580_10273.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 223,
+    "width": 170,
+    "aspect_ratio": 0.762
+  },
+  {
+    "filename": "crop_70583_10273.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70583_10273.png",
+    "alt_m": 15.999219750076195,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 159,
+    "width": 127,
+    "aspect_ratio": 0.799
+  },
+  {
+    "filename": "crop_70591_10274.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70591_10274.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 99,
+    "aspect_ratio": 0.908
+  },
+  {
+    "filename": "crop_70592_10274.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70592_10274.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 208,
+    "width": 124,
+    "aspect_ratio": 0.596
+  },
+  {
+    "filename": "crop_70595_10274.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70595_10274.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 185,
+    "width": 118,
+    "aspect_ratio": 0.638
+  },
+  {
+    "filename": "crop_70601_10275.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70601_10275.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 156,
+    "aspect_ratio": 1.5
+  },
+  {
+    "filename": "crop_70604_10275.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70604_10275.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 92,
+    "aspect_ratio": 0.844
+  },
+  {
+    "filename": "crop_70605_10275.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70605_10275.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 153,
+    "width": 104,
+    "aspect_ratio": 0.68
+  },
+  {
+    "filename": "crop_70608_10275.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70608_10275.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 115,
+    "aspect_ratio": 0.966
+  },
+  {
+    "filename": "crop_70615_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70615_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 127,
+    "aspect_ratio": 1.076
+  },
+  {
+    "filename": "crop_70616_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70616_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 166,
+    "aspect_ratio": 1.443
+  },
+  {
+    "filename": "crop_70617_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70617_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 100,
+    "aspect_ratio": 0.82
+  },
+  {
+    "filename": "crop_70618_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70618_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 109,
+    "aspect_ratio": 0.879
+  },
+  {
+    "filename": "crop_70621_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70621_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 161,
+    "width": 82,
+    "aspect_ratio": 0.509
+  },
+  {
+    "filename": "crop_70623_10276.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70623_10276.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 93,
+    "aspect_ratio": 0.877
+  },
+  {
+    "filename": "crop_70628_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70628_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 113,
+    "aspect_ratio": 1.066
+  },
+  {
+    "filename": "crop_70629_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70629_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 143,
+    "aspect_ratio": 1.362
+  },
+  {
+    "filename": "crop_70630_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70630_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 104,
+    "aspect_ratio": 0.832
+  },
+  {
+    "filename": "crop_70631_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70631_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 150,
+    "aspect_ratio": 1.293
+  },
+  {
+    "filename": "crop_70634_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70634_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 196,
+    "width": 58,
+    "aspect_ratio": 0.296
+  },
+  {
+    "filename": "crop_70638_10277.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70638_10277.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 127,
+    "aspect_ratio": 1.155
+  },
+  {
+    "filename": "crop_70640_10278.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70640_10278.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 131,
+    "aspect_ratio": 1.191
+  },
+  {
+    "filename": "crop_70641_10278.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70641_10278.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 133,
+    "aspect_ratio": 1.255
+  },
+  {
+    "filename": "crop_70643_10278.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70643_10278.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 116,
+    "aspect_ratio": 0.853
+  },
+  {
+    "filename": "crop_70644_10278.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70644_10278.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 212,
+    "width": 125,
+    "aspect_ratio": 0.59
+  },
+  {
+    "filename": "crop_70647_10278.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70647_10278.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 65,
+    "aspect_ratio": 0.512
+  },
+  {
+    "filename": "crop_70653_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70653_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 131,
+    "aspect_ratio": 1.159
+  },
+  {
+    "filename": "crop_70654_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70654_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 139,
+    "aspect_ratio": 1.275
+  },
+  {
+    "filename": "crop_70655_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70655_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 106,
+    "aspect_ratio": 0.914
+  },
+  {
+    "filename": "crop_70656_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70656_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 110,
+    "aspect_ratio": 0.833
+  },
+  {
+    "filename": "crop_70657_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70657_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 228,
+    "width": 119,
+    "aspect_ratio": 0.522
+  },
+  {
+    "filename": "crop_70660_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70660_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 168,
+    "width": 107,
+    "aspect_ratio": 0.637
+  },
+  {
+    "filename": "crop_70664_10279.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70664_10279.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 182,
+    "aspect_ratio": 1.468
+  },
+  {
+    "filename": "crop_70666_10280.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70666_10280.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 141,
+    "aspect_ratio": 1.226
+  },
+  {
+    "filename": "crop_70669_10280.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70669_10280.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 106,
+    "aspect_ratio": 0.803
+  },
+  {
+    "filename": "crop_70670_10280.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70670_10280.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 162,
+    "width": 90,
+    "aspect_ratio": 0.556
+  },
+  {
+    "filename": "crop_70673_10280.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70673_10280.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 217,
+    "width": 97,
+    "aspect_ratio": 0.447
+  },
+  {
+    "filename": "crop_70677_10280.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70677_10280.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 158,
+    "aspect_ratio": 1.386
+  },
+  {
+    "filename": "crop_70679_10281.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70679_10281.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 107,
+    "aspect_ratio": 0.856
+  },
+  {
+    "filename": "crop_70680_10281.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70680_10281.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 150,
+    "aspect_ratio": 1.429
+  },
+  {
+    "filename": "crop_70682_10281.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70682_10281.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 104,
+    "aspect_ratio": 0.743
+  },
+  {
+    "filename": "crop_70683_10281.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70683_10281.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 127,
+    "aspect_ratio": 0.882
+  },
+  {
+    "filename": "crop_70686_10281.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70686_10281.png",
+    "alt_m": 15.699234379762267,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 134,
+    "aspect_ratio": 0.957
+  },
+  {
+    "filename": "crop_70692_10282.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70692_10282.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 116,
+    "aspect_ratio": 0.928
+  },
+  {
+    "filename": "crop_70693_10282.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70693_10282.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 156,
+    "aspect_ratio": 1.279
+  },
+  {
+    "filename": "crop_70695_10282.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70695_10282.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 101,
+    "aspect_ratio": 0.759
+  },
+  {
+    "filename": "crop_70696_10282.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70696_10282.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 209,
+    "width": 150,
+    "aspect_ratio": 0.718
+  },
+  {
+    "filename": "crop_70699_10282.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70699_10282.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 142,
+    "width": 117,
+    "aspect_ratio": 0.824
+  },
+  {
+    "filename": "crop_70705_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70705_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 108,
+    "aspect_ratio": 0.85
+  },
+  {
+    "filename": "crop_70706_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70706_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 150,
+    "aspect_ratio": 1.19
+  },
+  {
+    "filename": "crop_70708_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70708_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 115,
+    "aspect_ratio": 0.846
+  },
+  {
+    "filename": "crop_70709_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70709_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 227,
+    "width": 165,
+    "aspect_ratio": 0.727
+  },
+  {
+    "filename": "crop_70712_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70712_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 187,
+    "width": 75,
+    "aspect_ratio": 0.401
+  },
+  {
+    "filename": "crop_70716_10283.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70716_10283.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 152,
+    "aspect_ratio": 1.206
+  },
+  {
+    "filename": "crop_70718_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70718_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 105,
+    "aspect_ratio": 0.795
+  },
+  {
+    "filename": "crop_70719_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70719_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 144,
+    "aspect_ratio": 1.22
+  },
+  {
+    "filename": "crop_70720_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70720_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 127,
+    "aspect_ratio": 0.962
+  },
+  {
+    "filename": "crop_70721_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70721_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 114,
+    "aspect_ratio": 0.851
+  },
+  {
+    "filename": "crop_70722_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70722_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 161,
+    "aspect_ratio": 1.11
+  },
+  {
+    "filename": "crop_70725_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70725_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 231,
+    "width": 70,
+    "aspect_ratio": 0.303
+  },
+  {
+    "filename": "crop_70729_10284.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70729_10284.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 156,
+    "aspect_ratio": 1.486
+  },
+  {
+    "filename": "crop_70731_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70731_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 124,
+    "width": 101,
+    "aspect_ratio": 0.815
+  },
+  {
+    "filename": "crop_70732_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70732_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 171,
+    "aspect_ratio": 1.555
+  },
+  {
+    "filename": "crop_70734_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70734_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 109,
+    "aspect_ratio": 0.832
+  },
+  {
+    "filename": "crop_70735_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70735_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 109,
+    "aspect_ratio": 0.94
+  },
+  {
+    "filename": "crop_70738_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70738_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 99,
+    "aspect_ratio": 0.683
+  },
+  {
+    "filename": "crop_70742_10285.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70742_10285.png",
+    "alt_m": 15.799229503200243,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 149,
+    "aspect_ratio": 1.367
+  },
+  {
+    "filename": "crop_70744_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70744_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 153,
+    "aspect_ratio": 1.02
+  },
+  {
+    "filename": "crop_70745_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70745_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 143,
+    "width": 97,
+    "aspect_ratio": 0.678
+  },
+  {
+    "filename": "crop_70746_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70746_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 125,
+    "aspect_ratio": 1.025
+  },
+  {
+    "filename": "crop_70747_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70747_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 144,
+    "width": 131,
+    "aspect_ratio": 0.91
+  },
+  {
+    "filename": "crop_70749_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70749_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 100,
+    "aspect_ratio": 0.87
+  },
+  {
+    "filename": "crop_70752_10286.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70752_10286.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 81,
+    "aspect_ratio": 0.686
+  },
+  {
+    "filename": "crop_70757_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70757_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 134,
+    "width": 115,
+    "aspect_ratio": 0.858
+  },
+  {
+    "filename": "crop_70758_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70758_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 115,
+    "aspect_ratio": 0.943
+  },
+  {
+    "filename": "crop_70759_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70759_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 119,
+    "aspect_ratio": 1.017
+  },
+  {
+    "filename": "crop_70760_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70760_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 165,
+    "width": 122,
+    "aspect_ratio": 0.739
+  },
+  {
+    "filename": "crop_70762_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70762_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 101,
+    "aspect_ratio": 0.828
+  },
+  {
+    "filename": "crop_70765_10287.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70765_10287.png",
+    "alt_m": 15.89922462663822,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 90,
+    "aspect_ratio": 0.833
+  },
+  {
+    "filename": "crop_70772_10288.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70772_10288.png",
+    "alt_m": 16.99917098445596,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 109,
+    "aspect_ratio": 1.028
+  },
+  {
+    "filename": "crop_70773_10288.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70773_10288.png",
+    "alt_m": 16.99917098445596,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 187,
+    "width": 101,
+    "aspect_ratio": 0.54
+  },
+  {
+    "filename": "crop_70775_10288.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70775_10288.png",
+    "alt_m": 16.99917098445596,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 93,
+    "aspect_ratio": 0.699
+  },
+  {
+    "filename": "crop_70786_10289.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70786_10289.png",
+    "alt_m": 16.99917098445596,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 67,
+    "aspect_ratio": 0.573
+  },
+  {
+    "filename": "crop_70788_10289.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70788_10289.png",
+    "alt_m": 16.99917098445596,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 109,
+    "aspect_ratio": 0.94
+  },
+  {
+    "filename": "crop_70799_10290.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70799_10290.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 65,
+    "aspect_ratio": 0.528
+  },
+  {
+    "filename": "crop_70801_10290.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70801_10290.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 108,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_70812_10291.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70812_10291.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 61,
+    "aspect_ratio": 0.48
+  },
+  {
+    "filename": "crop_70825_10292.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70825_10292.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 61,
+    "aspect_ratio": 0.521
+  },
+  {
+    "filename": "crop_70838_10293.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70838_10293.png",
+    "alt_m": 20.099019811033223,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 55,
+    "aspect_ratio": 0.519
+  },
+  {
+    "filename": "crop_70851_10294.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70851_10294.png",
+    "alt_m": 20.29901005790917,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 56,
+    "aspect_ratio": 0.483
+  },
+  {
+    "filename": "crop_70853_10294.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70853_10294.png",
+    "alt_m": 20.29901005790917,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 84,
+    "aspect_ratio": 0.792
+  },
+  {
+    "filename": "crop_70864_10295.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70864_10295.png",
+    "alt_m": 20.29901005790917,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 49,
+    "aspect_ratio": 0.35
+  },
+  {
+    "filename": "crop_70877_10296.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70877_10296.png",
+    "alt_m": 20.39900518134715,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 54,
+    "aspect_ratio": 0.439
+  },
+  {
+    "filename": "crop_70903_10298.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70903_10298.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 71,
+    "aspect_ratio": 0.664
+  },
+  {
+    "filename": "crop_70916_10299.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70916_10299.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 75,
+    "aspect_ratio": 0.694
+  },
+  {
+    "filename": "crop_70918_10299.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70918_10299.png",
+    "alt_m": 22.398907650106683,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 135,
+    "aspect_ratio": 1.164
+  },
+  {
+    "filename": "crop_70925_10300.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70925_10300.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 118,
+    "aspect_ratio": 1.113
+  },
+  {
+    "filename": "crop_70931_10300.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70931_10300.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 139,
+    "width": 152,
+    "aspect_ratio": 1.094
+  },
+  {
+    "filename": "crop_70933_10300.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70933_10300.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 124,
+    "aspect_ratio": 1.088
+  },
+  {
+    "filename": "crop_70938_10301.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70938_10301.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 135,
+    "aspect_ratio": 0.964
+  },
+  {
+    "filename": "crop_70942_10301.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70942_10301.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 193,
+    "aspect_ratio": 1.379
+  },
+  {
+    "filename": "crop_70944_10301.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70944_10301.png",
+    "alt_m": 22.798888143858576,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 134,
+    "aspect_ratio": 1.241
+  },
+  {
+    "filename": "crop_70950_10302.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70950_10302.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 135,
+    "width": 158,
+    "aspect_ratio": 1.17
+  },
+  {
+    "filename": "crop_70954_10302.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70954_10302.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 183,
+    "aspect_ratio": 1.262
+  },
+  {
+    "filename": "crop_70968_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70968_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 88,
+    "aspect_ratio": 0.8
+  },
+  {
+    "filename": "crop_70970_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70970_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 150,
+    "aspect_ratio": 1.389
+  },
+  {
+    "filename": "crop_70971_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70971_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 125,
+    "width": 204,
+    "aspect_ratio": 1.632
+  },
+  {
+    "filename": "crop_70972_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70972_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 118,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_70973_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70973_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 209,
+    "aspect_ratio": 1.99
+  },
+  {
+    "filename": "crop_70974_10303.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70974_10303.png",
+    "alt_m": 22.49890277354465,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 142,
+    "aspect_ratio": 1.327
+  },
+  {
+    "filename": "crop_70981_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70981_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 75,
+    "aspect_ratio": 0.694
+  },
+  {
+    "filename": "crop_70983_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70983_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 162,
+    "aspect_ratio": 1.473
+  },
+  {
+    "filename": "crop_70984_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70984_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 116,
+    "aspect_ratio": 0.991
+  },
+  {
+    "filename": "crop_70985_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70985_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 90,
+    "aspect_ratio": 0.621
+  },
+  {
+    "filename": "crop_70986_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70986_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 152,
+    "width": 217,
+    "aspect_ratio": 1.428
+  },
+  {
+    "filename": "crop_70987_10304.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70987_10304.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 139,
+    "aspect_ratio": 1.311
+  },
+  {
+    "filename": "crop_70988_10305.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70988_10305.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 152,
+    "width": 197,
+    "aspect_ratio": 1.296
+  },
+  {
+    "filename": "crop_70989_10305.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70989_10305.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 87,
+    "aspect_ratio": 0.75
+  },
+  {
+    "filename": "crop_70994_10305.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70994_10305.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 114,
+    "aspect_ratio": 0.87
+  },
+  {
+    "filename": "crop_70996_10305.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_70996_10305.png",
+    "alt_m": 22.69889302042061,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 143,
+    "aspect_ratio": 1.312
+  },
+  {
+    "filename": "crop_71001_10306.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71001_10306.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 132,
+    "width": 196,
+    "aspect_ratio": 1.485
+  },
+  {
+    "filename": "crop_71003_10306.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71003_10306.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 97,
+    "aspect_ratio": 0.858
+  },
+  {
+    "filename": "crop_71007_10306.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71007_10306.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 150,
+    "aspect_ratio": 1.316
+  },
+  {
+    "filename": "crop_71013_10306.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71013_10306.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 91,
+    "aspect_ratio": 0.875
+  },
+  {
+    "filename": "crop_71014_10307.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71014_10307.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 135,
+    "aspect_ratio": 1.286
+  },
+  {
+    "filename": "crop_71016_10307.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71016_10307.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 149,
+    "width": 125,
+    "aspect_ratio": 0.839
+  },
+  {
+    "filename": "crop_71026_10307.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71026_10307.png",
+    "alt_m": 22.098922279792745,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 168,
+    "width": 73,
+    "aspect_ratio": 0.435
+  },
+  {
+    "filename": "crop_71027_10308.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71027_10308.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 93,
+    "aspect_ratio": 0.886
+  },
+  {
+    "filename": "crop_71028_10308.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71028_10308.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 117,
+    "aspect_ratio": 1.083
+  },
+  {
+    "filename": "crop_71029_10308.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71029_10308.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 108,
+    "aspect_ratio": 0.915
+  },
+  {
+    "filename": "crop_71039_10308.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71039_10308.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 88,
+    "aspect_ratio": 0.693
+  },
+  {
+    "filename": "crop_71040_10309.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71040_10309.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 61,
+    "aspect_ratio": 0.555
+  },
+  {
+    "filename": "crop_71047_10309.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71047_10309.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 130,
+    "width": 71,
+    "aspect_ratio": 0.546
+  },
+  {
+    "filename": "crop_71052_10309.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71052_10309.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 82,
+    "aspect_ratio": 0.554
+  },
+  {
+    "filename": "crop_71053_10310.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71053_10310.png",
+    "alt_m": 20.998975921975006,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 134,
+    "aspect_ratio": 1.229
+  },
+  {
+    "filename": "crop_71056_10310.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71056_10310.png",
+    "alt_m": 20.998975921975006,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 168,
+    "width": 197,
+    "aspect_ratio": 1.173
+  },
+  {
+    "filename": "crop_71069_10311.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71069_10311.png",
+    "alt_m": 20.998975921975006,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 162,
+    "width": 208,
+    "aspect_ratio": 1.284
+  },
+  {
+    "filename": "crop_71072_10311.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71072_10311.png",
+    "alt_m": 20.998975921975006,
+    "pitch_deg": 52.0,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 81,
+    "aspect_ratio": 0.75
+  },
+  {
+    "filename": "crop_71082_10312.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71082_10312.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 51.1,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 141,
+    "aspect_ratio": 0.953
+  },
+  {
+    "filename": "crop_71094_10313.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71094_10313.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 51.1,
+    "pose_state": "active_swim",
+    "height": 130,
+    "width": 119,
+    "aspect_ratio": 0.915
+  },
+  {
+    "filename": "crop_71108_10314.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71108_10314.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 48.5,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 125,
+    "aspect_ratio": 1.168
+  },
+  {
+    "filename": "crop_71126_10315.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71126_10315.png",
+    "alt_m": 21.198966168850955,
+    "pitch_deg": 48.5,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 162,
+    "aspect_ratio": 1.5
+  },
+  {
+    "filename": "crop_71656_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71656_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 235,
+    "aspect_ratio": 2.26
+  },
+  {
+    "filename": "crop_71660_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71660_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 124,
+    "aspect_ratio": 1.192
+  },
+  {
+    "filename": "crop_71661_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71661_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 142,
+    "aspect_ratio": 1.291
+  },
+  {
+    "filename": "crop_71662_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71662_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 237,
+    "aspect_ratio": 2.236
+  },
+  {
+    "filename": "crop_71663_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71663_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 118,
+    "width": 179,
+    "aspect_ratio": 1.517
+  },
+  {
+    "filename": "crop_71664_10356.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71664_10356.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 135,
+    "width": 149,
+    "aspect_ratio": 1.104
+  },
+  {
+    "filename": "crop_71672_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71672_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 298,
+    "aspect_ratio": 2.569
+  },
+  {
+    "filename": "crop_71674_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71674_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 166,
+    "width": 192,
+    "aspect_ratio": 1.157
+  },
+  {
+    "filename": "crop_71675_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71675_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 149,
+    "aspect_ratio": 1.284
+  },
+  {
+    "filename": "crop_71676_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71676_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 234,
+    "aspect_ratio": 2.127
+  },
+  {
+    "filename": "crop_71677_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71677_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 186,
+    "aspect_ratio": 1.603
+  },
+  {
+    "filename": "crop_71678_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71678_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 168,
+    "width": 202,
+    "aspect_ratio": 1.202
+  },
+  {
+    "filename": "crop_71679_10357.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71679_10357.png",
+    "alt_m": 7.899614751600121,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 191,
+    "aspect_ratio": 1.605
+  },
+  {
+    "filename": "crop_71686_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71686_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 275,
+    "aspect_ratio": 1.964
+  },
+  {
+    "filename": "crop_71688_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71688_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 171,
+    "width": 227,
+    "aspect_ratio": 1.327
+  },
+  {
+    "filename": "crop_71689_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71689_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 166,
+    "aspect_ratio": 1.221
+  },
+  {
+    "filename": "crop_71690_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71690_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 240,
+    "aspect_ratio": 2.124
+  },
+  {
+    "filename": "crop_71691_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71691_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 203,
+    "aspect_ratio": 1.526
+  },
+  {
+    "filename": "crop_71692_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71692_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 167,
+    "width": 162,
+    "aspect_ratio": 0.97
+  },
+  {
+    "filename": "crop_71693_10358.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71693_10358.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 170,
+    "aspect_ratio": 1.393
+  },
+  {
+    "filename": "crop_71698_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71698_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 167,
+    "aspect_ratio": 1.518
+  },
+  {
+    "filename": "crop_71700_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71700_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 195,
+    "width": 317,
+    "aspect_ratio": 1.626
+  },
+  {
+    "filename": "crop_71701_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71701_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 82,
+    "aspect_ratio": 0.788
+  },
+  {
+    "filename": "crop_71702_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71702_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 184,
+    "width": 220,
+    "aspect_ratio": 1.196
+  },
+  {
+    "filename": "crop_71703_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71703_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 158,
+    "width": 169,
+    "aspect_ratio": 1.07
+  },
+  {
+    "filename": "crop_71704_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71704_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 333,
+    "aspect_ratio": 3.112
+  },
+  {
+    "filename": "crop_71705_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71705_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 183,
+    "width": 220,
+    "aspect_ratio": 1.202
+  },
+  {
+    "filename": "crop_71706_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71706_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 158,
+    "width": 141,
+    "aspect_ratio": 0.892
+  },
+  {
+    "filename": "crop_71707_10359.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71707_10359.png",
+    "alt_m": 7.799619628162145,
+    "pitch_deg": 33.2,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 192,
+    "aspect_ratio": 1.297
+  },
+  {
+    "filename": "crop_71712_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71712_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 151,
+    "width": 218,
+    "aspect_ratio": 1.444
+  },
+  {
+    "filename": "crop_71714_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71714_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 110,
+    "aspect_ratio": 0.902
+  },
+  {
+    "filename": "crop_71715_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71715_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 186,
+    "width": 208,
+    "aspect_ratio": 1.118
+  },
+  {
+    "filename": "crop_71716_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71716_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 183,
+    "width": 188,
+    "aspect_ratio": 1.027
+  },
+  {
+    "filename": "crop_71717_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71717_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 115,
+    "width": 390,
+    "aspect_ratio": 3.391
+  },
+  {
+    "filename": "crop_71718_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71718_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 220,
+    "width": 263,
+    "aspect_ratio": 1.195
+  },
+  {
+    "filename": "crop_71719_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71719_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 170,
+    "width": 165,
+    "aspect_ratio": 0.971
+  },
+  {
+    "filename": "crop_71720_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71720_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 219,
+    "width": 237,
+    "aspect_ratio": 1.082
+  },
+  {
+    "filename": "crop_71721_10360.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71721_10360.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 74,
+    "aspect_ratio": 0.705
+  },
+  {
+    "filename": "crop_71726_10361.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71726_10361.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 119,
+    "aspect_ratio": 0.944
+  },
+  {
+    "filename": "crop_71727_10361.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71727_10361.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 373,
+    "aspect_ratio": 2.847
+  },
+  {
+    "filename": "crop_71728_10361.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71728_10361.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 186,
+    "aspect_ratio": 1.563
+  },
+  {
+    "filename": "crop_71731_10361.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71731_10361.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 217,
+    "width": 275,
+    "aspect_ratio": 1.267
+  },
+  {
+    "filename": "crop_71732_10361.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71732_10361.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 35.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 269,
+    "aspect_ratio": 2.299
+  },
+  {
+    "filename": "crop_71735_10362.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71735_10362.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 269,
+    "width": 313,
+    "aspect_ratio": 1.164
+  },
+  {
+    "filename": "crop_71739_10363.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71739_10363.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 256,
+    "width": 323,
+    "aspect_ratio": 1.262
+  },
+  {
+    "filename": "crop_71745_10364.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71745_10364.png",
+    "alt_m": 7.599629381286193,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 131,
+    "aspect_ratio": 0.873
+  },
+  {
+    "filename": "crop_71750_10365.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71750_10365.png",
+    "alt_m": 7.599629381286193,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 162,
+    "aspect_ratio": 1.218
+  },
+  {
+    "filename": "crop_71758_10368.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71758_10368.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 150,
+    "width": 227,
+    "aspect_ratio": 1.513
+  },
+  {
+    "filename": "crop_71760_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71760_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 131,
+    "aspect_ratio": 1.26
+  },
+  {
+    "filename": "crop_71761_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71761_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 116,
+    "aspect_ratio": 1.055
+  },
+  {
+    "filename": "crop_71762_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71762_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 118,
+    "aspect_ratio": 1.135
+  },
+  {
+    "filename": "crop_71763_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71763_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 117,
+    "aspect_ratio": 1.0
+  },
+  {
+    "filename": "crop_71764_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71764_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 113,
+    "aspect_ratio": 1.027
+  },
+  {
+    "filename": "crop_71766_10369.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71766_10369.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 109,
+    "width": 98,
+    "aspect_ratio": 0.899
+  },
+  {
+    "filename": "crop_71775_10370.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71775_10370.png",
+    "alt_m": 7.399639134410241,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 188,
+    "aspect_ratio": 1.58
+  },
+  {
+    "filename": "crop_71776_10370.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71776_10370.png",
+    "alt_m": 7.399639134410241,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 157,
+    "aspect_ratio": 1.287
+  },
+  {
+    "filename": "crop_71787_10371.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71787_10371.png",
+    "alt_m": 7.399639134410241,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 159,
+    "aspect_ratio": 1.303
+  },
+  {
+    "filename": "crop_71799_10372.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71799_10372.png",
+    "alt_m": 6.499683023468454,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 122,
+    "width": 185,
+    "aspect_ratio": 1.516
+  },
+  {
+    "filename": "crop_71839_10376.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71839_10376.png",
+    "alt_m": 5.699722035964644,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 96,
+    "aspect_ratio": 0.756
+  },
+  {
+    "filename": "crop_71851_10377.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71851_10377.png",
+    "alt_m": 5.699722035964644,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 148,
+    "width": 101,
+    "aspect_ratio": 0.682
+  },
+  {
+    "filename": "crop_71862_10377.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71862_10377.png",
+    "alt_m": 5.699722035964644,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 106,
+    "width": 123,
+    "aspect_ratio": 1.16
+  },
+  {
+    "filename": "crop_71864_10378.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71864_10378.png",
+    "alt_m": 5.799717159402621,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 139,
+    "aspect_ratio": 1.022
+  },
+  {
+    "filename": "crop_71871_10378.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71871_10378.png",
+    "alt_m": 5.799717159402621,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 131,
+    "width": 140,
+    "aspect_ratio": 1.069
+  },
+  {
+    "filename": "crop_71883_10379.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71883_10379.png",
+    "alt_m": 5.799717159402621,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 186,
+    "aspect_ratio": 1.465
+  },
+  {
+    "filename": "crop_71885_10379.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71885_10379.png",
+    "alt_m": 5.799717159402621,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 145,
+    "width": 134,
+    "aspect_ratio": 0.924
+  },
+  {
+    "filename": "crop_71889_10380.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71889_10380.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 125,
+    "aspect_ratio": 1.016
+  },
+  {
+    "filename": "crop_71890_10380.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71890_10380.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 157,
+    "aspect_ratio": 1.353
+  },
+  {
+    "filename": "crop_71902_10381.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71902_10381.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 105,
+    "aspect_ratio": 0.972
+  },
+  {
+    "filename": "crop_71903_10381.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71903_10381.png",
+    "alt_m": 7.699624504724168,
+    "pitch_deg": 36.3,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 143,
+    "aspect_ratio": 1.336
+  },
+  {
+    "filename": "crop_71916_10382.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71916_10382.png",
+    "alt_m": 10.799473331301433,
+    "pitch_deg": 36.4,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 88,
+    "aspect_ratio": 0.838
+  },
+  {
+    "filename": "crop_71917_10382.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71917_10382.png",
+    "alt_m": 10.799473331301433,
+    "pitch_deg": 36.4,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 123,
+    "aspect_ratio": 1.079
+  },
+  {
+    "filename": "crop_71959_10385.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71959_10385.png",
+    "alt_m": 14.499292898506553,
+    "pitch_deg": 47.0,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 80,
+    "aspect_ratio": 0.684
+  },
+  {
+    "filename": "crop_71973_10386.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_71973_10386.png",
+    "alt_m": 18.699088082901554,
+    "pitch_deg": 47.0,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 63,
+    "aspect_ratio": 0.543
+  },
+  {
+    "filename": "crop_79892_11514.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79892_11514.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 205,
+    "aspect_ratio": 1.952
+  },
+  {
+    "filename": "crop_79904_11520.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79904_11520.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 117,
+    "width": 177,
+    "aspect_ratio": 1.513
+  },
+  {
+    "filename": "crop_79906_11521.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79906_11521.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 136,
+    "width": 186,
+    "aspect_ratio": 1.368
+  },
+  {
+    "filename": "crop_79908_11522.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79908_11522.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 169,
+    "aspect_ratio": 1.341
+  },
+  {
+    "filename": "crop_79910_11523.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79910_11523.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 127,
+    "width": 168,
+    "aspect_ratio": 1.323
+  },
+  {
+    "filename": "crop_79912_11524.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79912_11524.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 142,
+    "width": 187,
+    "aspect_ratio": 1.317
+  },
+  {
+    "filename": "crop_79914_11525.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79914_11525.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 133,
+    "width": 178,
+    "aspect_ratio": 1.338
+  },
+  {
+    "filename": "crop_79916_11526.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79916_11526.png",
+    "alt_m": 19.39905394696739,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 135,
+    "width": 187,
+    "aspect_ratio": 1.385
+  },
+  {
+    "filename": "crop_79918_11527.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79918_11527.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 140,
+    "width": 187,
+    "aspect_ratio": 1.336
+  },
+  {
+    "filename": "crop_79920_11528.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79920_11528.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 142,
+    "width": 234,
+    "aspect_ratio": 1.648
+  },
+  {
+    "filename": "crop_79922_11529.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79922_11529.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 110,
+    "width": 197,
+    "aspect_ratio": 1.791
+  },
+  {
+    "filename": "crop_79924_11530.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79924_11530.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 192,
+    "aspect_ratio": 1.778
+  },
+  {
+    "filename": "crop_79926_11531.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79926_11531.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 211,
+    "aspect_ratio": 1.715
+  },
+  {
+    "filename": "crop_79928_11532.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79928_11532.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 141,
+    "width": 218,
+    "aspect_ratio": 1.546
+  },
+  {
+    "filename": "crop_79930_11533.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79930_11533.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 126,
+    "width": 219,
+    "aspect_ratio": 1.738
+  },
+  {
+    "filename": "crop_79932_11534.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79932_11534.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 119,
+    "width": 211,
+    "aspect_ratio": 1.773
+  },
+  {
+    "filename": "crop_79934_11535.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79934_11535.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 123,
+    "width": 238,
+    "aspect_ratio": 1.935
+  },
+  {
+    "filename": "crop_79936_11536.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79936_11536.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 205,
+    "aspect_ratio": 1.916
+  },
+  {
+    "filename": "crop_79938_11537.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79938_11537.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 108,
+    "width": 210,
+    "aspect_ratio": 1.944
+  },
+  {
+    "filename": "crop_79940_11538.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79940_11538.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 107,
+    "width": 202,
+    "aspect_ratio": 1.888
+  },
+  {
+    "filename": "crop_79942_11539.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79942_11539.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 200,
+    "aspect_ratio": 1.724
+  },
+  {
+    "filename": "crop_79948_11542.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79948_11542.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 196,
+    "aspect_ratio": 1.885
+  },
+  {
+    "filename": "crop_79950_11543.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79950_11543.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 116,
+    "width": 202,
+    "aspect_ratio": 1.741
+  },
+  {
+    "filename": "crop_79952_11544.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79952_11544.png",
+    "alt_m": 19.499049070405366,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 105,
+    "width": 188,
+    "aspect_ratio": 1.79
+  },
+  {
+    "filename": "crop_79954_11545.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79954_11545.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 113,
+    "width": 203,
+    "aspect_ratio": 1.796
+  },
+  {
+    "filename": "crop_79970_11553.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79970_11553.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 236,
+    "aspect_ratio": 2.269
+  },
+  {
+    "filename": "crop_79980_11558.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79980_11558.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 104,
+    "width": 237,
+    "aspect_ratio": 2.279
+  },
+  {
+    "filename": "crop_79981_11558.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79981_11558.png",
+    "alt_m": 19.699039317281315,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 90,
+    "aspect_ratio": 0.789
+  },
+  {
+    "filename": "crop_79994_11565.png",
+    "crop_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/data/mobdrone_swimmers/crop_79994_11565.png",
+    "alt_m": 19.599044193843337,
+    "pitch_deg": 34.3,
+    "pose_state": "active_swim",
+    "height": 114,
+    "width": 193,
+    "aspect_ratio": 1.693
+  }
+]

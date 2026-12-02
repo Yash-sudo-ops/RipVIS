@@ -1,0 +1,638 @@
+{
+  "pipeline": "one-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "pose_detector_for_post_generation_mask_only": null,
+  "anatomy_aware_water_mask": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.38,
+  "reference_water_rise": 0.0,
+  "anatomy_sharpen": 0.0,
+  "surface_refine_enabled": false,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_desktop277_canvases_20261030_013635/lora",
+  "lora_scale": 1.0,
+  "guidance_scale": 7.0,
+  "life_jacket_requested": false,
+  "view": "photo",
+  "pose_variant_prompts": false,
+  "pose_offset": 0,
+  "seed_stride": 0,
+  "testing_profile": "default",
+  "reference_mask_source": null,
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise, life jacket",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame_stride": 2,
+  "frame_name_filter": null,
+  "all_ripvis_videos": false,
+  "reference_fixed_spot": false,
+  "frames": [
+    "video_106_frames_frame_0000.jpg",
+    "video_106_frames_frame_0012.jpg",
+    "video_106_frames_frame_0024.jpg",
+    "video_106_frames_frame_0036.jpg",
+    "video_106_frames_frame_0048.jpg",
+    "video_19_frames_frame_0000.jpg",
+    "video_19_frames_frame_0012.jpg",
+    "video_19_frames_frame_0024.jpg",
+    "video_19_frames_frame_0036.jpg",
+    "video_19_frames_frame_0048.jpg",
+    "video_22_frames_frame_0000.jpg",
+    "video_22_frames_frame_0012.jpg",
+    "video_22_frames_frame_0024.jpg",
+    "video_22_frames_frame_0036.jpg",
+    "video_22_frames_frame_0048.jpg",
+    "video_24_frames_frame_0000.jpg",
+    "video_24_frames_frame_0012.jpg",
+    "video_24_frames_frame_0024.jpg",
+    "video_24_frames_frame_0036.jpg",
+    "video_24_frames_frame_0048.jpg",
+    "video_7_frames_frame_0000.jpg",
+    "video_7_frames_frame_0012.jpg",
+    "video_7_frames_frame_0024.jpg",
+    "video_7_frames_frame_0036.jpg",
+    "video_7_frames_frame_0048.jpg",
+    "video_90_frames_frame_0000.jpg",
+    "video_90_frames_frame_0012.jpg",
+    "video_90_frames_frame_0024.jpg",
+    "video_90_frames_frame_0036.jpg",
+    "video_90_frames_frame_0048.jpg",
+    "video_91_frames_frame_0000.jpg",
+    "video_91_frames_frame_0012.jpg",
+    "video_91_frames_frame_0024.jpg",
+    "video_91_frames_frame_0036.jpg",
+    "video_91_frames_frame_0048.jpg",
+    "video_94_frames_frame_0000.jpg",
+    "video_94_frames_frame_0012.jpg",
+    "video_94_frames_frame_0024.jpg",
+    "video_94_frames_frame_0036.jpg",
+    "video_94_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 12007,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.079,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        907,
+        753
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          508,
+          503
+        ],
+        "angle_deg": 82.83,
+        "axes": [
+          330,
+          211
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 22014,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.111,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_106_frames_frame_0024.jpg",
+      "center": [
+        707,
+        549
+      ],
+      "swimmer_length_px": 83,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          512,
+          519
+        ],
+        "angle_deg": 63.21,
+        "axes": [
+          366,
+          227
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 32021,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.202,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_106_frames_frame_0048.jpg",
+      "center": [
+        403,
+        876
+      ],
+      "swimmer_length_px": 86,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          506,
+          502
+        ],
+        "angle_deg": 50.94,
+        "axes": [
+          370,
+          226
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 42028,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.012,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0012.jpg",
+      "center": [
+        872,
+        392
+      ],
+      "swimmer_length_px": 88,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          501,
+          515
+        ],
+        "angle_deg": 47.6,
+        "axes": [
+          352,
+          208
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "seed": 52035,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.151,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        387,
+        185
+      ],
+      "swimmer_length_px": 90,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          512,
+          528
+        ],
+        "angle_deg": 82.65,
+        "axes": [
+          334,
+          244
+        ]
+      }
+    },
+    {
+      "candidate": 5,
+      "seed": 62042,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.179,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_22_frames_frame_0000.jpg",
+      "center": [
+        386,
+        329
+      ],
+      "swimmer_length_px": 92,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          512,
+          500
+        ],
+        "angle_deg": 158.22,
+        "axes": [
+          335,
+          208
+        ]
+      }
+    },
+    {
+      "candidate": 6,
+      "seed": 72049,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.165,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_22_frames_frame_0024.jpg",
+      "center": [
+        848,
+        250
+      ],
+      "swimmer_length_px": 94,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          526,
+          517
+        ],
+        "angle_deg": -122.6,
+        "axes": [
+          321,
+          237
+        ]
+      }
+    },
+    {
+      "candidate": 7,
+      "seed": 82056,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.117,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_22_frames_frame_0048.jpg",
+      "center": [
+        1045,
+        232
+      ],
+      "swimmer_length_px": 97,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          508,
+          530
+        ],
+        "angle_deg": 20.86,
+        "axes": [
+          346,
+          229
+        ]
+      }
+    },
+    {
+      "candidate": 8,
+      "seed": 92063,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.062,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_24_frames_frame_0012.jpg",
+      "center": [
+        806,
+        360
+      ],
+      "swimmer_length_px": 99,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          501,
+          498
+        ],
+        "angle_deg": 13.9,
+        "axes": [
+          340,
+          250
+        ]
+      }
+    },
+    {
+      "candidate": 9,
+      "seed": 102070,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.004,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_24_frames_frame_0036.jpg",
+      "center": [
+        803,
+        201
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          520,
+          524
+        ],
+        "angle_deg": 26.0,
+        "axes": [
+          346,
+          238
+        ]
+      }
+    },
+    {
+      "candidate": 10,
+      "seed": 112077,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.252,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_7_frames_frame_0000.jpg",
+      "center": [
+        760,
+        236
+      ],
+      "swimmer_length_px": 83,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          511,
+          503
+        ],
+        "angle_deg": -110.62,
+        "axes": [
+          366,
+          242
+        ]
+      }
+    },
+    {
+      "candidate": 11,
+      "seed": 122084,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.284,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_7_frames_frame_0024.jpg",
+      "center": [
+        564,
+        389
+      ],
+      "swimmer_length_px": 86,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          516,
+          499
+        ],
+        "angle_deg": 172.69,
+        "axes": [
+          367,
+          239
+        ]
+      }
+    },
+    {
+      "candidate": 12,
+      "seed": 132091,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.044,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_7_frames_frame_0048.jpg",
+      "center": [
+        771,
+        863
+      ],
+      "swimmer_length_px": 88,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          499,
+          495
+        ],
+        "angle_deg": -65.2,
+        "axes": [
+          337,
+          225
+        ]
+      }
+    },
+    {
+      "candidate": 13,
+      "seed": 142098,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.015,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_90_frames_frame_0012.jpg",
+      "center": [
+        1454,
+        684
+      ],
+      "swimmer_length_px": 90,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          494,
+          493
+        ],
+        "angle_deg": -168.05,
+        "axes": [
+          334,
+          254
+        ]
+      }
+    },
+    {
+      "candidate": 14,
+      "seed": 152105,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.002,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_90_frames_frame_0036.jpg",
+      "center": [
+        2811,
+        1059
+      ],
+      "swimmer_length_px": 92,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          504,
+          522
+        ],
+        "angle_deg": -106.8,
+        "axes": [
+          339,
+          221
+        ]
+      }
+    },
+    {
+      "candidate": 15,
+      "seed": 162112,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.04,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_91_frames_frame_0000.jpg",
+      "center": [
+        913,
+        860
+      ],
+      "swimmer_length_px": 94,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          514,
+          496
+        ],
+        "angle_deg": 143.86,
+        "axes": [
+          359,
+          212
+        ]
+      }
+    },
+    {
+      "candidate": 16,
+      "seed": 172119,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.25,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_91_frames_frame_0024.jpg",
+      "center": [
+        505,
+        899
+      ],
+      "swimmer_length_px": 97,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          525,
+          527
+        ],
+        "angle_deg": -60.52,
+        "axes": [
+          367,
+          232
+        ]
+      }
+    },
+    {
+      "candidate": 17,
+      "seed": 182126,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.2,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_91_frames_frame_0048.jpg",
+      "center": [
+        453,
+        807
+      ],
+      "swimmer_length_px": 99,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          527,
+          492
+        ],
+        "angle_deg": 34.98,
+        "axes": [
+          344,
+          225
+        ]
+      }
+    },
+    {
+      "candidate": 18,
+      "seed": 192133,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.121,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_94_frames_frame_0012.jpg",
+      "center": [
+        2087,
+        1796
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          524,
+          519
+        ],
+        "angle_deg": -92.62,
+        "axes": [
+          354,
+          235
+        ]
+      }
+    },
+    {
+      "candidate": 19,
+      "seed": 202140,
+      "text_pose": "trained_caption",
+      "prompt": "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body",
+      "edge_error": 0.189,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_94_frames_frame_0036.jpg",
+      "center": [
+        2357,
+        1645
+      ],
+      "swimmer_length_px": 83,
+      "lora_scale": 1.0,
+      "mask": {
+        "center": [
+          512,
+          525
+        ],
+        "angle_deg": -124.88,
+        "axes": [
+          322,
+          210
+        ]
+      }
+    }
+  ]
+}

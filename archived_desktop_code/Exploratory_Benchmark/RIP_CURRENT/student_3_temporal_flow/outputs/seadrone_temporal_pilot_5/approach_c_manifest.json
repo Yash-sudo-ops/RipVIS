@@ -1,0 +1,1052 @@
+[
+  {
+    "clip_id": 0,
+    "approach": "C_temporal_reviewed_person",
+    "video_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/videos/approach_c_clip_000.mp4",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/previews/approach_c_clip_000_trajectory.jpg",
+    "representative_frame": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/frames/approach_c_clip_000_frame_007.jpg",
+    "representative_label": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/labels/approach_c_clip_000_frame_007.txt",
+    "num_frames": 15,
+    "source_video": "video_22_frames",
+    "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21953_4468.png",
+    "source_sequence": "DJI_0057.MP4",
+    "target_extent_px": 145,
+    "tracks": [
+      {
+        "frame_index": 0,
+        "bbox_xywh": [
+          233,
+          234,
+          134,
+          115
+        ],
+        "center": [
+          299,
+          291
+        ]
+      },
+      {
+        "frame_index": 1,
+        "bbox_xywh": [
+          235,
+          233,
+          134,
+          115
+        ],
+        "center": [
+          301,
+          290
+        ]
+      },
+      {
+        "frame_index": 2,
+        "bbox_xywh": [
+          236,
+          233,
+          134,
+          115
+        ],
+        "center": [
+          302,
+          290
+        ]
+      },
+      {
+        "frame_index": 3,
+        "bbox_xywh": [
+          238,
+          232,
+          134,
+          115
+        ],
+        "center": [
+          304,
+          289
+        ]
+      },
+      {
+        "frame_index": 4,
+        "bbox_xywh": [
+          239,
+          232,
+          134,
+          115
+        ],
+        "center": [
+          305,
+          289
+        ]
+      },
+      {
+        "frame_index": 5,
+        "bbox_xywh": [
+          241,
+          231,
+          134,
+          115
+        ],
+        "center": [
+          307,
+          288
+        ]
+      },
+      {
+        "frame_index": 6,
+        "bbox_xywh": [
+          242,
+          230,
+          134,
+          115
+        ],
+        "center": [
+          308,
+          287
+        ]
+      },
+      {
+        "frame_index": 7,
+        "bbox_xywh": [
+          244,
+          230,
+          134,
+          115
+        ],
+        "center": [
+          310,
+          287
+        ]
+      },
+      {
+        "frame_index": 8,
+        "bbox_xywh": [
+          245,
+          229,
+          134,
+          115
+        ],
+        "center": [
+          311,
+          286
+        ]
+      },
+      {
+        "frame_index": 9,
+        "bbox_xywh": [
+          247,
+          228,
+          134,
+          115
+        ],
+        "center": [
+          313,
+          285
+        ]
+      },
+      {
+        "frame_index": 10,
+        "bbox_xywh": [
+          248,
+          228,
+          134,
+          115
+        ],
+        "center": [
+          314,
+          285
+        ]
+      },
+      {
+        "frame_index": 11,
+        "bbox_xywh": [
+          250,
+          227,
+          134,
+          115
+        ],
+        "center": [
+          316,
+          284
+        ]
+      },
+      {
+        "frame_index": 12,
+        "bbox_xywh": [
+          251,
+          227,
+          134,
+          115
+        ],
+        "center": [
+          317,
+          284
+        ]
+      },
+      {
+        "frame_index": 13,
+        "bbox_xywh": [
+          253,
+          226,
+          134,
+          115
+        ],
+        "center": [
+          319,
+          283
+        ]
+      },
+      {
+        "frame_index": 14,
+        "bbox_xywh": [
+          255,
+          225,
+          134,
+          115
+        ],
+        "center": [
+          321,
+          282
+        ]
+      }
+    ]
+  },
+  {
+    "clip_id": 1,
+    "approach": "C_temporal_reviewed_person",
+    "video_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/videos/approach_c_clip_001.mp4",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/previews/approach_c_clip_001_trajectory.jpg",
+    "representative_frame": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/frames/approach_c_clip_001_frame_007.jpg",
+    "representative_label": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/labels/approach_c_clip_001_frame_007.txt",
+    "num_frames": 15,
+    "source_video": "video_106_frames",
+    "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21934_4463.png",
+    "source_sequence": "DJI_0057.MP4",
+    "target_extent_px": 155,
+    "tracks": [
+      {
+        "frame_index": 0,
+        "bbox_xywh": [
+          596,
+          427,
+          144,
+          90
+        ],
+        "center": [
+          667,
+          471
+        ]
+      },
+      {
+        "frame_index": 1,
+        "bbox_xywh": [
+          595,
+          426,
+          144,
+          90
+        ],
+        "center": [
+          666,
+          470
+        ]
+      },
+      {
+        "frame_index": 2,
+        "bbox_xywh": [
+          593,
+          425,
+          144,
+          90
+        ],
+        "center": [
+          664,
+          469
+        ]
+      },
+      {
+        "frame_index": 3,
+        "bbox_xywh": [
+          592,
+          424,
+          144,
+          90
+        ],
+        "center": [
+          663,
+          468
+        ]
+      },
+      {
+        "frame_index": 4,
+        "bbox_xywh": [
+          590,
+          423,
+          144,
+          90
+        ],
+        "center": [
+          661,
+          467
+        ]
+      },
+      {
+        "frame_index": 5,
+        "bbox_xywh": [
+          589,
+          422,
+          144,
+          90
+        ],
+        "center": [
+          660,
+          466
+        ]
+      },
+      {
+        "frame_index": 6,
+        "bbox_xywh": [
+          587,
+          421,
+          144,
+          90
+        ],
+        "center": [
+          658,
+          465
+        ]
+      },
+      {
+        "frame_index": 7,
+        "bbox_xywh": [
+          586,
+          420,
+          144,
+          90
+        ],
+        "center": [
+          657,
+          464
+        ]
+      },
+      {
+        "frame_index": 8,
+        "bbox_xywh": [
+          584,
+          419,
+          144,
+          90
+        ],
+        "center": [
+          655,
+          463
+        ]
+      },
+      {
+        "frame_index": 9,
+        "bbox_xywh": [
+          583,
+          418,
+          144,
+          90
+        ],
+        "center": [
+          654,
+          462
+        ]
+      },
+      {
+        "frame_index": 10,
+        "bbox_xywh": [
+          581,
+          417,
+          144,
+          90
+        ],
+        "center": [
+          652,
+          461
+        ]
+      },
+      {
+        "frame_index": 11,
+        "bbox_xywh": [
+          580,
+          416,
+          144,
+          90
+        ],
+        "center": [
+          651,
+          460
+        ]
+      },
+      {
+        "frame_index": 12,
+        "bbox_xywh": [
+          578,
+          415,
+          144,
+          90
+        ],
+        "center": [
+          649,
+          459
+        ]
+      },
+      {
+        "frame_index": 13,
+        "bbox_xywh": [
+          577,
+          414,
+          144,
+          90
+        ],
+        "center": [
+          648,
+          458
+        ]
+      },
+      {
+        "frame_index": 14,
+        "bbox_xywh": [
+          575,
+          413,
+          144,
+          90
+        ],
+        "center": [
+          646,
+          457
+        ]
+      }
+    ]
+  },
+  {
+    "clip_id": 2,
+    "approach": "C_temporal_reviewed_person",
+    "video_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/videos/approach_c_clip_002.mp4",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/previews/approach_c_clip_002_trajectory.jpg",
+    "representative_frame": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/frames/approach_c_clip_002_frame_007.jpg",
+    "representative_label": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/labels/approach_c_clip_002_frame_007.txt",
+    "num_frames": 15,
+    "source_video": "video_7_frames",
+    "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21998_4478.png",
+    "source_sequence": "DJI_0057.MP4",
+    "target_extent_px": 150,
+    "tracks": [
+      {
+        "frame_index": 0,
+        "bbox_xywh": [
+          626,
+          282,
+          139,
+          74
+        ],
+        "center": [
+          695,
+          318
+        ]
+      },
+      {
+        "frame_index": 1,
+        "bbox_xywh": [
+          626,
+          284,
+          139,
+          74
+        ],
+        "center": [
+          695,
+          320
+        ]
+      },
+      {
+        "frame_index": 2,
+        "bbox_xywh": [
+          626,
+          285,
+          139,
+          74
+        ],
+        "center": [
+          695,
+          321
+        ]
+      },
+      {
+        "frame_index": 3,
+        "bbox_xywh": [
+          626,
+          287,
+          139,
+          74
+        ],
+        "center": [
+          695,
+          323
+        ]
+      },
+      {
+        "frame_index": 4,
+        "bbox_xywh": [
+          626,
+          288,
+          139,
+          74
+        ],
+        "center": [
+          695,
+          324
+        ]
+      },
+      {
+        "frame_index": 5,
+        "bbox_xywh": [
+          625,
+          290,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          326
+        ]
+      },
+      {
+        "frame_index": 6,
+        "bbox_xywh": [
+          625,
+          291,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          327
+        ]
+      },
+      {
+        "frame_index": 7,
+        "bbox_xywh": [
+          625,
+          293,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          329
+        ]
+      },
+      {
+        "frame_index": 8,
+        "bbox_xywh": [
+          625,
+          295,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          331
+        ]
+      },
+      {
+        "frame_index": 9,
+        "bbox_xywh": [
+          625,
+          296,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          332
+        ]
+      },
+      {
+        "frame_index": 10,
+        "bbox_xywh": [
+          625,
+          298,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          334
+        ]
+      },
+      {
+        "frame_index": 11,
+        "bbox_xywh": [
+          625,
+          299,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          335
+        ]
+      },
+      {
+        "frame_index": 12,
+        "bbox_xywh": [
+          625,
+          301,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          337
+        ]
+      },
+      {
+        "frame_index": 13,
+        "bbox_xywh": [
+          625,
+          303,
+          139,
+          74
+        ],
+        "center": [
+          694,
+          339
+        ]
+      },
+      {
+        "frame_index": 14,
+        "bbox_xywh": [
+          624,
+          304,
+          139,
+          74
+        ],
+        "center": [
+          693,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "clip_id": 3,
+    "approach": "C_temporal_reviewed_person",
+    "video_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/videos/approach_c_clip_003.mp4",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/previews/approach_c_clip_003_trajectory.jpg",
+    "representative_frame": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/frames/approach_c_clip_003_frame_007.jpg",
+    "representative_label": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/labels/approach_c_clip_003_frame_007.txt",
+    "num_frames": 15,
+    "source_video": "video_24_frames",
+    "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_22011_4480.png",
+    "source_sequence": "DJI_0057.MP4",
+    "target_extent_px": 165,
+    "tracks": [
+      {
+        "frame_index": 0,
+        "bbox_xywh": [
+          767,
+          317,
+          152,
+          61
+        ],
+        "center": [
+          842,
+          347
+        ]
+      },
+      {
+        "frame_index": 1,
+        "bbox_xywh": [
+          768,
+          316,
+          152,
+          61
+        ],
+        "center": [
+          843,
+          346
+        ]
+      },
+      {
+        "frame_index": 2,
+        "bbox_xywh": [
+          769,
+          314,
+          152,
+          61
+        ],
+        "center": [
+          844,
+          344
+        ]
+      },
+      {
+        "frame_index": 3,
+        "bbox_xywh": [
+          771,
+          313,
+          152,
+          61
+        ],
+        "center": [
+          846,
+          343
+        ]
+      },
+      {
+        "frame_index": 4,
+        "bbox_xywh": [
+          772,
+          312,
+          152,
+          61
+        ],
+        "center": [
+          847,
+          342
+        ]
+      },
+      {
+        "frame_index": 5,
+        "bbox_xywh": [
+          773,
+          311,
+          152,
+          61
+        ],
+        "center": [
+          848,
+          341
+        ]
+      },
+      {
+        "frame_index": 6,
+        "bbox_xywh": [
+          774,
+          309,
+          152,
+          61
+        ],
+        "center": [
+          849,
+          339
+        ]
+      },
+      {
+        "frame_index": 7,
+        "bbox_xywh": [
+          775,
+          308,
+          152,
+          61
+        ],
+        "center": [
+          850,
+          338
+        ]
+      },
+      {
+        "frame_index": 8,
+        "bbox_xywh": [
+          777,
+          307,
+          152,
+          61
+        ],
+        "center": [
+          852,
+          337
+        ]
+      },
+      {
+        "frame_index": 9,
+        "bbox_xywh": [
+          778,
+          306,
+          152,
+          61
+        ],
+        "center": [
+          853,
+          336
+        ]
+      },
+      {
+        "frame_index": 10,
+        "bbox_xywh": [
+          779,
+          304,
+          152,
+          61
+        ],
+        "center": [
+          854,
+          334
+        ]
+      },
+      {
+        "frame_index": 11,
+        "bbox_xywh": [
+          780,
+          303,
+          152,
+          61
+        ],
+        "center": [
+          855,
+          333
+        ]
+      },
+      {
+        "frame_index": 12,
+        "bbox_xywh": [
+          781,
+          302,
+          152,
+          61
+        ],
+        "center": [
+          856,
+          332
+        ]
+      },
+      {
+        "frame_index": 13,
+        "bbox_xywh": [
+          782,
+          301,
+          152,
+          61
+        ],
+        "center": [
+          857,
+          331
+        ]
+      },
+      {
+        "frame_index": 14,
+        "bbox_xywh": [
+          784,
+          299,
+          152,
+          61
+        ],
+        "center": [
+          859,
+          329
+        ]
+      }
+    ]
+  },
+  {
+    "clip_id": 4,
+    "approach": "C_temporal_reviewed_person",
+    "video_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/videos/approach_c_clip_004.mp4",
+    "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/previews/approach_c_clip_004_trajectory.jpg",
+    "representative_frame": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/frames/approach_c_clip_004_frame_007.jpg",
+    "representative_label": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_3_temporal_flow/outputs/seadrone_temporal_pilot_5/labels/approach_c_clip_004_frame_007.txt",
+    "num_frames": 15,
+    "source_video": "video_94_frames",
+    "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21933_4463.png",
+    "source_sequence": "DJI_0057.MP4",
+    "target_extent_px": 135,
+    "tracks": [
+      {
+        "frame_index": 0,
+        "bbox_xywh": [
+          240,
+          1138,
+          89,
+          124
+        ],
+        "center": [
+          284,
+          1199
+        ]
+      },
+      {
+        "frame_index": 1,
+        "bbox_xywh": [
+          239,
+          1139,
+          89,
+          124
+        ],
+        "center": [
+          283,
+          1200
+        ]
+      },
+      {
+        "frame_index": 2,
+        "bbox_xywh": [
+          239,
+          1140,
+          89,
+          124
+        ],
+        "center": [
+          283,
+          1201
+        ]
+      },
+      {
+        "frame_index": 3,
+        "bbox_xywh": [
+          238,
+          1141,
+          89,
+          124
+        ],
+        "center": [
+          282,
+          1202
+        ]
+      },
+      {
+        "frame_index": 4,
+        "bbox_xywh": [
+          238,
+          1142,
+          89,
+          124
+        ],
+        "center": [
+          282,
+          1203
+        ]
+      },
+      {
+        "frame_index": 5,
+        "bbox_xywh": [
+          237,
+          1144,
+          89,
+          124
+        ],
+        "center": [
+          281,
+          1205
+        ]
+      },
+      {
+        "frame_index": 6,
+        "bbox_xywh": [
+          237,
+          1145,
+          89,
+          124
+        ],
+        "center": [
+          281,
+          1206
+        ]
+      },
+      {
+        "frame_index": 7,
+        "bbox_xywh": [
+          236,
+          1146,
+          89,
+          124
+        ],
+        "center": [
+          280,
+          1207
+        ]
+      },
+      {
+        "frame_index": 8,
+        "bbox_xywh": [
+          236,
+          1147,
+          89,
+          124
+        ],
+        "center": [
+          280,
+          1208
+        ]
+      },
+      {
+        "frame_index": 9,
+        "bbox_xywh": [
+          235,
+          1148,
+          89,
+          124
+        ],
+        "center": [
+          279,
+          1209
+        ]
+      },
+      {
+        "frame_index": 10,
+        "bbox_xywh": [
+          235,
+          1149,
+          89,
+          124
+        ],
+        "center": [
+          279,
+          1210
+        ]
+      },
+      {
+        "frame_index": 11,
+        "bbox_xywh": [
+          234,
+          1150,
+          89,
+          124
+        ],
+        "center": [
+          278,
+          1211
+        ]
+      },
+      {
+        "frame_index": 12,
+        "bbox_xywh": [
+          233,
+          1151,
+          89,
+          124
+        ],
+        "center": [
+          277,
+          1212
+        ]
+      },
+      {
+        "frame_index": 13,
+        "bbox_xywh": [
+          233,
+          1153,
+          89,
+          124
+        ],
+        "center": [
+          277,
+          1214
+        ]
+      },
+      {
+        "frame_index": 14,
+        "bbox_xywh": [
+          232,
+          1154,
+          89,
+          124
+        ],
+        "center": [
+          276,
+          1215
+        ]
+      }
+    ]
+  }
+]

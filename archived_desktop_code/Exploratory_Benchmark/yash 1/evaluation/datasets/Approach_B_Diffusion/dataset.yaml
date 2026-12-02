@@ -1,0 +1,5 @@
+names:
+  0: swimmer
+path: /home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/evaluation/datasets/Approach_B_Diffusion
+train: images/train
+val: images/val

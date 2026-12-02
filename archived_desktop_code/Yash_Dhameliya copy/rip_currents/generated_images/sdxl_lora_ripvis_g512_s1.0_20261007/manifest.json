@@ -1,0 +1,47 @@
+{
+  "pipeline": "SDXL base img2img + LoRA, latent inpainting with broad non-anatomical region",
+  "lora": "../trained_models/sdxl_pose_bulk_50epochs_20261007/lora_final",
+  "lora_scale": 1.0,
+  "strength": 1.0,
+  "prompt": "photorealistic nadir drone photo of one adult full-body swimmer, prone face submerged looking down, swimming pose, complete connected torso, exactly two natural arms and two complete separated legs, correct shoulders elbows hips knees ankles, fitted swimwear, bare arms and lower legs, ocean water",
+  "gen_size": 512,
+  "negative_prompt": "life jacket, flotation device, fully underwater, floating above water, dry body on water, pasted cutout, backstroke, curled body, standing, sitting, cropped, missing limb, extra limb, fused legs, disconnected body, malformed anatomy, duplicate person, doll, CGI, illustration, text",
+  "samples": [
+    {
+      "sample": 0,
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        925,
+        753
+      ],
+      "seed": 4242
+    },
+    {
+      "sample": 1,
+      "frame": "video_19_frames_frame_0024.jpg",
+      "center": [
+        709,
+        429
+      ],
+      "seed": 14249
+    },
+    {
+      "sample": 2,
+      "frame": "video_22_frames_frame_0048.jpg",
+      "center": [
+        460,
+        419
+      ],
+      "seed": 24256
+    },
+    {
+      "sample": 3,
+      "frame": "video_7_frames_frame_0012.jpg",
+      "center": [
+        683,
+        429
+      ],
+      "seed": 34263
+    }
+  ]
+}

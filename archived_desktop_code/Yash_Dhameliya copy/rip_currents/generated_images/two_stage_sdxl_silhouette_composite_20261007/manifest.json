@@ -1,0 +1,22 @@
+{
+  "source_run": "generated_images/two_stage_sdxl_drone_scale_smoke_20261007",
+  "method": "pose-guided GrabCut silhouette + pose-aware submersion",
+  "final_swimmer_length_px": 90,
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 2026,
+      "patch_tint": 1.54
+    },
+    {
+      "candidate": 1,
+      "seed": 12033,
+      "patch_tint": 2.2
+    },
+    {
+      "candidate": 2,
+      "seed": 22040,
+      "patch_tint": 2.35
+    }
+  ]
+}

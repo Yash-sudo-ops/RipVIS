@@ -1,0 +1,11 @@
+[train] step 25/200 loss=0.19835 elapsed=0.4m peak_vram=6.0GB
+[train] step 50/200 loss=0.22187 elapsed=0.7m peak_vram=6.0GB
+[train] step 75/200 loss=0.16512 elapsed=1.1m peak_vram=6.0GB
+[train] step 100/200 loss=0.21929 elapsed=1.5m peak_vram=6.0GB
+[eval] step 100: val_loss=0.17625 best=0.17625@100
+[train] step 125/200 loss=0.21381 elapsed=1.8m peak_vram=6.0GB
+[train] step 150/200 loss=0.15880 elapsed=2.2m peak_vram=6.0GB
+[train] step 175/200 loss=0.13085 elapsed=2.6m peak_vram=6.0GB
+[train] step 200/200 loss=0.19905 elapsed=2.9m peak_vram=6.0GB
+[eval] step 200: val_loss=0.16037 best=0.16037@200
+[done] best adapter=trained_models/partial_swimmer_pilot_20261026/lora

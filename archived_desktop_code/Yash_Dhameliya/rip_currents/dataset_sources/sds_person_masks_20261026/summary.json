@@ -1,0 +1,16 @@
+{
+  "crops": 390,
+  "usable": 381,
+  "no_person": 9,
+  "orange_jacket": 47,
+  "groups": 27,
+  "classes": {
+    "person": 350,
+    "bird": 11,
+    "kite": 2,
+    "dog": 12,
+    "boat": 3,
+    "toothbrush": 2,
+    "surfboard": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "adapter": "trained_models/train_test_20261006-223630_submerged_pose_full_2500/lora",
+  "samples": [
+    {
+      "sample": "sample_0000",
+      "candidate": 0,
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        1144,
+        548
+      ],
+      "size_wh": [
+        69,
+        109
+      ],
+      "bbox": [
+        1110,
+        494,
+        1178,
+        602
+      ],
+      "seed": 0,
+      "shape_source": "synthetic_00500.jpg",
+      "patch_tint": 8.97
+    },
+    {
+      "sample": "sample_0000",
+      "candidate": 1,
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        1144,
+        548
+      ],
+      "size_wh": [
+        69,
+        109
+      ],
+      "bbox": [
+        1110,
+        494,
+        1178,
+        602
+      ],
+      "seed": 10007,
+      "shape_source": "synthetic_00500.jpg",
+      "patch_tint": 8.39
+    },
+    {
+      "sample": "sample_0000",
+      "candidate": 2,
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        1144,
+        548
+      ],
+      "size_wh": [
+        69,
+        109
+      ],
+      "bbox": [
+        1110,
+        494,
+        1178,
+        602
+      ],
+      "seed": 20014,
+      "shape_source": "synthetic_00500.jpg",
+      "patch_tint": 5.84
+    }
+  ]
+}

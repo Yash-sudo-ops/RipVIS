@@ -1,0 +1,10 @@
+{
+  "selected_checkpoint": "checkpoints/step_000800/pytorch_lora_weights.safetensors",
+  "exported_adapter": "lora/pytorch_lora_weights.safetensors",
+  "selected_step": 800,
+  "validation_loss": 0.147727,
+  "stage_a_baseline_validation_loss": 0.148594,
+  "stop_reason": "manual early stop after validation improvement from step 600 to 800 was only 0.000057; further updates were judged more likely to overfit the 21-image training split",
+  "selection_policy": "sequence-held-out validation with a practical minimum improvement threshold of 0.0005",
+  "ripvis_used_for_training": false
+}

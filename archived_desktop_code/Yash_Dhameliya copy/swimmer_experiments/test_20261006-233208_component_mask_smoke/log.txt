@@ -1,0 +1,8 @@
+[run] test -> /home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/swimmer_experiments/test_20261006-233208_component_mask_smoke
+[test] 2 placements x 3 saved candidates using 103 filtered organic masks on 40 frames | adapter: trained_models/train_test_20261006-223630_submerged_pose_full_2500/lora
+[test 0000 candidate 00] sample_0000_candidate_00 on video_106_frames_frame_0000.jpg at (1144, 548) | seed 0 | patch tint 9.0
+[test 0000 candidate 01] sample_0000_candidate_01 on video_106_frames_frame_0000.jpg at (1144, 548) | seed 10007 | patch tint 8.4
+[test 0000 candidate 02] sample_0000_candidate_02 on video_106_frames_frame_0000.jpg at (1144, 548) | seed 20014 | patch tint 5.8
+[test 0001] no calm-water spot on video_106_frames_frame_0012.jpg, skipped
+[test] saved all 3 generated candidates in /home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/swimmer_experiments/test_20261006-233208_component_mask_smoke/test | mean patch tint 7.7
+[reference] skipped (no split.json next to the adapter, or reference_samples=0)

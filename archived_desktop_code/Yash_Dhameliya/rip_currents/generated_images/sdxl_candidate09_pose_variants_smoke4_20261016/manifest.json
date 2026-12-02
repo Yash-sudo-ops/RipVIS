@@ -1,0 +1,127 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.38,
+  "reference_water_rise": 0.0,
+  "anatomy_sharpen": 0.0,
+  "surface_refine_enabled": true,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora",
+  "lora_scale": 0.9,
+  "life_jacket_requested": true,
+  "testing_profile": "candidate09_exact_diverse",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 81,
+  "frames": [
+    "video_19_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 105170,
+      "text_pose": "crawl_left",
+      "prompt": "freestyle crawl, left arm reaching forward, right arm trailing at the surface. top-down drone photograph of one adult at the ocean surface; one head, two arms, and two legs; natural connected anatomy; upper chest above water; waist, hips and legs visible below translucent water; ocean water crossing the hips; photorealistic",
+      "edge_error": 0.016,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 105170,
+      "text_pose": "crawl_right",
+      "prompt": "freestyle crawl, right arm reaching forward, left arm trailing at the surface. top-down drone photograph of one adult at the ocean surface; one head, two arms, and two legs; natural connected anatomy; upper chest above water; waist, hips and legs visible below translucent water; ocean water crossing the hips; photorealistic",
+      "edge_error": 0.018,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 105170,
+      "text_pose": "crawl_breathing",
+      "prompt": "front crawl, head turned sideways to breathe, one elbow raised above water. top-down drone photograph of one adult at the ocean surface; one head, two arms, and two legs; natural connected anatomy; upper chest above water; waist, hips and legs visible below translucent water; ocean water crossing the hips; photorealistic",
+      "edge_error": 0.029,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 105170,
+      "text_pose": "breaststroke_glide",
+      "prompt": "breaststroke glide, head at surface, both arms extended forward. top-down drone photograph of one adult at the ocean surface; one head, two arms, and two legs; natural connected anatomy; upper chest above water; waist, hips and legs visible below translucent water; ocean water crossing the hips; photorealistic",
+      "edge_error": 0.028,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    }
+  ]
+}

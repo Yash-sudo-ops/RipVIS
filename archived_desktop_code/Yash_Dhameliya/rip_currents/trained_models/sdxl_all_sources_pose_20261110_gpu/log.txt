@@ -1,0 +1,49 @@
+[train] step 25/1128 loss=0.13002 elapsed=1.3m peak_vram=8.0GB
+[train] step 50/1128 loss=0.08462 elapsed=2.6m peak_vram=8.0GB
+[train] step 75/1128 loss=0.16887 elapsed=3.9m peak_vram=8.0GB
+[train] step 100/1128 loss=0.14363 elapsed=5.1m peak_vram=8.0GB
+[train] step 125/1128 loss=0.11592 elapsed=6.4m peak_vram=8.0GB
+[train] step 150/1128 loss=0.11472 elapsed=7.7m peak_vram=8.0GB
+[train] step 175/1128 loss=0.13988 elapsed=9.0m peak_vram=8.0GB
+[train] step 200/1128 loss=0.11127 elapsed=10.2m peak_vram=8.0GB
+[train] step 225/1128 loss=0.12070 elapsed=11.5m peak_vram=8.0GB
+[train] step 250/1128 loss=0.11436 elapsed=12.8m peak_vram=8.0GB
+[train] step 275/1128 loss=0.08618 elapsed=14.0m peak_vram=8.0GB
+[train] step 300/1128 loss=0.13060 elapsed=15.3m peak_vram=8.0GB
+[train] step 325/1128 loss=0.11335 elapsed=16.6m peak_vram=8.0GB
+[train] step 350/1128 loss=0.11817 elapsed=17.9m peak_vram=8.0GB
+[train] step 375/1128 loss=0.11259 elapsed=19.2m peak_vram=8.0GB
+[eval] step 376: val_loss=0.11909 best=0.11909@376
+[train] step 400/1128 loss=0.09060 elapsed=21.9m peak_vram=8.0GB
+[train] step 425/1128 loss=0.11115 elapsed=23.2m peak_vram=8.0GB
+[train] step 450/1128 loss=0.11860 elapsed=24.5m peak_vram=8.0GB
+[train] step 475/1128 loss=0.12207 elapsed=25.8m peak_vram=8.0GB
+[train] step 500/1128 loss=0.09800 elapsed=27.1m peak_vram=8.0GB
+[train] step 525/1128 loss=0.09554 elapsed=28.3m peak_vram=8.0GB
+[train] step 550/1128 loss=0.10857 elapsed=29.6m peak_vram=8.0GB
+[train] step 575/1128 loss=0.14096 elapsed=30.9m peak_vram=8.0GB
+[train] step 600/1128 loss=0.10291 elapsed=32.2m peak_vram=8.0GB
+[train] step 625/1128 loss=0.13603 elapsed=33.5m peak_vram=8.0GB
+[train] step 650/1128 loss=0.14640 elapsed=34.8m peak_vram=8.0GB
+[train] step 675/1128 loss=0.10853 elapsed=36.0m peak_vram=8.0GB
+[train] step 700/1128 loss=0.11883 elapsed=37.3m peak_vram=8.0GB
+[train] step 725/1128 loss=0.16982 elapsed=38.6m peak_vram=8.0GB
+[train] step 750/1128 loss=0.13002 elapsed=39.9m peak_vram=8.0GB
+[eval] step 752: val_loss=0.11890 best=0.11890@752
+[train] step 775/1128 loss=0.12706 elapsed=42.6m peak_vram=8.0GB
+[train] step 800/1128 loss=0.10293 elapsed=43.9m peak_vram=8.0GB
+[train] step 825/1128 loss=0.18632 elapsed=45.2m peak_vram=8.0GB
+[train] step 850/1128 loss=0.16809 elapsed=46.5m peak_vram=8.0GB
+[train] step 875/1128 loss=0.12973 elapsed=47.7m peak_vram=8.0GB
+[train] step 900/1128 loss=0.13156 elapsed=49.0m peak_vram=8.0GB
+[train] step 925/1128 loss=0.13222 elapsed=50.3m peak_vram=8.0GB
+[train] step 950/1128 loss=0.09870 elapsed=51.6m peak_vram=8.0GB
+[train] step 975/1128 loss=0.15631 elapsed=52.9m peak_vram=8.0GB
+[train] step 1000/1128 loss=0.15164 elapsed=54.1m peak_vram=8.0GB
+[train] step 1025/1128 loss=0.09919 elapsed=55.4m peak_vram=8.0GB
+[train] step 1050/1128 loss=0.09930 elapsed=56.7m peak_vram=8.0GB
+[train] step 1075/1128 loss=0.12672 elapsed=58.0m peak_vram=8.0GB
+[train] step 1100/1128 loss=0.15825 elapsed=59.3m peak_vram=8.0GB
+[train] step 1125/1128 loss=0.12774 elapsed=60.5m peak_vram=8.0GB
+[eval] step 1128: val_loss=0.11878 best=0.11878@1128
+[done] best adapter=trained_models/sdxl_all_sources_pose_20261110_gpu/lora

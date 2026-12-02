@@ -1,0 +1,17 @@
+{
+  "source_entries_reviewed_via_contact_sheets_and_prior_manifests": 515,
+  "unique_filenames": 450,
+  "approved_strict_training_examples": 0,
+  "reference_only_unique_images": 8,
+  "status_counts_including_duplicate_crops": {
+    "reference_only": 12,
+    "not_approved": 501,
+    "missing_source": 2
+  },
+  "missing_source_files": 2,
+  "limitations": [
+    "Contact-sheet screening plus native-resolution spot checks; not every frame was individually zoomed.",
+    "Reference-only images must not silently enter the core training set.",
+    "Desktop image licensing/provenance is not verified for model training."
+  ]
+}

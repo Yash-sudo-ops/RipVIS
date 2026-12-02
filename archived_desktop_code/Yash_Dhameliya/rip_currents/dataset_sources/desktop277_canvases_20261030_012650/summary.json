@@ -1,0 +1,49 @@
+{
+  "desktop_images": 277,
+  "photos_used": 213,
+  "all_pairs": 424,
+  "train_pairs": 372,
+  "validation_pairs": 52,
+  "skipped_photos": {
+    "no_confident_person": 42,
+    "no_body_direction": 6,
+    "swimmer_too_large_for_photo": 6,
+    "other_person_overlaps_mask": 8,
+    "mask_misses_body_keypoints": 2
+  },
+  "attire": {
+    "in swimwear": 349,
+    "wearing a life jacket": 75
+  },
+  "viewpoint": {
+    "photo": 424
+  },
+  "axis_source": {
+    "head_to_ankles": 266,
+    "head_to_shoulders": 65,
+    "head_to_knees": 50,
+    "head_to_hips": 43
+  },
+  "submersion": {
+    "partial": 342,
+    "surface_float": 32,
+    "None": 44,
+    "underwater": 6
+  },
+  "captions": {
+    "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, a visible waterline at the body": 111,
+    "photo of one adult swimmer, in swimwear, floating at the surface": 28,
+    "photo of one adult swimmer, wearing a life jacket, floating at the surface": 4,
+    "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body": 172,
+    "photo of one adult swimmer, in swimwear, in the water": 14,
+    "photo of one adult swimmer, wearing a life jacket, head and shoulders above water, lower body submerged, water crossing the body": 20,
+    "photo of one adult swimmer, wearing a life jacket, head and shoulders above water, lower body submerged, a visible waterline at the body": 39,
+    "photo of one adult swimmer, wearing a life jacket, in the water, a visible waterline at the body": 8,
+    "photo of one adult swimmer, wearing a life jacket, in the water": 2,
+    "photo of one adult swimmer, wearing a life jacket, in the water, waterline at the lower legs": 2,
+    "photo of one adult swimmer, in swimwear, in the water, water crossing the body": 4,
+    "photo of one adult swimmer, in swimwear, swimming just below the surface": 6,
+    "photo of one adult swimmer, in swimwear, in the water, a visible waterline at the body": 12,
+    "photo of one adult swimmer, in swimwear, in the water, waterline at the lower legs": 2
+  }
+}

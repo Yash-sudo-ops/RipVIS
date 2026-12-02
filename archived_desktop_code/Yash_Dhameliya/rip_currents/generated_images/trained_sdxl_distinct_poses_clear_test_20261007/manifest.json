@@ -1,0 +1,42 @@
+{
+  "pipeline": "SDXL ControlNet img2img anatomy -> pose-aware submersion",
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "controlnet": "xinsir/controlnet-openpose-sdxl-1.0",
+  "lora_path": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora",
+  "lora_scale": 0.2,
+  "prompt": "photorealistic nadir drone photo of one adult full-body swimmer, prone face submerged looking down, swimming pose, complete connected torso, exactly two natural arms and two complete separated legs, correct shoulders elbows hips knees ankles, fitted swimwear, bare arms and lower legs, ocean water",
+  "negative_prompt": "life jacket, flotation device, backstroke, face-up, supine, curled body, fetal pose, sitting, standing, cropped, missing limb, extra limb, fused legs, disconnected body, malformed anatomy, doll, CGI, illustration, text",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    1323,
+    494
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 5107,
+      "pose": "freestyle_left",
+      "pose_angle": 0.0,
+      "pose_prompt": "freestyle crawl, one arm reaching forward beyond the head, other arm sweeping beside the hip, straight flutter-kick legs",
+      "patch_tint": 1.27
+    },
+    {
+      "candidate": 1,
+      "seed": 15114,
+      "pose": "breaststroke",
+      "pose_angle": 18.0,
+      "pose_prompt": "breaststroke frog kick, both arms symmetrically reaching forward, both knees bent outward, feet separated",
+      "patch_tint": 1.0
+    },
+    {
+      "candidate": 2,
+      "seed": 25121,
+      "pose": "streamline",
+      "pose_angle": -16.0,
+      "pose_prompt": "streamline glide, both arms straight together beyond the head, long straight torso, two straight separated legs",
+      "patch_tint": 4.91
+    }
+  ]
+}

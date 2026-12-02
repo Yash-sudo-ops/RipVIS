@@ -1,0 +1,14 @@
+{
+  "items": 1187,
+  "desktop": 277,
+  "sea": 910,
+  "train": 1128,
+  "validation": 59,
+  "poses": {
+    "unlabeled": 1093,
+    "surface_float": 33,
+    "front_crawl": 59,
+    "treading": 2
+  },
+  "errors": 2
+}

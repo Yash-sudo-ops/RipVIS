@@ -1,0 +1,35 @@
+{
+  "total": 59,
+  "approved_for_core_training": 0,
+  "review_only": [
+    "1100848702706211822.jpg",
+    "wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg"
+  ],
+  "status_counts": {
+    "reject": 57,
+    "review_only": 2
+  },
+  "reason_counts": {
+    "pool_or_non_target_view": 43,
+    "upright_treading_in_lagoon": 1,
+    "oblique_monochrome_head_only": 1,
+    "upright_treading_not_swimming": 1,
+    "near_duplicate_pool_photo": 1,
+    "body_clear_but_head_and_torso_below_water": 1,
+    "fins_and_visible_watermark": 1,
+    "fashion_float_not_swimming": 1,
+    "face_up_float_not_partial_submersion": 1,
+    "floating_with_arm_clipped": 1,
+    "fashion_float_body_clipped": 1,
+    "illustration_not_photograph": 1,
+    "floating_over_water_and_watermark": 1,
+    "oblique_closeup_not_drone_scale": 1,
+    "side_view_not_drone_scale": 1,
+    "swimmer_clipped_by_frame": 1,
+    "strong_refraction_but_head_not_clearly_above_water": 1
+  },
+  "longest_side_below_1024": 27,
+  "shortest_side_below_512": 11,
+  "exact_duplicate_files": 0,
+  "source_rights_documented_in_folder": false
+}

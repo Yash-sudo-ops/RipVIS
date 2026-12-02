@@ -1,0 +1,43 @@
+{
+  "pairs": 1187,
+  "train": 1128,
+  "validation": 59,
+  "mask_warning_neutralized": [
+    "desktop_127.png",
+    "desktop_162.png",
+    "desktop_188.png",
+    "desktop_189.png",
+    "desktop_201.png",
+    "desktop_212.png",
+    "desktop_216.png",
+    "desktop_221.png",
+    "desktop_230.png",
+    "desktop_245.png",
+    "desktop_258.png",
+    "desktop_269.png",
+    "desktop_271.png",
+    "sea_0007.jpg",
+    "sea_0088.jpg",
+    "sea_0118.jpg",
+    "sea_0119.jpg",
+    "sea_0265.jpg",
+    "sea_0723.jpg",
+    "sea_0794.jpg"
+  ],
+  "pose_counts": {
+    "unlabeled": 1105,
+    "surface_float": 29,
+    "front_crawl": 51,
+    "treading": 2
+  },
+  "caption_counts": {
+    "Photo of one adult person in water.": 181,
+    "Photograph of a water scene.": 148,
+    "Photo of one adult person floating at the surface.": 29,
+    "Drone photograph of a boat on water.": 17,
+    "Photo of one adult person swimming front crawl.": 11,
+    "Overhead drone photo of one adult person in water.": 759,
+    "Overhead drone photo of one adult swimming front crawl at the water surface.": 40,
+    "Overhead drone photo of one adult treading water.": 2
+  }
+}

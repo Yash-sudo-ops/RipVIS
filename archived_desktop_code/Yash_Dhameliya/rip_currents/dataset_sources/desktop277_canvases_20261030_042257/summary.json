@@ -1,0 +1,72 @@
+{
+  "desktop_images": 277,
+  "photos_used": 204,
+  "all_pairs": 404,
+  "train_pairs": 356,
+  "validation_pairs": 48,
+  "skipped_photos": {
+    "no_confident_person": 42,
+    "other_person_overlaps_mask": 17,
+    "no_body_direction": 6,
+    "swimmer_too_large_for_photo": 6,
+    "mask_misses_body_keypoints": 2
+  },
+  "settings": {
+    "only_partial": false,
+    "only_view": null,
+    "drone_length": [
+      75.0,
+      100.0
+    ],
+    "jpeg_quality": [
+      90,
+      98
+    ],
+    "variants": 2
+  },
+  "attire": {
+    "in swimwear": 333,
+    "wearing a life jacket": 71
+  },
+  "viewpoint": {
+    "photo": 225,
+    "nadir drone photo": 179
+  },
+  "axis_source": {
+    "head_to_ankles": 253,
+    "head_to_shoulders": 60,
+    "head_to_knees": 50,
+    "head_to_hips": 41
+  },
+  "submersion": {
+    "partial": 326,
+    "surface_float": 30,
+    "None": 42,
+    "underwater": 6
+  },
+  "captions": {
+    "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, a visible waterline at the body": 86,
+    "photo of one adult swimmer, in swimwear, floating at the surface": 16,
+    "photo of one adult swimmer, wearing a life jacket, floating at the surface": 2,
+    "photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body": 68,
+    "nadir drone photo of one adult swimmer, in swimwear, in the water": 8,
+    "nadir drone photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, water crossing the body": 99,
+    "nadir drone photo of one adult swimmer, in swimwear, head and shoulders above water, lower body submerged, a visible waterline at the body": 16,
+    "nadir drone photo of one adult swimmer, wearing a life jacket, head and shoulders above water, lower body submerged, water crossing the body": 18,
+    "photo of one adult swimmer, wearing a life jacket, head and shoulders above water, lower body submerged, a visible waterline at the body": 33,
+    "nadir drone photo of one adult swimmer, wearing a life jacket, in the water, a visible waterline at the body": 4,
+    "nadir drone photo of one adult swimmer, wearing a life jacket, in the water": 2,
+    "photo of one adult swimmer, in swimwear, in the water": 6,
+    "photo of one adult swimmer, wearing a life jacket, in the water, waterline at the lower legs": 2,
+    "nadir drone photo of one adult swimmer, in swimwear, in the water, water crossing the body": 4,
+    "nadir drone photo of one adult swimmer, wearing a life jacket, head and shoulders above water, lower body submerged, a visible waterline at the body": 6,
+    "nadir drone photo of one adult swimmer, in swimwear, swimming just below the surface": 4,
+    "nadir drone photo of one adult swimmer, in swimwear, floating at the surface": 10,
+    "photo of one adult swimmer, in swimwear, swimming just below the surface": 2,
+    "photo of one adult swimmer, wearing a life jacket, in the water, a visible waterline at the body": 2,
+    "nadir drone photo of one adult swimmer, in swimwear, in the water, a visible waterline at the body": 6,
+    "photo of one adult swimmer, in swimwear, in the water, a visible waterline at the body": 6,
+    "nadir drone photo of one adult swimmer, wearing a life jacket, floating at the surface": 2,
+    "photo of one adult swimmer, in swimwear, in the water, waterline at the lower legs": 2
+  }
+}

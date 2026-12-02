@@ -1,0 +1,25 @@
+{
+  "source_run": "generated_images/multipose_sdxl_anatomy_smoke_20261007",
+  "method": "pose-guided GrabCut silhouette + pose-aware submersion",
+  "final_swimmer_length_px": 90,
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 3107,
+      "pose": "freestyle_left",
+      "patch_tint": 1.54
+    },
+    {
+      "candidate": 1,
+      "seed": 13114,
+      "pose": "freestyle_right",
+      "patch_tint": 0.0
+    },
+    {
+      "candidate": 2,
+      "seed": 23121,
+      "pose": "breaststroke",
+      "patch_tint": 1.54
+    }
+  ]
+}

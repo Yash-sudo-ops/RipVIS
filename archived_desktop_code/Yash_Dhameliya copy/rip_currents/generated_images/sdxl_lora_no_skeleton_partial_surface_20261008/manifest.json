@@ -1,0 +1,162 @@
+{
+  "pipeline": "one-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.34,
+  "surface_refine_enabled": false,
+  "surface_refine_prompt": "photorealistic nadir drone swimmer at ocean surface, preserve the same complete person and natural swimming posture, head upper back and one arm above water, hips and legs beneath water, translucent wave ripples crossing torso and legs, submerged limbs refracted and partly occluded by moving water, attached wake",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora_final",
+  "lora_scale": 0.35,
+  "negative_prompt": "pasted, floating, dry body, life jacket, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 92,
+  "frames": [
+    "video_106_frames_frame_0000.jpg",
+    "video_106_frames_frame_0012.jpg",
+    "video_106_frames_frame_0024.jpg",
+    "video_106_frames_frame_0036.jpg",
+    "video_106_frames_frame_0048.jpg",
+    "video_19_frames_frame_0000.jpg",
+    "video_19_frames_frame_0012.jpg",
+    "video_19_frames_frame_0024.jpg",
+    "video_19_frames_frame_0036.jpg",
+    "video_19_frames_frame_0048.jpg",
+    "video_22_frames_frame_0000.jpg",
+    "video_22_frames_frame_0012.jpg",
+    "video_22_frames_frame_0024.jpg",
+    "video_22_frames_frame_0036.jpg",
+    "video_22_frames_frame_0048.jpg",
+    "video_24_frames_frame_0000.jpg",
+    "video_24_frames_frame_0012.jpg",
+    "video_24_frames_frame_0024.jpg",
+    "video_24_frames_frame_0036.jpg",
+    "video_24_frames_frame_0048.jpg",
+    "video_7_frames_frame_0000.jpg",
+    "video_7_frames_frame_0012.jpg",
+    "video_7_frames_frame_0024.jpg",
+    "video_7_frames_frame_0036.jpg",
+    "video_7_frames_frame_0048.jpg",
+    "video_90_frames_frame_0000.jpg",
+    "video_90_frames_frame_0012.jpg",
+    "video_90_frames_frame_0024.jpg",
+    "video_90_frames_frame_0036.jpg",
+    "video_90_frames_frame_0048.jpg",
+    "video_91_frames_frame_0000.jpg",
+    "video_91_frames_frame_0012.jpg",
+    "video_91_frames_frame_0024.jpg",
+    "video_91_frames_frame_0036.jpg",
+    "video_91_frames_frame_0048.jpg",
+    "video_94_frames_frame_0000.jpg",
+    "video_94_frames_frame_0012.jpg",
+    "video_94_frames_frame_0024.jpg",
+    "video_94_frames_frame_0036.jpg",
+    "video_94_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 208126,
+      "text_pose": "freestyle_left",
+      "prompt": "left freestyle; left arm above water, right arm and both legs below crossing waves. photorealistic nadir drone photo; one complete adult swimmer intersecting the water surface; natural anatomy; no life jacket; water visibly crosses the body; clear skin and dark swimwear",
+      "edge_error": 0.22,
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        1564,
+        831
+      ],
+      "swimmer_length_px": 83,
+      "lora_scale": 0.25,
+      "mask": {
+        "center": [
+          510,
+          523
+        ],
+        "angle_deg": 6.38,
+        "axes": [
+          344,
+          228
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 218133,
+      "text_pose": "freestyle_right",
+      "prompt": "right freestyle; right elbow above water, left arm and both legs below crossing waves. photorealistic nadir drone photo; one complete adult swimmer intersecting the water surface; natural anatomy; no life jacket; water visibly crosses the body; clear skin and dark swimwear",
+      "edge_error": 0.043,
+      "frame": "video_106_frames_frame_0012.jpg",
+      "center": [
+        1611,
+        267
+      ],
+      "swimmer_length_px": 85,
+      "lora_scale": 0.3,
+      "mask": {
+        "center": [
+          520,
+          498
+        ],
+        "angle_deg": 37.47,
+        "axes": [
+          320,
+          236
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 228140,
+      "text_pose": "breaststroke_outsweep",
+      "prompt": "breaststroke outsweep; two bent arms at surface, frog-kick legs below water. photorealistic nadir drone photo; one complete adult swimmer intersecting the water surface; natural anatomy; no life jacket; water visibly crosses the body; clear skin and dark swimwear",
+      "edge_error": 0.022,
+      "frame": "video_106_frames_frame_0024.jpg",
+      "center": [
+        609,
+        638
+      ],
+      "swimmer_length_px": 87,
+      "lora_scale": 0.35,
+      "mask": {
+        "center": [
+          527,
+          506
+        ],
+        "angle_deg": -2.04,
+        "axes": [
+          344,
+          233
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 238147,
+      "text_pose": "breaststroke_glide",
+      "prompt": "breaststroke glide; head above water, arms forward, joined legs below water. photorealistic nadir drone photo; one complete adult swimmer intersecting the water surface; natural anatomy; no life jacket; water visibly crosses the body; clear skin and dark swimwear",
+      "edge_error": 0.119,
+      "frame": "video_106_frames_frame_0036.jpg",
+      "center": [
+        329,
+        452
+      ],
+      "swimmer_length_px": 90,
+      "lora_scale": 0.4,
+      "mask": {
+        "center": [
+          493,
+          495
+        ],
+        "angle_deg": -33.54,
+        "axes": [
+          342,
+          224
+        ]
+      }
+    }
+  ]
+}

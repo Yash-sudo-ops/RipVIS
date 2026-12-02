@@ -1,0 +1,154 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.38,
+  "surface_refine_enabled": true,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora",
+  "lora_scale": 0.9,
+  "life_jacket_requested": true,
+  "testing_profile": "candidate09",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 81,
+  "frames": [
+    "video_19_frames_frame_0000.jpg",
+    "video_19_frames_frame_0012.jpg",
+    "video_19_frames_frame_0024.jpg",
+    "video_19_frames_frame_0036.jpg",
+    "video_19_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_left",
+      "prompt": "relaxed crawl, left arm forward, connected torso, two straight legs beneath ripples; wearing fitted red and dark swimwear; photorealistic nadir drone photo; one complete adult swimmer intersecting the ocean surface; natural connected anatomy; visible wave crosses in front of waist; head and shoulders above water; complete hips and legs visible beneath translucent waves; refracted low-contrast underwater limbs",
+      "edge_error": 0.04,
+      "frame": "video_19_frames_frame_0000.jpg",
+      "center": [
+        1050,
+        665
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          506,
+          517
+        ],
+        "angle_deg": -20.51,
+        "axes": [
+          363,
+          239
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 115177,
+      "text_pose": "relaxed_crawl_right",
+      "prompt": "relaxed crawl, right arm forward, connected torso, two straight legs beneath ripples; wearing fitted red and dark swimwear; photorealistic nadir drone photo; one complete adult swimmer intersecting the ocean surface; natural connected anatomy; visible wave crosses in front of waist; head and shoulders above water; complete hips and legs visible beneath translucent waves; refracted low-contrast underwater limbs",
+      "edge_error": 0.182,
+      "frame": "video_19_frames_frame_0012.jpg",
+      "center": [
+        850,
+        552
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          531,
+          499
+        ],
+        "angle_deg": -2.8,
+        "axes": [
+          327,
+          206
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 125184,
+      "text_pose": "relaxed_crawl_breathe",
+      "prompt": "relaxed crawl, head turned sideways, connected torso, two parallel legs underwater; wearing fitted red and dark swimwear; photorealistic nadir drone photo; one complete adult swimmer intersecting the ocean surface; natural connected anatomy; visible wave crosses in front of waist; head and shoulders above water; complete hips and legs visible beneath translucent waves; refracted low-contrast underwater limbs",
+      "edge_error": 0.003,
+      "frame": "video_19_frames_frame_0024.jpg",
+      "center": [
+        310,
+        213
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          493,
+          506
+        ],
+        "angle_deg": 2.02,
+        "axes": [
+          317,
+          235
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 135191,
+      "text_pose": "relaxed_crawl_glide",
+      "prompt": "relaxed crawl glide, staggered arms, straight torso, two complete legs underwater; wearing fitted red and dark swimwear; photorealistic nadir drone photo; one complete adult swimmer intersecting the ocean surface; natural connected anatomy; visible wave crosses in front of waist; head and shoulders above water; complete hips and legs visible beneath translucent waves; refracted low-contrast underwater limbs",
+      "edge_error": 0.093,
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1020,
+        422
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          519,
+          507
+        ],
+        "angle_deg": -9.06,
+        "axes": [
+          340,
+          225
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "seed": 145198,
+      "text_pose": "relaxed_crawl_kick",
+      "prompt": "relaxed crawl kick, asymmetric arms, connected hips, two gently separated legs underwater; wearing fitted red and dark swimwear; photorealistic nadir drone photo; one complete adult swimmer intersecting the ocean surface; natural connected anatomy; visible wave crosses in front of waist; head and shoulders above water; complete hips and legs visible beneath translucent waves; refracted low-contrast underwater limbs",
+      "edge_error": 0.016,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        947,
+        363
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          510,
+          507
+        ],
+        "angle_deg": 12.23,
+        "axes": [
+          373,
+          213
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "Approach_A_Physics": {
+    "mAP50": 0.0044,
+    "mAP50_95": 0.0015,
+    "precision": 0.0025,
+    "recall": 0.75,
+    "num_samples": 30,
+    "epochs": 5
+  },
+  "Approach_B_Diffusion": {
+    "mAP50": 0.0276,
+    "mAP50_95": 0.0053,
+    "precision": 0.0028,
+    "recall": 0.8333,
+    "num_samples": 30,
+    "epochs": 5
+  },
+  "Combined_ABC_Ensemble": {
+    "mAP50": 0.3995,
+    "mAP50_95": 0.1745,
+    "precision": 0.0031,
+    "recall": 0.9167,
+    "num_samples": 60,
+    "epochs": 5
+  }
+}

@@ -1,0 +1,6657 @@
+{
+  "description": "Observed anatomy and water facts only; missing details are omitted",
+  "items": [
+    {
+      "filename": "002_US Marines butterfly stroke.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/002_US Marines butterfly stroke.jpg",
+      "width": 1280,
+      "height": 1927,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "006_Testing Swedish Waters 6845580.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/006_Testing Swedish Waters 6845580.jpg",
+      "width": 1280,
+      "height": 853,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "007_Mandy Swimming away To Sua Ocean Trench .jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/007_Mandy Swimming away To Sua Ocean Trench .jpg",
+      "width": 1280,
+      "height": 960,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "007_US Navy retired Parachute Rigger 3rd Cla.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/007_US Navy retired Parachute Rigger 3rd Cla.jpg",
+      "width": 1280,
+      "height": 961,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "torso",
+        "arms",
+        "legs"
+      ],
+      "submersion": "underwater",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_underwater"
+    },
+    {
+      "filename": "008_Swim1942.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/008_Swim1942.jpg",
+      "width": 874,
+      "height": 562,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "008_Wounded warriors compete 121114-F-ZB240-.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/008_Wounded warriors compete 121114-F-ZB240-.jpg",
+      "width": 1280,
+      "height": 850,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "009_Fresh journey.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/009_Fresh journey.jpg",
+      "width": 1280,
+      "height": 914,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "009_Swimmingbreaststrokearp750pix.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/009_Swimmingbreaststrokearp750pix.jpg",
+      "width": 750,
+      "height": 536,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "011_US Army Capt Shaun McIntosh trains for a.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/011_US Army Capt Shaun McIntosh trains for a.jpg",
+      "width": 1024,
+      "height": 605,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "012_US Marine Corps Lance Cpl Michael Ludvik.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/012_US Marine Corps Lance Cpl Michael Ludvik.jpg",
+      "width": 1280,
+      "height": 853,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "013_2018-06-22 Berliner Meisterschaften und .jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/013_2018-06-22 Berliner Meisterschaften und .jpg",
+      "width": 1280,
+      "height": 686,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "015_US Marine Corps Sgt Tyrel Schodowski adm.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/015_US Marine Corps Sgt Tyrel Schodowski adm.jpg",
+      "width": 1280,
+      "height": 853,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "017_US Navy 060816-N-1648R-042 US Marine Cor.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/017_US Navy 060816-N-1648R-042 US Marine Cor.jpg",
+      "width": 1280,
+      "height": 1934,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "018_Floating a\u05d0 the Dead Sea.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/018_Floating a\u05d0 the Dead Sea.jpg",
+      "width": 1280,
+      "height": 1920,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "018_US Navy 110520-N-CD297-119 Lt Melanie Mo.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/018_US Navy 110520-N-CD297-119 Lt Melanie Mo.jpg",
+      "width": 1280,
+      "height": 853,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "019_160611-A-OF234-274 27061725343.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/019_160611-A-OF234-274 27061725343.jpg",
+      "width": 1280,
+      "height": 720,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "020_2016 DoD Warrior Games Swimming 160620-N.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/020_2016 DoD Warrior Games Swimming 160620-N.jpg",
+      "width": 1280,
+      "height": 876,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "032_By Carlos Barretta stk 001363 8020941466.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/032_By Carlos Barretta stk 001363 8020941466.jpg",
+      "width": 914,
+      "height": 500,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "035_Melanie Monts de Oca 2011 cropped.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/035_Melanie Monts de Oca 2011 cropped.jpg",
+      "width": 1280,
+      "height": 684,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "water_contact_visible": true
+    },
+    {
+      "filename": "036_2015 Department of Defense Warrior Games.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/036_2015 Department of Defense Warrior Games.jpg",
+      "width": 1280,
+      "height": 729,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "1100848702706211822.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/1100848702706211822.jpg",
+      "width": 736,
+      "height": 1308,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "upper_torso",
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "translucent_water_over_most_body",
+      "submersion": "mostly_underwater",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "11K views \u00b7 227 reactions | Butterfly \ud83e\udd8b #swimming #swim #butterfly @ne\u0302u ba\u0323\u0302t | \u0110inh Thua\u0302\u0300n | Facebook.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/11K views \u00b7 227 reactions | Butterfly \ud83e\udd8b #swimming #swim #butterfly @ne\u0302u ba\u0323\u0302t | \u0110inh Thua\u0302\u0300n | Facebook.jpg",
+      "width": 675,
+      "height": 1200,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "26388347813853387.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/26388347813853387.jpg",
+      "width": 736,
+      "height": 1308,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "30 iPhone Wallpapers That Celebrate Swimming.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/30 iPhone Wallpapers That Celebrate Swimming.jpg",
+      "width": 704,
+      "height": 1408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "345792077642176363.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/345792077642176363.jpg",
+      "width": 736,
+      "height": 1308,
+      "water_visible": true
+    },
+    {
+      "filename": "395964992244582638.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/395964992244582638.jpg",
+      "width": 721,
+      "height": 1250,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "431290101827879902.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/431290101827879902.jpg",
+      "width": 363,
+      "height": 754,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "446137906854076131.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/446137906854076131.jpg",
+      "width": 736,
+      "height": 1083,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "463589355388531311.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/463589355388531311.jpg",
+      "width": 736,
+      "height": 540,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "54043264259003847.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/54043264259003847.jpg",
+      "width": 564,
+      "height": 564,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "547609635939121471.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/547609635939121471.jpg",
+      "width": 735,
+      "height": 901,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "605382374955764403.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/605382374955764403.jpg",
+      "width": 736,
+      "height": 981,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "741757001132938055.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/741757001132938055.jpg",
+      "width": 736,
+      "height": 920,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "829999406307358280.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/829999406307358280.jpg",
+      "width": 640,
+      "height": 800,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "843510205201554184.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/843510205201554184.jpg",
+      "width": 736,
+      "height": 1104,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "928093435720920471.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/928093435720920471.jpg",
+      "width": 736,
+      "height": 1104,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "928656385683819931.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/928656385683819931.jpg",
+      "width": 572,
+      "height": 784,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "Aerial top view of woman in swimming pool water from above, tropical vacation holiday concept.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Aerial top view of woman in swimming pool water from above, tropical vacation holiday concept.jpg",
+      "width": 735,
+      "height": 413,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Butterfly stroke.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Butterfly stroke.jpg",
+      "width": 735,
+      "height": 490,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "Download Swimming Female Figure Looking Upwards Underwater Towards Surface Stock Images for Free | StockCake.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Download Swimming Female Figure Looking Upwards Underwater Towards Surface Stock Images for Free | StockCake.jpg",
+      "width": 512,
+      "height": 512,
+      "water_visible": true
+    },
+    {
+      "filename": "Dreamy outdoor pools in England to visit now.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Dreamy outdoor pools in England to visit now.jpg",
+      "width": 640,
+      "height": 638,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Floating Person Water.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Floating Person Water.jpg",
+      "width": 735,
+      "height": 476,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Incredible photos of Olympic swimmers at the peak of their fitness.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Incredible photos of Olympic swimmers at the peak of their fitness.jpg",
+      "width": 736,
+      "height": 491,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "Is Swimming Good For Shoulder Injuries?.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Is Swimming Good For Shoulder Injuries?.jpg",
+      "width": 736,
+      "height": 1104,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "torso",
+        "arms",
+        "legs"
+      ],
+      "submersion": "underwater",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_underwater"
+    },
+    {
+      "filename": "MLB News, Scores, Standings & Stats.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/MLB News, Scores, Standings & Stats.jpg",
+      "width": 274,
+      "height": 400,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Master the Butterfly Stroke | Swimming Technique & Power Tip.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Master the Butterfly Stroke | Swimming Technique & Power Tip.jpg",
+      "width": 736,
+      "height": 1097,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "Ocean Girl Aesthetic | Summer Escape.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Ocean Girl Aesthetic | Summer Escape.jpg",
+      "width": 735,
+      "height": 603,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "Playing mermaid.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Playing mermaid.jpg",
+      "width": 736,
+      "height": 920,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Relaxing Pool Floating & Active Recovery | Summer Wellness Vibes.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Relaxing Pool Floating & Active Recovery | Summer Wellness Vibes.jpg",
+      "width": 736,
+      "height": 974,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "Summer Beach Workout \u2013 Staying Fit on Vacation.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Summer Beach Workout \u2013 Staying Fit on Vacation.jpg",
+      "width": 735,
+      "height": 490,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "Swimming is fun and helps me keep myself fit you\u2026.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Swimming is fun and helps me keep myself fit you\u2026.jpg",
+      "width": 736,
+      "height": 588,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "The Best Swimsuits For Pool Swimming.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/The Best Swimsuits For Pool Swimming.jpg",
+      "width": 236,
+      "height": 177,
+      "water_visible": true,
+      "submersion": "underwater",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "The Ultimate Guide To Swimming Butterfly.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/The Ultimate Guide To Swimming Butterfly.jpg",
+      "width": 736,
+      "height": 445,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "head"
+      ],
+      "submersion": "underwater",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_underwater"
+    },
+    {
+      "filename": "Underwater Streamline Mechanics | Core Engagement & Hydrodynamic Form.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Underwater Streamline Mechanics | Core Engagement & Hydrodynamic Form.jpg",
+      "width": 735,
+      "height": 531,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "torso",
+        "arms",
+        "legs"
+      ],
+      "submersion": "underwater",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_underwater"
+    },
+    {
+      "filename": "adult-beautiful-woman-black-swimsuit-swims-blue-pool-leisure-vacation-time-bird-s-eye-view-pool-top-view.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/adult-beautiful-woman-black-swimsuit-swims-blue-pool-leisure-vacation-time-bird-s-eye-view-pool-top-view.jpg",
+      "width": 5000,
+      "height": 3299,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "torso",
+        "arms",
+        "legs"
+      ],
+      "submersion": "underwater",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_underwater"
+    },
+    {
+      "filename": "anastase-maragos-mVXZfwNkZ68-unsplash.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/anastase-maragos-mVXZfwNkZ68-unsplash.jpg",
+      "width": 5464,
+      "height": 8192,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "high-angle-swimmer-with-cap-goggles-posing-while-swimming-water.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/high-angle-swimmer-with-cap-goggles-posing-while-swimming-water.jpg",
+      "width": 5816,
+      "height": 4016,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "istock_929952650_woman_floating_pool_preview.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/istock_929952650_woman_floating_pool_preview.jpg",
+      "width": 612,
+      "height": 356,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+      "width": 5184,
+      "height": 3456,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "underwater": [
+        "head",
+        "torso",
+        "legs"
+      ],
+      "water_crosses_body": "refracted_water_over_most_body",
+      "submersion": "mostly_underwater",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "1.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/1.jpeg",
+      "width": 451,
+      "height": 679,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "10.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/10.jpeg",
+      "width": 400,
+      "height": 500,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "100.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/100.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "105.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/105.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "106.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/106.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true
+    },
+    {
+      "filename": "107.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/107.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "108.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/108.jpeg",
+      "width": 612,
+      "height": 403,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "109.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/109.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "11.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/11.jpeg",
+      "width": 646,
+      "height": 473,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "110.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/110.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "114.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/114.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "116.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/116.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "118.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/118.jpeg",
+      "width": 612,
+      "height": 414,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "12.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/12.jpeg",
+      "width": 738,
+      "height": 414,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "120.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/120.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "121.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/121.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "122.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/122.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "123.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/123.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "126.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/126.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "127.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/127.jpeg",
+      "width": 465,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "128.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/128.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "13.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/13.jpeg",
+      "width": 595,
+      "height": 336,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "131.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/131.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "132.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/132.jpeg",
+      "width": 612,
+      "height": 403,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "133.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/133.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "139.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/139.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "14.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/14.jpeg",
+      "width": 550,
+      "height": 363,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "140.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/140.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "145.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/145.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "148.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/148.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "149.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/149.jpeg",
+      "width": 612,
+      "height": 495,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "15.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/15.jpeg",
+      "width": 547,
+      "height": 365,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "151.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/151.jpeg",
+      "width": 448,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "154.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/154.jpeg",
+      "width": 612,
+      "height": 387,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "158.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/158.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "16.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/16.jpeg",
+      "width": 446,
+      "height": 448,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "169.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/169.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "17.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/17.jpeg",
+      "width": 638,
+      "height": 480,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "170.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/170.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "174.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/174.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "178.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/178.jpeg",
+      "width": 612,
+      "height": 446,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "18.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/18.jpeg",
+      "width": 612,
+      "height": 388,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "180.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/180.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "181.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/181.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "19.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/19.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "2.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/2.jpeg",
+      "width": 646,
+      "height": 475,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "21.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/21.jpeg",
+      "width": 612,
+      "height": 370,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "210.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/210.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "218.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/218.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "22.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/22.jpeg",
+      "width": 612,
+      "height": 458,
+      "water_visible": true
+    },
+    {
+      "filename": "220.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/220.jpeg",
+      "width": 409,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "222.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/222.jpeg",
+      "width": 612,
+      "height": 362,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "225.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/225.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "226.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/226.jpeg",
+      "width": 404,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "227.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/227.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "231.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/231.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "232.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/232.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "235.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/235.jpeg",
+      "width": 612,
+      "height": 323,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "237.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/237.jpeg",
+      "width": 612,
+      "height": 402,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "239.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/239.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "24.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/24.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "240.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/240.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "241.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/241.jpeg",
+      "width": 459,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "244.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/244.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "246.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/246.jpeg",
+      "width": 612,
+      "height": 407,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "247.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/247.jpeg",
+      "width": 433,
+      "height": 612,
+      "water_visible": true
+    },
+    {
+      "filename": "249.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/249.jpeg",
+      "width": 458,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "250.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/250.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "253.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/253.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "254.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/254.jpeg",
+      "width": 612,
+      "height": 400,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "255.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/255.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "257.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/257.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "259.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/259.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "26.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/26.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "268.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/268.jpeg",
+      "width": 407,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "269.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/269.jpeg",
+      "width": 407,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "271.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/271.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "273.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/273.jpeg",
+      "width": 490,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "277.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/277.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "280.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/280.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "289.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/289.jpeg",
+      "width": 459,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "29.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/29.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "291.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/291.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "293.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/293.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "295.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/295.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "3.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/3.jpeg",
+      "width": 387,
+      "height": 516,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "legs"
+      ],
+      "above_water": [
+        "head",
+        "torso"
+      ],
+      "water_crosses_body": "waterline_at_lower_legs",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "300.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/300.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "one_arm",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "one_arm"
+      ],
+      "water_crosses_body": "water_over_trailing_body",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "302.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/302.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "305.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/305.jpeg",
+      "width": 612,
+      "height": 380,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "both_arms",
+        "both_legs"
+      ],
+      "above_water": [
+        "head",
+        "upper_back"
+      ],
+      "water_crosses_body": "water_visibly_over_upper_back",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "mask_preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/desktop_submersion_annotations_20261026_v5/reference_mask_previews/305_binary.png",
+      "water_covered_parts": [
+        "upper_back"
+      ]
+    },
+    {
+      "filename": "313.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/313.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "314.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/314.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "316.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/316.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "323.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/323.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "331.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/331.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "332.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/332.jpeg",
+      "width": 612,
+      "height": 436,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "334.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/334.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "338.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/338.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "34.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/34.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "340.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/340.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "341.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/341.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "343.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/343.jpeg",
+      "width": 471,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "344.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/344.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "345.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/345.jpeg",
+      "width": 612,
+      "height": 344,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "353.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/353.jpeg",
+      "width": 612,
+      "height": 425,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "358.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/358.jpeg",
+      "width": 510,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "359.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/359.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "362.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/362.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "363.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/363.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "382.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/382.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "383.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/383.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "385.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/385.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "386.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/386.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "387.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/387.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "388.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/388.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "389.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/389.jpeg",
+      "width": 612,
+      "height": 407,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "390.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/390.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "391.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/391.jpeg",
+      "width": 612,
+      "height": 323,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "one_arm",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "one_arm"
+      ],
+      "water_crosses_body": "water_over_trailing_body",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "395.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/395.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "396.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/396.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "397.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/397.jpeg",
+      "width": 612,
+      "height": 570,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "399.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/399.jpeg",
+      "width": 612,
+      "height": 344,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "4.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/4.jpeg",
+      "width": 678,
+      "height": 452,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "409.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/409.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "41.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/41.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "410.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/410.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "submersion": "underwater"
+    },
+    {
+      "filename": "411.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/411.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "412.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/412.jpeg",
+      "width": 559,
+      "height": 612,
+      "water_visible": true,
+      "submersion": "underwater"
+    },
+    {
+      "filename": "413.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/413.jpeg",
+      "width": 612,
+      "height": 473,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "417.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/417.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "418.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/418.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true
+    },
+    {
+      "filename": "42.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/42.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "424.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/424.jpeg",
+      "width": 612,
+      "height": 466,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "429.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/429.jpeg",
+      "width": 609,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "43.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/43.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "439.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/439.jpeg",
+      "width": 612,
+      "height": 407,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "441.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/441.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "448.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/448.jpeg",
+      "width": 406,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "45.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/45.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "468.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/468.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "469.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/469.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "470.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/470.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "473.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/473.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "475.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/475.jpeg",
+      "width": 612,
+      "height": 496,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "477.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/477.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "478.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/478.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "479.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/479.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "48.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/48.jpeg",
+      "width": 612,
+      "height": 344,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "480.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/480.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "481.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/481.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true
+    },
+    {
+      "filename": "482.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/482.jpeg",
+      "width": 433,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "485.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/485.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "487.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/487.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "488.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/488.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true
+    },
+    {
+      "filename": "49.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/49.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "490.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/490.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "492.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/492.jpeg",
+      "width": 612,
+      "height": 401,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "493.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/493.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "494.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/494.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "496.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/496.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "497.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/497.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "499.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/499.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "one_arm"
+      ],
+      "above_water": [
+        "head",
+        "one_arm"
+      ],
+      "water_contact_visible": true
+    },
+    {
+      "filename": "5.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/5.jpeg",
+      "width": 275,
+      "height": 183,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "50.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/50.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "500.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/500.jpeg",
+      "width": 612,
+      "height": 401,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "legs"
+      ],
+      "above_water": [
+        "head",
+        "torso"
+      ],
+      "water_crosses_body": "waterline_at_lower_legs",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "501.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/501.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "502.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/502.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "504.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/504.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "505.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/505.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "506.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/506.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "507.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/507.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "508.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/508.jpeg",
+      "width": 612,
+      "height": 323,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "at_least_one_arm"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "509.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/509.jpeg",
+      "width": 612,
+      "height": 370,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "51.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/51.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "510.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/510.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "511.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/511.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "both_arms",
+        "both_legs"
+      ],
+      "above_water": [
+        "head",
+        "torso"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "512.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/512.jpeg",
+      "width": 481,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "513.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/513.jpeg",
+      "width": 612,
+      "height": 359,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "514.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/514.jpeg",
+      "width": 612,
+      "height": 404,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "both_arms",
+        "both_legs"
+      ],
+      "above_water": [
+        "head",
+        "torso"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "515.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/515.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "516.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/516.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "517.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/517.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "518.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/518.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "519.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/519.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "522.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/522.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "523.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/523.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "524.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/524.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "53.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/53.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "530.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/530.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "532.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/532.jpeg",
+      "width": 612,
+      "height": 407,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "533.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/533.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true
+    },
+    {
+      "filename": "537.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/537.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "538.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/538.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true
+    },
+    {
+      "filename": "539.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/539.jpeg",
+      "width": 612,
+      "height": 366,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "540.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/540.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "541.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/541.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "both_arms",
+        "legs_partly_refracted"
+      ],
+      "above_water": [
+        "head",
+        "shoulders"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "yes_torso_and_hips",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "mask_preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/desktop_submersion_annotations_20261026_v5/reference_mask_previews/541_binary.png",
+      "underwater_visibility": "refracted_visible"
+    },
+    {
+      "filename": "543.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/543.jpeg",
+      "width": 612,
+      "height": 478,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "544.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/544.jpeg",
+      "width": 433,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "545.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/545.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "548.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/548.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "550.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/550.jpeg",
+      "width": 612,
+      "height": 485,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "551.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/551.jpeg",
+      "width": 612,
+      "height": 404,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "553.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/553.jpeg",
+      "width": 448,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "554.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/554.jpeg",
+      "width": 612,
+      "height": 430,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "555.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/555.jpeg",
+      "width": 464,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "556.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/556.jpeg",
+      "width": 612,
+      "height": 446,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "557.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/557.jpeg",
+      "width": 612,
+      "height": 446,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "558.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/558.jpeg",
+      "width": 404,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "559.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/559.jpeg",
+      "width": 404,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "560.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/560.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "561.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/561.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "57.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/57.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "570.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/570.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "573.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/573.jpeg",
+      "width": 612,
+      "height": 458,
+      "water_visible": true,
+      "visible_parts": [
+        "torso",
+        "arms",
+        "legs"
+      ],
+      "underwater": [
+        "legs"
+      ],
+      "water_contact_visible": true
+    },
+    {
+      "filename": "575.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/575.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "577.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/577.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "submersion": "underwater"
+    },
+    {
+      "filename": "579.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/579.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "583.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/583.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "584.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/584.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "585.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/585.jpeg",
+      "width": 612,
+      "height": 418,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "586.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/586.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "588.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/588.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "589.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/589.jpeg",
+      "width": 612,
+      "height": 404,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "590.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/590.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "592.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/592.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "593.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/593.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "595.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/595.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "596.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/596.jpeg",
+      "width": 612,
+      "height": 344,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "597.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/597.jpeg",
+      "width": 612,
+      "height": 406,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "598.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/598.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "6.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/6.jpeg",
+      "width": 547,
+      "height": 365,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "600.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/600.jpeg",
+      "width": 612,
+      "height": 348,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "601.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/601.jpeg",
+      "width": 612,
+      "height": 344,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "602.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/602.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "603.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/603.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "604.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/604.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "605.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/605.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "607.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/607.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "61.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/61.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "610.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/610.jpeg",
+      "width": 612,
+      "height": 386,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "611.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/611.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "612.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/612.jpeg",
+      "width": 408,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "613.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/613.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "614.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/614.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "615.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/615.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "616.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/616.jpeg",
+      "width": 612,
+      "height": 398,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "617.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/617.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "618.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/618.jpeg",
+      "width": 612,
+      "height": 407,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "619.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/619.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "620.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/620.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "621.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/621.jpeg",
+      "width": 612,
+      "height": 418,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "63.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/63.jpeg",
+      "width": 612,
+      "height": 477,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "65.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/65.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "7.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/7.jpeg",
+      "width": 738,
+      "height": 414,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "72.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/72.jpeg",
+      "width": 612,
+      "height": 612,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "74.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/74.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "75.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/75.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "77.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/77.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "78.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/78.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "79.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/79.jpeg",
+      "width": 612,
+      "height": 360,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "8.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/8.jpeg",
+      "width": 516,
+      "height": 387,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "80.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/80.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "82.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/82.jpeg",
+      "width": 459,
+      "height": 612,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "88.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/88.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "89.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/89.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "9.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/9.jpeg",
+      "width": 738,
+      "height": 414,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "90.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/90.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "visible_waterline_at_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "occluded_by_water"
+    },
+    {
+      "filename": "91.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/91.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "92.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/92.jpeg",
+      "width": 612,
+      "height": 456,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "93.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/93.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_torso_at_surface"
+      ],
+      "submersion": "surface_float",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "94.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/94.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "96.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/96.jpeg",
+      "width": 612,
+      "height": 408,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "98.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/98.jpeg",
+      "width": 612,
+      "height": 428,
+      "water_visible": true,
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "99.jpeg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/99.jpeg",
+      "width": 612,
+      "height": 459,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head_or_upper_body_at_surface"
+      ],
+      "underwater": [
+        "hips",
+        "legs"
+      ],
+      "water_crosses_body": "water_visibly_over_body",
+      "submersion": "partial",
+      "water_contact_visible": true,
+      "underwater_visibility": "visible_through_surface_water"
+    },
+    {
+      "filename": "9b4f624bd33fd7fbfa7983bcbbd21a5f.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/9b4f624bd33fd7fbfa7983bcbbd21a5f.jpg",
+      "width": 735,
+      "height": 476,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "two_arms",
+        "two_legs"
+      ],
+      "above_water": [
+        "head",
+        "upper_torso"
+      ],
+      "water_contact_visible": true
+    },
+    {
+      "filename": "beach-1835781_1920-1.jpg",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/beach-1835781_1920-1.jpg",
+      "width": 1920,
+      "height": 1280,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head_or_face"
+      ],
+      "water_crosses_body": "visible_waterline_at_neck_or_torso",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "file-20201126-15-1h1jzzy.avif",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/file-20201126-15-1h1jzzy.avif",
+      "width": 1356,
+      "height": 668,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "one_arm",
+        "upper_torso"
+      ],
+      "above_water": [
+        "head",
+        "one_arm"
+      ],
+      "water_crosses_body": "water_over_trailing_body",
+      "water_contact_visible": true
+    },
+    {
+      "filename": "photo-1589566823954-99c9a30ced9b.avif",
+      "source_path": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/training dataset 1/photo-1589566823954-99c9a30ced9b.avif",
+      "width": 3000,
+      "height": 2000,
+      "water_visible": true,
+      "visible_parts": [
+        "head",
+        "torso",
+        "legs"
+      ],
+      "above_water": [
+        "head",
+        "torso"
+      ],
+      "water_crosses_body": "waterline_at_lower_legs",
+      "water_contact_visible": true
+    }
+  ]
+}

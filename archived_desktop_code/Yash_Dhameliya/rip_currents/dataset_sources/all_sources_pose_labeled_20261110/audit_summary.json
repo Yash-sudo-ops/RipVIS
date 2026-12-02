@@ -1,0 +1,15 @@
+{
+  "items": 1187,
+  "status": {
+    "person_detected": 1042,
+    "person_unverified": 128,
+    "boat_detected_person_unverified": 17
+  },
+  "poses": {
+    "unlabeled": 1105,
+    "surface_float": 29,
+    "front_crawl": 51,
+    "treading": 2
+  },
+  "mask_coverage_warning": 20
+}

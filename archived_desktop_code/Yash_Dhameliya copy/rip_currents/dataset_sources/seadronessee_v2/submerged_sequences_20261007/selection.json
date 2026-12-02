@@ -1,0 +1,1878 @@
+[
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5335.jpg",
+    "frame_id": 5335,
+    "bbox": [
+      2013,
+      1571,
+      173,
+      174
+    ],
+    "long_side": 174,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5336.jpg",
+    "frame_id": 5336,
+    "bbox": [
+      308,
+      59,
+      160,
+      71
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5337.jpg",
+    "frame_id": 5337,
+    "bbox": [
+      280,
+      23,
+      172,
+      94
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5338.jpg",
+    "frame_id": 5338,
+    "bbox": [
+      1997,
+      1537,
+      165,
+      176
+    ],
+    "long_side": 176,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5340.jpg",
+    "frame_id": 5340,
+    "bbox": [
+      227,
+      18,
+      175,
+      88
+    ],
+    "long_side": 175,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5341.jpg",
+    "frame_id": 5341,
+    "bbox": [
+      1983,
+      1505,
+      179,
+      179
+    ],
+    "long_side": 179,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5342.jpg",
+    "frame_id": 5342,
+    "bbox": [
+      2308,
+      1486,
+      196,
+      96
+    ],
+    "long_side": 196,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5343.jpg",
+    "frame_id": 5343,
+    "bbox": [
+      2325,
+      1478,
+      168,
+      117
+    ],
+    "long_side": 168,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5344.jpg",
+    "frame_id": 5344,
+    "bbox": [
+      2280,
+      1451,
+      180,
+      124
+    ],
+    "long_side": 180,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5345.jpg",
+    "frame_id": 5345,
+    "bbox": [
+      1647,
+      1556,
+      170,
+      94
+    ],
+    "long_side": 170,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5347.jpg",
+    "frame_id": 5347,
+    "bbox": [
+      1902,
+      1441,
+      160,
+      181
+    ],
+    "long_side": 181,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5348.jpg",
+    "frame_id": 5348,
+    "bbox": [
+      2286,
+      1404,
+      105,
+      169
+    ],
+    "long_side": 169,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5350.jpg",
+    "frame_id": 5350,
+    "bbox": [
+      1608,
+      1590,
+      172,
+      99
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5351.jpg",
+    "frame_id": 5351,
+    "bbox": [
+      1864,
+      1448,
+      162,
+      147
+    ],
+    "long_side": 162,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5353.jpg",
+    "frame_id": 5353,
+    "bbox": [
+      2263,
+      1355,
+      96,
+      169
+    ],
+    "long_side": 169,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5356.jpg",
+    "frame_id": 5356,
+    "bbox": [
+      1558,
+      1629,
+      170,
+      102
+    ],
+    "long_side": 170,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5359.jpg",
+    "frame_id": 5359,
+    "bbox": [
+      1527,
+      1639,
+      175,
+      95
+    ],
+    "long_side": 175,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5361.jpg",
+    "frame_id": 5361,
+    "bbox": [
+      1520,
+      1639,
+      160,
+      84
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5362.jpg",
+    "frame_id": 5362,
+    "bbox": [
+      1497,
+      1658,
+      172,
+      89
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5363.jpg",
+    "frame_id": 5363,
+    "bbox": [
+      1789,
+      1337,
+      165,
+      158
+    ],
+    "long_side": 165,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5365.jpg",
+    "frame_id": 5365,
+    "bbox": [
+      1470,
+      1664,
+      165,
+      89
+    ],
+    "long_side": 165,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5366.jpg",
+    "frame_id": 5366,
+    "bbox": [
+      1771,
+      1321,
+      162,
+      171
+    ],
+    "long_side": 171,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5367.jpg",
+    "frame_id": 5367,
+    "bbox": [
+      1759,
+      1308,
+      163,
+      166
+    ],
+    "long_side": 166,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "001",
+    "file_name": "5369.jpg",
+    "frame_id": 5369,
+    "bbox": [
+      1749,
+      1297,
+      153,
+      163
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5372.jpg",
+    "frame_id": 5372,
+    "bbox": [
+      1405,
+      1735,
+      165,
+      92
+    ],
+    "long_side": 165,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5374.jpg",
+    "frame_id": 5374,
+    "bbox": [
+      1948,
+      1361,
+      168,
+      119
+    ],
+    "long_side": 168,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5375.jpg",
+    "frame_id": 5375,
+    "bbox": [
+      1341,
+      2018,
+      182,
+      139
+    ],
+    "long_side": 182,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5376.jpg",
+    "frame_id": 5376,
+    "bbox": [
+      2186,
+      1379,
+      168,
+      96
+    ],
+    "long_side": 168,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5377.jpg",
+    "frame_id": 5377,
+    "bbox": [
+      2399,
+      1385,
+      177,
+      129
+    ],
+    "long_side": 177,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5378.jpg",
+    "frame_id": 5378,
+    "bbox": [
+      2670,
+      1411,
+      194,
+      75
+    ],
+    "long_side": 194,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5379.jpg",
+    "frame_id": 5379,
+    "bbox": [
+      2929,
+      1432,
+      170,
+      81
+    ],
+    "long_side": 170,
+    "swimmers_in_frame": 4
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5380.jpg",
+    "frame_id": 5380,
+    "bbox": [
+      3013,
+      1370,
+      170,
+      132
+    ],
+    "long_side": 170,
+    "swimmers_in_frame": 4
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5381.jpg",
+    "frame_id": 5381,
+    "bbox": [
+      2982,
+      1346,
+      194,
+      76
+    ],
+    "long_side": 194,
+    "swimmers_in_frame": 4
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5382.jpg",
+    "frame_id": 5382,
+    "bbox": [
+      2914,
+      1280,
+      189,
+      64
+    ],
+    "long_side": 189,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5383.jpg",
+    "frame_id": 5383,
+    "bbox": [
+      2887,
+      1275,
+      187,
+      78
+    ],
+    "long_side": 187,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5385.jpg",
+    "frame_id": 5385,
+    "bbox": [
+      2824,
+      1259,
+      172,
+      67
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5386.jpg",
+    "frame_id": 5386,
+    "bbox": [
+      2793,
+      1258,
+      187,
+      86
+    ],
+    "long_side": 187,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5387.jpg",
+    "frame_id": 5387,
+    "bbox": [
+      2768,
+      1258,
+      180,
+      70
+    ],
+    "long_side": 180,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5388.jpg",
+    "frame_id": 5388,
+    "bbox": [
+      2742,
+      1254,
+      173,
+      77
+    ],
+    "long_side": 173,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5389.jpg",
+    "frame_id": 5389,
+    "bbox": [
+      2720,
+      1250,
+      160,
+      78
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5390.jpg",
+    "frame_id": 5390,
+    "bbox": [
+      2295,
+      2101,
+      180,
+      59
+    ],
+    "long_side": 180,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5391.jpg",
+    "frame_id": 5391,
+    "bbox": [
+      2469,
+      1481,
+      167,
+      94
+    ],
+    "long_side": 167,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5392.jpg",
+    "frame_id": 5392,
+    "bbox": [
+      2593,
+      1213,
+      175,
+      70
+    ],
+    "long_side": 175,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5393.jpg",
+    "frame_id": 5393,
+    "bbox": [
+      2246,
+      2060,
+      187,
+      99
+    ],
+    "long_side": 187,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5394.jpg",
+    "frame_id": 5394,
+    "bbox": [
+      2353,
+      1385,
+      160,
+      105
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5396.jpg",
+    "frame_id": 5396,
+    "bbox": [
+      2188,
+      2027,
+      162,
+      131
+    ],
+    "long_side": 162,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5397.jpg",
+    "frame_id": 5397,
+    "bbox": [
+      2148,
+      2049,
+      177,
+      110
+    ],
+    "long_side": 177,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5398.jpg",
+    "frame_id": 5398,
+    "bbox": [
+      2220,
+      1354,
+      172,
+      141
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5399.jpg",
+    "frame_id": 5399,
+    "bbox": [
+      2123,
+      2038,
+      163,
+      120
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5400.jpg",
+    "frame_id": 5400,
+    "bbox": [
+      2085,
+      1931,
+      182,
+      147
+    ],
+    "long_side": 182,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5403.jpg",
+    "frame_id": 5403,
+    "bbox": [
+      2054,
+      1296,
+      162,
+      82
+    ],
+    "long_side": 162,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5404.jpg",
+    "frame_id": 5404,
+    "bbox": [
+      2039,
+      1073,
+      165,
+      101
+    ],
+    "long_side": 165,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5427.jpg",
+    "frame_id": 5427,
+    "bbox": [
+      1707,
+      1635,
+      160,
+      54
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5444.jpg",
+    "frame_id": 5444,
+    "bbox": [
+      407,
+      981,
+      168,
+      84
+    ],
+    "long_side": 168,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5446.jpg",
+    "frame_id": 5446,
+    "bbox": [
+      1427,
+      1644,
+      163,
+      74
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5447.jpg",
+    "frame_id": 5447,
+    "bbox": [
+      1412,
+      1656,
+      160,
+      95
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5450.jpg",
+    "frame_id": 5450,
+    "bbox": [
+      1363,
+      1668,
+      163,
+      81
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5457.jpg",
+    "frame_id": 5457,
+    "bbox": [
+      1498,
+      1700,
+      167,
+      82
+    ],
+    "long_side": 167,
+    "swimmers_in_frame": 5
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5529.jpg",
+    "frame_id": 5529,
+    "bbox": [
+      3294,
+      2006,
+      179,
+      95
+    ],
+    "long_side": 179,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5532.jpg",
+    "frame_id": 5532,
+    "bbox": [
+      3263,
+      1866,
+      163,
+      86
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "002",
+    "file_name": "5535.jpg",
+    "frame_id": 5535,
+    "bbox": [
+      3624,
+      1779,
+      162,
+      87
+    ],
+    "long_side": 162,
+    "swimmers_in_frame": 6
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10190.jpg",
+    "frame_id": 10190,
+    "bbox": [
+      3249,
+      1706,
+      203,
+      93
+    ],
+    "long_side": 203,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10193.jpg",
+    "frame_id": 10193,
+    "bbox": [
+      2982,
+      1702,
+      208,
+      111
+    ],
+    "long_side": 208,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10194.jpg",
+    "frame_id": 10194,
+    "bbox": [
+      2986,
+      1674,
+      203,
+      92
+    ],
+    "long_side": 203,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10195.jpg",
+    "frame_id": 10195,
+    "bbox": [
+      3411,
+      1711,
+      233,
+      88
+    ],
+    "long_side": 233,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10196.jpg",
+    "frame_id": 10196,
+    "bbox": [
+      3295,
+      1594,
+      191,
+      69
+    ],
+    "long_side": 191,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10201.jpg",
+    "frame_id": 10201,
+    "bbox": [
+      3351,
+      1612,
+      180,
+      98
+    ],
+    "long_side": 180,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10211.jpg",
+    "frame_id": 10211,
+    "bbox": [
+      2066,
+      1369,
+      173,
+      66
+    ],
+    "long_side": 173,
+    "swimmers_in_frame": 8
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10254.jpg",
+    "frame_id": 10254,
+    "bbox": [
+      1390,
+      1939,
+      108,
+      211
+    ],
+    "long_side": 211,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10255.jpg",
+    "frame_id": 10255,
+    "bbox": [
+      1429,
+      1704,
+      84,
+      198
+    ],
+    "long_side": 198,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10265.jpg",
+    "frame_id": 10265,
+    "bbox": [
+      2149,
+      1911,
+      127,
+      160
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 7
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10267.jpg",
+    "frame_id": 10267,
+    "bbox": [
+      2877,
+      1256,
+      160,
+      94
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 9
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10273.jpg",
+    "frame_id": 10273,
+    "bbox": [
+      3200,
+      1372,
+      132,
+      173
+    ],
+    "long_side": 173,
+    "swimmers_in_frame": 9
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10278.jpg",
+    "frame_id": 10278,
+    "bbox": [
+      2588,
+      1441,
+      96,
+      164
+    ],
+    "long_side": 164,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10279.jpg",
+    "frame_id": 10279,
+    "bbox": [
+      2566,
+      1463,
+      93,
+      175
+    ],
+    "long_side": 175,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10280.jpg",
+    "frame_id": 10280,
+    "bbox": [
+      2960,
+      1408,
+      74,
+      167
+    ],
+    "long_side": 167,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10281.jpg",
+    "frame_id": 10281,
+    "bbox": [
+      2480,
+      1056,
+      179,
+      61
+    ],
+    "long_side": 179,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10282.jpg",
+    "frame_id": 10282,
+    "bbox": [
+      2481,
+      1515,
+      115,
+      160
+    ],
+    "long_side": 160,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10283.jpg",
+    "frame_id": 10283,
+    "bbox": [
+      2415,
+      1537,
+      127,
+      175
+    ],
+    "long_side": 175,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "train",
+    "shard": "000",
+    "file_name": "10284.jpg",
+    "frame_id": 10284,
+    "bbox": [
+      2778,
+      1580,
+      54,
+      178
+    ],
+    "long_side": 178,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3464.jpg",
+    "frame_id": 3464,
+    "bbox": [
+      1697,
+      1618,
+      230,
+      164
+    ],
+    "long_side": 230,
+    "swimmers_in_frame": 1
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3465.jpg",
+    "frame_id": 3465,
+    "bbox": [
+      1692,
+      1553,
+      295,
+      196
+    ],
+    "long_side": 295,
+    "swimmers_in_frame": 1
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3466.jpg",
+    "frame_id": 3466,
+    "bbox": [
+      1724,
+      1490,
+      266,
+      131
+    ],
+    "long_side": 266,
+    "swimmers_in_frame": 1
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3467.jpg",
+    "frame_id": 3467,
+    "bbox": [
+      1858,
+      1443,
+      180,
+      118
+    ],
+    "long_side": 180,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3468.jpg",
+    "frame_id": 3468,
+    "bbox": [
+      1880,
+      1398,
+      245,
+      141
+    ],
+    "long_side": 245,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3469.jpg",
+    "frame_id": 3469,
+    "bbox": [
+      1937,
+      1358,
+      237,
+      97
+    ],
+    "long_side": 237,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3471.jpg",
+    "frame_id": 3471,
+    "bbox": [
+      2120,
+      1325,
+      194,
+      96
+    ],
+    "long_side": 194,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3472.jpg",
+    "frame_id": 3472,
+    "bbox": [
+      2096,
+      1324,
+      218,
+      94
+    ],
+    "long_side": 218,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3474.jpg",
+    "frame_id": 3474,
+    "bbox": [
+      2097,
+      1393,
+      186,
+      118
+    ],
+    "long_side": 186,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3475.jpg",
+    "frame_id": 3475,
+    "bbox": [
+      2020,
+      1411,
+      203,
+      120
+    ],
+    "long_side": 203,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3477.jpg",
+    "frame_id": 3477,
+    "bbox": [
+      2058,
+      1467,
+      184,
+      127
+    ],
+    "long_side": 184,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3478.jpg",
+    "frame_id": 3478,
+    "bbox": [
+      1960,
+      1468,
+      227,
+      138
+    ],
+    "long_side": 227,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3480.jpg",
+    "frame_id": 3480,
+    "bbox": [
+      1970,
+      1495,
+      182,
+      164
+    ],
+    "long_side": 182,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3481.jpg",
+    "frame_id": 3481,
+    "bbox": [
+      1813,
+      1495,
+      266,
+      159
+    ],
+    "long_side": 266,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3483.jpg",
+    "frame_id": 3483,
+    "bbox": [
+      1706,
+      1488,
+      177,
+      178
+    ],
+    "long_side": 178,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3484.jpg",
+    "frame_id": 3484,
+    "bbox": [
+      1596,
+      1475,
+      273,
+      175
+    ],
+    "long_side": 273,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3486.jpg",
+    "frame_id": 3486,
+    "bbox": [
+      1390,
+      1478,
+      213,
+      179
+    ],
+    "long_side": 213,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3487.jpg",
+    "frame_id": 3487,
+    "bbox": [
+      1306,
+      1462,
+      280,
+      181
+    ],
+    "long_side": 280,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3488.jpg",
+    "frame_id": 3488,
+    "bbox": [
+      1216,
+      1435,
+      170,
+      172
+    ],
+    "long_side": 172,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3489.jpg",
+    "frame_id": 3489,
+    "bbox": [
+      1012,
+      1422,
+      240,
+      193
+    ],
+    "long_side": 240,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3490.jpg",
+    "frame_id": 3490,
+    "bbox": [
+      920,
+      1398,
+      319,
+      212
+    ],
+    "long_side": 319,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3491.jpg",
+    "frame_id": 3491,
+    "bbox": [
+      810,
+      1381,
+      208,
+      164
+    ],
+    "long_side": 208,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3492.jpg",
+    "frame_id": 3492,
+    "bbox": [
+      600,
+      1354,
+      321,
+      181
+    ],
+    "long_side": 321,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3493.jpg",
+    "frame_id": 3493,
+    "bbox": [
+      577,
+      1305,
+      314,
+      174
+    ],
+    "long_side": 314,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3494.jpg",
+    "frame_id": 3494,
+    "bbox": [
+      487,
+      1256,
+      218,
+      165
+    ],
+    "long_side": 218,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3495.jpg",
+    "frame_id": 3495,
+    "bbox": [
+      366,
+      1237,
+      256,
+      143
+    ],
+    "long_side": 256,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3496.jpg",
+    "frame_id": 3496,
+    "bbox": [
+      254,
+      1191,
+      350,
+      175
+    ],
+    "long_side": 350,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3497.jpg",
+    "frame_id": 3497,
+    "bbox": [
+      206,
+      1157,
+      268,
+      133
+    ],
+    "long_side": 268,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3498.jpg",
+    "frame_id": 3498,
+    "bbox": [
+      122,
+      1132,
+      331,
+      151
+    ],
+    "long_side": 331,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3499.jpg",
+    "frame_id": 3499,
+    "bbox": [
+      74,
+      1096,
+      364,
+      139
+    ],
+    "long_side": 364,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3500.jpg",
+    "frame_id": 3500,
+    "bbox": [
+      77,
+      1044,
+      232,
+      126
+    ],
+    "long_side": 232,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3501.jpg",
+    "frame_id": 3501,
+    "bbox": [
+      165,
+      1017,
+      192,
+      88
+    ],
+    "long_side": 192,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3502.jpg",
+    "frame_id": 3502,
+    "bbox": [
+      73,
+      955,
+      328,
+      120
+    ],
+    "long_side": 328,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3503.jpg",
+    "frame_id": 3503,
+    "bbox": [
+      117,
+      907,
+      211,
+      108
+    ],
+    "long_side": 211,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3504.jpg",
+    "frame_id": 3504,
+    "bbox": [
+      170,
+      886,
+      211,
+      90
+    ],
+    "long_side": 211,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3505.jpg",
+    "frame_id": 3505,
+    "bbox": [
+      124,
+      858,
+      302,
+      84
+    ],
+    "long_side": 302,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3506.jpg",
+    "frame_id": 3506,
+    "bbox": [
+      183,
+      821,
+      189,
+      84
+    ],
+    "long_side": 189,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3507.jpg",
+    "frame_id": 3507,
+    "bbox": [
+      226,
+      784,
+      199,
+      82
+    ],
+    "long_side": 199,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3508.jpg",
+    "frame_id": 3508,
+    "bbox": [
+      282,
+      769,
+      227,
+      76
+    ],
+    "long_side": 227,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3509.jpg",
+    "frame_id": 3509,
+    "bbox": [
+      300,
+      750,
+      220,
+      70
+    ],
+    "long_side": 220,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3512.jpg",
+    "frame_id": 3512,
+    "bbox": [
+      505,
+      718,
+      208,
+      52
+    ],
+    "long_side": 208,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3515.jpg",
+    "frame_id": 3515,
+    "bbox": [
+      764,
+      736,
+      165,
+      44
+    ],
+    "long_side": 165,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "3518.jpg",
+    "frame_id": 3518,
+    "bbox": [
+      899,
+      753,
+      168,
+      47
+    ],
+    "long_side": 168,
+    "swimmers_in_frame": 2
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10427.jpg",
+    "frame_id": 10427,
+    "bbox": [
+      1410,
+      2001,
+      199,
+      130
+    ],
+    "long_side": 199,
+    "swimmers_in_frame": 12
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10428.jpg",
+    "frame_id": 10428,
+    "bbox": [
+      1264,
+      1950,
+      206,
+      82
+    ],
+    "long_side": 206,
+    "swimmers_in_frame": 11
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10429.jpg",
+    "frame_id": 10429,
+    "bbox": [
+      1527,
+      1839,
+      199,
+      67
+    ],
+    "long_side": 199,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10430.jpg",
+    "frame_id": 10430,
+    "bbox": [
+      1503,
+      1827,
+      196,
+      68
+    ],
+    "long_side": 196,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10431.jpg",
+    "frame_id": 10431,
+    "bbox": [
+      1454,
+      1831,
+      210,
+      58
+    ],
+    "long_side": 210,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10432.jpg",
+    "frame_id": 10432,
+    "bbox": [
+      1418,
+      1804,
+      206,
+      126
+    ],
+    "long_side": 206,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10433.jpg",
+    "frame_id": 10433,
+    "bbox": [
+      1373,
+      1918,
+      215,
+      63
+    ],
+    "long_side": 215,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10434.jpg",
+    "frame_id": 10434,
+    "bbox": [
+      1315,
+      2012,
+      196,
+      102
+    ],
+    "long_side": 196,
+    "swimmers_in_frame": 9
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10444.jpg",
+    "frame_id": 10444,
+    "bbox": [
+      982,
+      1912,
+      184,
+      83
+    ],
+    "long_side": 184,
+    "swimmers_in_frame": 10
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10448.jpg",
+    "frame_id": 10448,
+    "bbox": [
+      997,
+      1381,
+      170,
+      54
+    ],
+    "long_side": 170,
+    "swimmers_in_frame": 11
+  },
+  {
+    "split": "val",
+    "shard": "000",
+    "file_name": "10449.jpg",
+    "frame_id": 10449,
+    "bbox": [
+      967,
+      1376,
+      163,
+      50
+    ],
+    "long_side": 163,
+    "swimmers_in_frame": 11
+  }
+]

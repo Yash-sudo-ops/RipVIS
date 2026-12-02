@@ -1,0 +1,35 @@
+{
+  "total": 116,
+  "desktop": 51,
+  "sds": 65,
+  "sds_orange_jacket": 19,
+  "sds_groups": 19,
+  "train": 96,
+  "validation": 20,
+  "sds_val_groups": [
+    "sds_sequence_115",
+    "sds_sequence_34",
+    "sds_sequence_48"
+  ],
+  "sds_per_group": {
+    "sds_sequence_101": 1,
+    "sds_sequence_102": 2,
+    "sds_sequence_103": 2,
+    "sds_sequence_153": 4,
+    "sds_sequence_164": 9,
+    "sds_sequence_166": 4,
+    "sds_sequence_167": 8,
+    "sds_sequence_34": 10,
+    "sds_sequence_35": 3,
+    "sds_sequence_44": 3,
+    "sds_sequence_47": 3,
+    "sds_sequence_48": 1,
+    "sds_sequence_53": 7,
+    "sds_sequence_54": 2,
+    "sds_sequence_55": 2,
+    "sds_sequence_115": 1,
+    "sds_sequence_123": 1,
+    "sds_sequence_124": 1,
+    "sds_sequence_152": 1
+  }
+}

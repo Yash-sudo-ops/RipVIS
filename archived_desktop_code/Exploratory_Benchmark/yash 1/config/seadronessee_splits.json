@@ -1,0 +1,7 @@
+{
+  "train": ["DJI_0057.MP4", "NorthSea_Sat_DJI_0126.MP4"],
+  "validation": ["NorthSea_Fri_DJI_0112.MP4"],
+  "test": ["NorthSea_Thu_DJI_0109.MP4"],
+  "comparison": ["DJI_0032.MP4"],
+  "detector_evaluation": ["DJI_0011_d3.mov"]
+}

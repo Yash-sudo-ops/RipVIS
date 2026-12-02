@@ -1,0 +1,2026 @@
+{
+  "description": "Separate audit of training suitability",
+  "items": [
+    {
+      "filename": "002_US Marines butterfly stroke.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "006_Testing Swedish Waters 6845580.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "007_Mandy Swimming away To Sua Ocean Trench .jpg",
+      "status": "reject",
+      "reason": "upright_treading_in_lagoon",
+      "approved_for_training": false
+    },
+    {
+      "filename": "007_US Navy retired Parachute Rigger 3rd Cla.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "008_Swim1942.jpg",
+      "status": "reject",
+      "reason": "oblique_monochrome_head_only",
+      "approved_for_training": false
+    },
+    {
+      "filename": "008_Wounded warriors compete 121114-F-ZB240-.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "009_Fresh journey.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "009_Swimmingbreaststrokearp750pix.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "011_US Army Capt Shaun McIntosh trains for a.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "012_US Marine Corps Lance Cpl Michael Ludvik.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "013_2018-06-22 Berliner Meisterschaften und .jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "015_US Marine Corps Sgt Tyrel Schodowski adm.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "017_US Navy 060816-N-1648R-042 US Marine Cor.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "018_Floating a\u05d0 the Dead Sea.jpg",
+      "status": "reject",
+      "reason": "upright_treading_not_swimming",
+      "approved_for_training": false
+    },
+    {
+      "filename": "018_US Navy 110520-N-CD297-119 Lt Melanie Mo.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "019_160611-A-OF234-274 27061725343.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "020_2016 DoD Warrior Games Swimming 160620-N.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "032_By Carlos Barretta stk 001363 8020941466.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "035_Melanie Monts de Oca 2011 cropped.jpg",
+      "status": "reject",
+      "reason": "near_duplicate_pool_photo",
+      "approved_for_training": false
+    },
+    {
+      "filename": "036_2015 Department of Defense Warrior Games.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "1100848702706211822.jpg",
+      "status": "reference_only",
+      "reason": "body_clear_but_head_and_torso_below_water",
+      "approved_for_training": false
+    },
+    {
+      "filename": "11K views \u00b7 227 reactions | Butterfly \ud83e\udd8b #swimming #swim #butterfly @ne\u0302u ba\u0323\u0302t | \u0110inh Thua\u0302\u0300n | Facebook.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "26388347813853387.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "30 iPhone Wallpapers That Celebrate Swimming.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "345792077642176363.jpg",
+      "status": "reject",
+      "reason": "fins_and_visible_watermark",
+      "approved_for_training": false
+    },
+    {
+      "filename": "395964992244582638.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "431290101827879902.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "446137906854076131.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "463589355388531311.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "54043264259003847.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "547609635939121471.jpg",
+      "status": "reject",
+      "reason": "fashion_float_not_swimming",
+      "approved_for_training": false
+    },
+    {
+      "filename": "605382374955764403.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "741757001132938055.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "829999406307358280.jpg",
+      "status": "reject",
+      "reason": "face_up_float_not_partial_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "843510205201554184.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "928093435720920471.jpg",
+      "status": "reject",
+      "reason": "floating_with_arm_clipped",
+      "approved_for_training": false
+    },
+    {
+      "filename": "928656385683819931.jpg",
+      "status": "reject",
+      "reason": "fashion_float_body_clipped",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Aerial top view of woman in swimming pool water from above, tropical vacation holiday concept.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Butterfly stroke.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Download Swimming Female Figure Looking Upwards Underwater Towards Surface Stock Images for Free | StockCake.jpg",
+      "status": "reject",
+      "reason": "illustration_not_photograph",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Dreamy outdoor pools in England to visit now.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Floating Person Water.jpg",
+      "status": "reject",
+      "reason": "floating_over_water_and_watermark",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Incredible photos of Olympic swimmers at the peak of their fitness.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Is Swimming Good For Shoulder Injuries?.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "MLB News, Scores, Standings & Stats.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Master the Butterfly Stroke | Swimming Technique & Power Tip.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Ocean Girl Aesthetic | Summer Escape.jpg",
+      "status": "reject",
+      "reason": "oblique_closeup_not_drone_scale",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Playing mermaid.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Relaxing Pool Floating & Active Recovery | Summer Wellness Vibes.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Summer Beach Workout \u2013 Staying Fit on Vacation.jpg",
+      "status": "reject",
+      "reason": "side_view_not_drone_scale",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Swimming is fun and helps me keep myself fit you\u2026.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "The Best Swimsuits For Pool Swimming.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "The Ultimate Guide To Swimming Butterfly.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "Underwater Streamline Mechanics | Core Engagement & Hydrodynamic Form.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "adult-beautiful-woman-black-swimsuit-swims-blue-pool-leisure-vacation-time-bird-s-eye-view-pool-top-view.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "anastase-maragos-mVXZfwNkZ68-unsplash.jpg",
+      "status": "reject",
+      "reason": "swimmer_clipped_by_frame",
+      "approved_for_training": false
+    },
+    {
+      "filename": "high-angle-swimmer-with-cap-goggles-posing-while-swimming-water.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "istock_929952650_woman_floating_pool_preview.jpg",
+      "status": "reject",
+      "reason": "needs_native_pose_anatomy_quality_and_source_review",
+      "approved_for_training": false
+    },
+    {
+      "filename": "wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+      "status": "reference_only",
+      "reason": "strong_refraction_but_head_not_clearly_above_water",
+      "approved_for_training": false
+    },
+    {
+      "filename": "1.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "10.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "100.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "105.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "106.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "107.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "108.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "109.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "11.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "110.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "114.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "116.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "118.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "12.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "120.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "121.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "122.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "123.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "126.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "127.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "128.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "13.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "131.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "132.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "133.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "139.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "14.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "140.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "145.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "148.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "149.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "15.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "151.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "154.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "158.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "16.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "169.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "17.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "170.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "174.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "178.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "18.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "180.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "181.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "19.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "2.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "21.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "210.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "218.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "22.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "220.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "222.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "225.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "226.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "227.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "231.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "232.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "235.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "237.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "239.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "24.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "240.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "241.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "244.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "246.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "247.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "249.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "250.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "253.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "254.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "255.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "257.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "259.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "26.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "268.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "269.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "271.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "273.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "277.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "280.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "289.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "29.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "291.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "293.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "295.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "3.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "300.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "302.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "305.jpeg",
+      "status": "reference_only",
+      "reason": "good_pose_and_wake_but_hips_and_legs_not_verifiably_underwater",
+      "approved_for_training": false
+    },
+    {
+      "filename": "313.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "314.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "316.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "323.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "331.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "332.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "334.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "338.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "34.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "340.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "341.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "343.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "344.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "345.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "353.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "358.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "359.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "362.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "363.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "382.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "383.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "385.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "386.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "387.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "388.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "389.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "390.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "391.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "395.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "396.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "397.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "399.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "4.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "409.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "41.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "410.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "411.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "412.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "413.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "417.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "418.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "42.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "424.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "429.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "43.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "439.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "441.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "448.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "45.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "468.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "469.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "470.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "473.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "475.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "477.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "478.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "479.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "48.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "480.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "481.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "482.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "485.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "487.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "488.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "49.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "490.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "492.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "493.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "494.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "496.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "497.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "499.jpeg",
+      "status": "reject",
+      "reason": "lower_body_hidden_and_not_overhead",
+      "approved_for_training": false
+    },
+    {
+      "filename": "5.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "50.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "500.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "501.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "502.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "504.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "505.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "506.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "507.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "508.jpeg",
+      "status": "reference_only",
+      "reason": "pose_reference_not_complete_overhead_submersion",
+      "approved_for_training": false
+    },
+    {
+      "filename": "509.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "51.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "510.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "511.jpeg",
+      "status": "reject",
+      "reason": "floating_on_surface_not_prone_swimming",
+      "approved_for_training": false
+    },
+    {
+      "filename": "512.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "513.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "514.jpeg",
+      "status": "reject",
+      "reason": "floating_on_surface_not_prone_swimming",
+      "approved_for_training": false
+    },
+    {
+      "filename": "515.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "516.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "517.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "518.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "519.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "522.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "523.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "524.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "53.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "530.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "532.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "533.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "537.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "538.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "539.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "540.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "541.jpeg",
+      "status": "candidate_pending_source",
+      "reason": "visual_match_but_preview_resolution_and_training_rights_unverified",
+      "approved_for_training": false,
+      "training_blockers": [
+        "leg_count_not_fully_resolved",
+        "preview_resolution",
+        "training_rights_unverified"
+      ]
+    },
+    {
+      "filename": "543.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "544.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "545.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "548.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "550.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "551.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "553.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "554.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "555.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "556.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "557.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "558.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "559.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "560.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "561.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "57.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "570.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "573.jpeg",
+      "status": "reference_only",
+      "reason": "underwater_texture_reference_but_head_and_pose_unclear",
+      "approved_for_training": false
+    },
+    {
+      "filename": "575.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "577.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "579.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "583.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "584.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "585.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "586.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "588.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "589.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "590.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "592.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "593.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "595.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "596.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "597.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "598.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "6.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "600.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "601.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "602.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "603.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "604.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "605.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "607.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "61.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "610.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "611.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "612.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "613.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "614.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "615.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "616.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "617.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "618.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "619.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "620.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "621.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "63.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "65.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "7.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "72.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "74.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "75.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "77.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "78.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "79.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "8.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "80.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "82.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "88.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "89.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "9.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "90.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "91.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "92.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "93.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "94.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "96.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "98.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "99.jpeg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "9b4f624bd33fd7fbfa7983bcbbd21a5f.jpg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "beach-1835781_1920-1.jpg",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "file-20201126-15-1h1jzzy.avif",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    },
+    {
+      "filename": "photo-1589566823954-99c9a30ced9b.avif",
+      "status": "reject",
+      "reason": "contact_sheet_did_not_verify_all_core_criteria",
+      "approved_for_training": false
+    }
+  ]
+}

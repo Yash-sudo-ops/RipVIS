@@ -1,0 +1,45 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.34,
+  "surface_refine_prompt": "photorealistic nadir drone swimmer at ocean surface, preserve the same complete person and natural swimming posture, head upper back and one arm above water, hips and legs beneath water, translucent wave ripples crossing torso and legs, submerged limbs refracted and partly occluded by moving water, attached wake",
+  "postprocess": "restore only pixels outside feathered edit region; no foreground paste or person overlay",
+  "lora_path": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora",
+  "lora_scale": 0.2,
+  "negative_prompt": "pasted cutout, dry body on water, floating above water, fully underwater, deep underwater, life jacket, cropped, missing limb, extra limb, fused limb, disconnected limb, malformed anatomy, duplicate, close-up, CGI, illustration",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    1209,
+    245
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 42007,
+      "text_pose": "freestyle",
+      "prompt": "photorealistic nadir drone photo, small swimmer intersecting ocean surface, correct full-body anatomy, dark swimwear, no life jacket, head and upper back above water, hips and legs underwater, ripples crossing torso, refracted submerged limbs, attached wake, freestyle crawl, one arm above water and one arm underwater, separated flutter-kick legs",
+      "edge_error": 0.179
+    },
+    {
+      "candidate": 1,
+      "seed": 52014,
+      "text_pose": "breaststroke",
+      "prompt": "photorealistic nadir drone photo, small swimmer intersecting ocean surface, correct full-body anatomy, dark swimwear, no life jacket, head and upper back above water, hips and legs underwater, ripples crossing torso, refracted submerged limbs, attached wake, breaststroke, shoulders breaking water, arms crossing the surface, frog-kick legs underwater",
+      "edge_error": 0.327
+    },
+    {
+      "candidate": 2,
+      "seed": 62021,
+      "text_pose": "front_crawl",
+      "prompt": "photorealistic nadir drone photo, small swimmer intersecting ocean surface, correct full-body anatomy, dark swimwear, no life jacket, head and upper back above water, hips and legs underwater, ripples crossing torso, refracted submerged limbs, attached wake, front crawl breathing stroke, head and raised elbow above water, hips and legs underwater",
+      "edge_error": 0.189
+    }
+  ]
+}

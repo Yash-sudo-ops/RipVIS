@@ -1,0 +1,152 @@
+[
+  {
+    "filename": "desktop_aux_00.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_00.jpg",
+    "width": 1280,
+    "height": 959,
+    "person_width": 915,
+    "person_height": 619,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "butterfly_pose_and_surface_splash",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/002_US Marines butterfly stroke.jpg",
+    "source_sha256": "8f747eeafffbb7804e078c46d692d9e3b765cbb78cc2ca02f9b75068f08d88f0",
+    "source_person_box_xyxy": [
+      157,
+      253,
+      1072,
+      872
+    ],
+    "crop_box_xyxy": [
+      0,
+      83,
+      1280,
+      1042
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_20.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_20.jpg",
+    "width": 372,
+    "height": 603,
+    "person_width": 240,
+    "person_height": 389,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "extended_pose_and_refraction",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/1100848702706211822.jpg",
+    "source_sha256": "e6e85b9d94fa887546da542b26f6401ce91b7d7b1fecfb393ae2bb1c1498543c",
+    "source_person_box_xyxy": [
+      138,
+      290,
+      378,
+      679
+    ],
+    "crop_box_xyxy": [
+      72,
+      183,
+      444,
+      786
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_25.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_25.jpg",
+    "width": 335,
+    "height": 1215,
+    "person_width": 207,
+    "person_height": 784,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "asymmetric_crawl_and_leg_refraction",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/395964992244582638.jpg",
+    "source_sha256": "f3bad7a56b14332481573f034acd07a1a0526f1aeccc5ef430ff90504dfe8e9f",
+    "source_person_box_xyxy": [
+      259,
+      266,
+      466,
+      1050
+    ],
+    "crop_box_xyxy": [
+      195,
+      35,
+      530,
+      1250
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_47.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_47.jpg",
+    "width": 625,
+    "height": 622,
+    "person_width": 403,
+    "person_height": 401,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "asymmetric_pose_and_translucent_water",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Playing mermaid.jpg",
+    "source_sha256": "8c44d08dbc2f25bc3c7f3a6d6faf2bdd7477271caeffb8da827e16f4d6df1465",
+    "source_person_box_xyxy": [
+      212,
+      317,
+      615,
+      718
+    ],
+    "crop_box_xyxy": [
+      101,
+      206,
+      726,
+      828
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_50.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_50.jpg",
+    "width": 736,
+    "height": 329,
+    "person_width": 614,
+    "person_height": 201,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "butterfly_pose_and_water_crossing",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Swimming is fun and helps me keep myself fit you\u2026.jpg",
+    "source_sha256": "bb2fdf27bc64ac873ee9b03cc2a5f18f665e967344876878edde7281be96a5d3",
+    "source_person_box_xyxy": [
+      47,
+      199,
+      661,
+      400
+    ],
+    "crop_box_xyxy": [
+      0,
+      135,
+      736,
+      464
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_58.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_58.jpg",
+    "width": 1387,
+    "height": 1319,
+    "person_width": 895,
+    "person_height": 851,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "open_water_refraction_and_pose",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+    "source_sha256": "1ed3df375720d3c2212eae4772a03d94666ed73e9fa95b9b167b5f2ac30837e2",
+    "source_person_box_xyxy": [
+      1515,
+      1371,
+      2410,
+      2222
+    ],
+    "crop_box_xyxy": [
+      1269,
+      1137,
+      2656,
+      2456
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  }
+]

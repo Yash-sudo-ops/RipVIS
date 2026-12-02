@@ -1,0 +1,42 @@
+{
+  "pipeline": "plain SDXL img2img + trained LoRA; text-only anatomy",
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "anatomy_masks": false,
+  "stage_3": "preserve full model-generated centre; match and feather only outer water border",
+  "lora_path": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora",
+  "lora_scale": 0.2,
+  "negative_prompt": "life jacket, flotation device, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, close-up, standing, sitting, doll, CGI, illustration, painting, text",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    1140,
+    816
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 7411,
+      "text_pose": "freestyle",
+      "prompt": "photorealistic nadir drone photo, centered small distant adult swimmer, face down, full body visible, correct connected anatomy, dark swimwear, no life jacket, partially submerged at ocean surface, head and shoulders above water, torso and legs visible through translucent water, natural waves crossing body, freestyle crawl, one arm forward, other arm beside hip, two separated flutter-kick legs",
+      "edge_error": 0.594
+    },
+    {
+      "candidate": 1,
+      "seed": 17418,
+      "text_pose": "breaststroke",
+      "prompt": "photorealistic nadir drone photo, centered small distant adult swimmer, face down, full body visible, correct connected anatomy, dark swimwear, no life jacket, partially submerged at ocean surface, head and shoulders above water, torso and legs visible through translucent water, natural waves crossing body, breaststroke, both arms forward, two frog-kick legs bent outward",
+      "edge_error": 0.599
+    },
+    {
+      "candidate": 2,
+      "seed": 27425,
+      "text_pose": "streamline",
+      "prompt": "photorealistic nadir drone photo, centered small distant adult swimmer, face down, full body visible, correct connected anatomy, dark swimwear, no life jacket, partially submerged at ocean surface, head and shoulders above water, torso and legs visible through translucent water, natural waves crossing body, streamline glide, both arms beyond head, long torso, two straight separated legs",
+      "edge_error": 0.572
+    }
+  ]
+}

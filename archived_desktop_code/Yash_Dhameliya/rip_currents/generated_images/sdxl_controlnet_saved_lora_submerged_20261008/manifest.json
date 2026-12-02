@@ -1,0 +1,40 @@
+{
+  "pipeline": "single-pass SDXL inpaint + OpenPose ControlNet + saved LoRA",
+  "base": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": "xinsir/controlnet-openpose-sdxl-1.0",
+  "lora": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora_final",
+  "lora_scale": 0.35,
+  "control_scale": 1.0,
+  "strength": 0.82,
+  "postprocess": "mask-boundary restoration only",
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 108126,
+      "pose": "freestyle_left",
+      "frame": "video_106_frames_frame_0000.jpg",
+      "prompt": "Nadir drone photo, one adult swimmer, complete connected anatomy, two arms, two legs, freestyle, left arm above water, right arm underwater, head and upper back above surface, hips and legs clearly visible underwater, irregular translucent water crosses torso and limbs, natural refraction, no life jacket"
+    },
+    {
+      "candidate": 1,
+      "seed": 118133,
+      "pose": "freestyle_right",
+      "frame": "video_106_frames_frame_0012.jpg",
+      "prompt": "Nadir drone photo, one adult swimmer, complete connected anatomy, two arms, two legs, freestyle, right arm above water, left arm underwater, head and upper back above surface, hips and legs clearly visible underwater, irregular translucent water crosses torso and limbs, natural refraction, no life jacket"
+    },
+    {
+      "candidate": 2,
+      "seed": 128140,
+      "pose": "breaststroke",
+      "frame": "video_106_frames_frame_0024.jpg",
+      "prompt": "Nadir drone photo, one adult swimmer, complete connected anatomy, two arms, two legs, breaststroke, surface arms, underwater frog-kick legs, head and upper back above surface, hips and legs clearly visible underwater, irregular translucent water crosses torso and limbs, natural refraction, no life jacket"
+    },
+    {
+      "candidate": 3,
+      "seed": 138147,
+      "pose": "streamline",
+      "frame": "video_106_frames_frame_0036.jpg",
+      "prompt": "Nadir drone photo, one adult swimmer, complete connected anatomy, two arms, two legs, streamline glide, forward arms, separated underwater legs, head and upper back above surface, hips and legs clearly visible underwater, irregular translucent water crosses torso and limbs, natural refraction, no life jacket"
+    }
+  ]
+}

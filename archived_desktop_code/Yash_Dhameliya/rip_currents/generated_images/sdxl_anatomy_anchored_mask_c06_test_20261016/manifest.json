@@ -1,0 +1,86 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "pose_detector_for_post_generation_mask_only": "models/yolo11m-pose.pt",
+  "anatomy_aware_water_mask": true,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.25,
+  "reference_water_rise": 0.0,
+  "anatomy_sharpen": 0.1,
+  "surface_refine_enabled": true,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "mild unsharp inside broad interaction region; original RipVIS restored outside it",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora",
+  "lora_scale": 0.9,
+  "life_jacket_requested": false,
+  "pose_variant_prompts": true,
+  "pose_offset": 6,
+  "seed_stride": 0,
+  "testing_profile": "candidate09_exact_diverse",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frames": [
+    "video_19_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 115832,
+      "text_pose": "back_float",
+      "prompt": "relaxed back float, face upward, arms slightly apart and legs below translucent water. Photorealistic overhead drone photo of one adult swimmer in dark swimwear. Clear natural anatomy, head and shoulders above water; hips and two legs visible underwater through crossing waves. Sharp realistic skin and ocean texture.",
+      "edge_error": 0.006,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.88,
+        "center": [
+          765,
+          441
+        ],
+        "axes": [
+          30,
+          34
+        ],
+        "shoulders": [
+          731,
+          469
+        ],
+        "hips": [
+          556,
+          517
+        ],
+        "knees": [
+          477,
+          520
+        ],
+        "ankles": [
+          359,
+          558
+        ],
+        "water_mask_aligned": true
+      },
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "dataset": "MOBDrone strict partial-submersion selection",
+  "created": "2026-10-22",
+  "source": "https://aimh.isti.cnr.it/dataset/mobdrone/",
+  "license": "Creative Commons Attribution; cite the MOBDrone authors",
+  "approval_criteria": [
+    "one real horizontal swimmer with complete, identifiable head, torso, two arms and two legs",
+    "head or upper back breaks the surface while hips and legs remain visibly underwater",
+    "a natural crossing wave, refraction, or water occlusion intersects the body",
+    "sharp at native resolution and not clipped",
+    "not a near-duplicate of another approved frame"
+  ],
+  "approved_images": [],
+  "approved_count": 0,
+  "masks": [],
+  "training_started": false,
+  "probes": [
+    {
+      "video": "DJI_0915_0030_20m_1.mp4",
+      "sampled_frames": 11,
+      "reason": "swimmer too small to verify complete anatomy or submersion"
+    },
+    {
+      "video": "DJI_0915_0020_30m.mp4",
+      "sampled_frames": 7,
+      "reason": "swimmer too small to verify complete anatomy or submersion"
+    },
+    {
+      "video": "DJI_0915_0001_40m.mp4",
+      "sampled_frames": 22,
+      "reason": "swimmers are tiny or absent from the sampled frames"
+    },
+    {
+      "video": "DJI_0804_0003_10m.mp4",
+      "sampled_frames": 7,
+      "annotated_closeups": 5,
+      "reason": "large annotation boxes span the arms, but hips and legs are not visibly identifiable"
+    }
+  ],
+  "rejected_probe_image_files_removed": 58,
+  "note": "DJI_0804 is the authors' recommended test partition; it was inspected, not used for training. RipVIS remains the project's external test environment."
+}

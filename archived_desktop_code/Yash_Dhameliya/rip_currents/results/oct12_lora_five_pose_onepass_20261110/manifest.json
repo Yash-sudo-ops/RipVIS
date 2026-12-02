@@ -1,0 +1,179 @@
+{
+  "pipeline": "one-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "pose_detector_for_post_generation_mask_only": null,
+  "anatomy_aware_water_mask": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.38,
+  "reference_water_rise": 0.0,
+  "anatomy_sharpen": 0.0,
+  "surface_refine_enabled": false,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora",
+  "lora_scale": 0.9,
+  "guidance_scale": 7.0,
+  "life_jacket_requested": false,
+  "view": "photo",
+  "pose_variant_prompts": true,
+  "pose_offset": 0,
+  "seed_stride": 997,
+  "testing_profile": "candidate09_exact",
+  "reference_mask_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/reference_masks_candidate09/edit_regions/candidate_09.png",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame_stride": 1,
+  "frame_name_filter": "video_19_frames_frame_0036.jpg",
+  "all_ripvis_videos": false,
+  "reference_fixed_spot": true,
+  "frames": [
+    "video_19_frames_frame_0036.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 105170,
+      "text_pose": "crawl_left",
+      "prompt": "Front crawl: left arm forward, right arm pulling, legs alternating.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.106,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 106167,
+      "text_pose": "crawl_right",
+      "prompt": "Front crawl: right arm forward, left arm pulling, legs alternating.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.171,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 107164,
+      "text_pose": "crawl_breathe_left",
+      "prompt": "Front crawl: head turned left, left elbow raised, right arm forward.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.247,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 108161,
+      "text_pose": "crawl_breathe_right",
+      "prompt": "Front crawl: head turned right, right elbow raised, left arm forward.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.017,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "seed": 109158,
+      "text_pose": "breaststroke_outsweep",
+      "prompt": "Breaststroke: both elbows bent, hands sweeping outward, frog kick.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.233,
+      "face_protection": {
+        "detected": false
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    }
+  ]
+}

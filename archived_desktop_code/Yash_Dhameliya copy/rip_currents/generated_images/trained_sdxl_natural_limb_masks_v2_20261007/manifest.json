@@ -1,0 +1,28 @@
+{
+  "source_run": "generated_images/trained_sdxl_distinct_poses_clear_test_20261007",
+  "method": "pose-guided GrabCut silhouette + pose-aware submersion",
+  "final_swimmer_length_px": 90,
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 5107,
+      "pose": "freestyle_left",
+      "pose_angle": 0.0,
+      "patch_tint": 1.47
+    },
+    {
+      "candidate": 1,
+      "seed": 15114,
+      "pose": "breaststroke",
+      "pose_angle": 18.0,
+      "patch_tint": 1.18
+    },
+    {
+      "candidate": 2,
+      "seed": 25121,
+      "pose": "streamline",
+      "pose_angle": -16.0,
+      "patch_tint": 1.4
+    }
+  ]
+}

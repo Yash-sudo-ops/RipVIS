@@ -1,0 +1,16 @@
+{
+  "total_annotated": 336,
+  "status_counts": {
+    "reject": 316,
+    "reference_only": 19,
+    "candidate_pending_source": 1
+  },
+  "water_visibly_over_body": 150,
+  "waterline_at_body": 115,
+  "not_resolved_at_preview_scale": 42,
+  "core_training_pairs": 0,
+  "limitations": "Coarse per-image visual labels, not pixel-accurate masks or verified two-limb counts on tiny/occluded subjects. No image is promoted to training solely by these labels.",
+  "images_with_named_underwater_regions": 213,
+  "images_without_identifiable_underwater_regions": 123,
+  "images_with_named_surface_water_cover": 1
+}

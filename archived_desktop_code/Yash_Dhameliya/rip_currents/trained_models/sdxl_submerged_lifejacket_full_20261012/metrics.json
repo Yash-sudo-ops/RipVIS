@@ -1,0 +1,32 @@
+[
+  {
+    "step": 0,
+    "val_loss": 0.148594,
+    "best_step": 0,
+    "best_val_loss": 0.148594
+  },
+  {
+    "step": 200,
+    "val_loss": 0.148246,
+    "best_step": 200,
+    "best_val_loss": 0.148246
+  },
+  {
+    "step": 400,
+    "val_loss": 0.148041,
+    "best_step": 400,
+    "best_val_loss": 0.148041
+  },
+  {
+    "step": 600,
+    "val_loss": 0.147784,
+    "best_step": 600,
+    "best_val_loss": 0.147784
+  },
+  {
+    "step": 800,
+    "val_loss": 0.147727,
+    "best_step": 800,
+    "best_val_loss": 0.147727
+  }
+]

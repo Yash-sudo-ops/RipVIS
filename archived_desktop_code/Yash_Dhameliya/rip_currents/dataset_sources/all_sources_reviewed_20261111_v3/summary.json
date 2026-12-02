@@ -1,0 +1,15 @@
+{
+  "pairs": 1187,
+  "masks_repaired": 186,
+  "pose_counts": {
+    "pose_unverified": 493,
+    "person_unverified": 140,
+    "surface_float": 194,
+    "boat": 8,
+    "upright_water": 208,
+    "prone_swim": 100,
+    "streamline_glide": 44
+  },
+  "remaining_low_bbox_coverage": [],
+  "contact_sheets": "dataset_audits/all_sources_relabel_20261111/contact_sheets"
+}

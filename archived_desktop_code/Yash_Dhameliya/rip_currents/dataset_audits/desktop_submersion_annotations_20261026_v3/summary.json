@@ -1,0 +1,15 @@
+{
+  "total": 336,
+  "status_counts": {
+    "reject": 316,
+    "reference_only": 19,
+    "candidate_pending_source": 1
+  },
+  "core_training_pairs": 0,
+  "visual_candidates_pending_source": 1,
+  "reference_masks": 2,
+  "detailed_reference_annotations": 6,
+  "method": "contact-sheet screen of all source photos; native-size review of named near misses",
+  "note": "Null means not annotated; uncertain means a reviewed photo does not establish the fact. Neither is a training label.",
+  "viewpoint_policy": "soft_preference_not_rejection_gate"
+}

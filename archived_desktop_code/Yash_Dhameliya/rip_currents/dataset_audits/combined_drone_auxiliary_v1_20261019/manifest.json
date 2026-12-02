@@ -1,0 +1,589 @@
+{
+  "description": "Fresh SDXL-inpaint LoRA training snapshot; real drone core plus small pose/refraction auxiliary set",
+  "core_count": 43,
+  "auxiliary_count": 6,
+  "core_to_auxiliary_ratio": 7.17,
+  "source_rights_note": "Desktop stock/editorial image licenses were not documented; verify before publication or external distribution.",
+  "items": [
+    {
+      "filename": "sds_train_000_10362.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_000_10362.jpg",
+      "width": 552,
+      "height": 474,
+      "person_width": 240,
+      "person_height": 206,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_000_12382.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_000_12382.jpg",
+      "width": 316,
+      "height": 368,
+      "person_width": 186,
+      "person_height": 160,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_15303.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_15303.jpg",
+      "width": 1205,
+      "height": 1080,
+      "person_width": 715,
+      "person_height": 806,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_15310.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_15310.jpg",
+      "width": 1883,
+      "height": 1080,
+      "person_width": 927,
+      "person_height": 920,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16394.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16394.jpg",
+      "width": 485,
+      "height": 198,
+      "person_width": 211,
+      "person_height": 86,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16408.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16408.jpg",
+      "width": 584,
+      "height": 257,
+      "person_width": 254,
+      "person_height": 153,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16416.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16416.jpg",
+      "width": 701,
+      "height": 463,
+      "person_width": 305,
+      "person_height": 201,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16424.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16424.jpg",
+      "width": 655,
+      "height": 431,
+      "person_width": 285,
+      "person_height": 187,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16432.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16432.jpg",
+      "width": 644,
+      "height": 478,
+      "person_width": 280,
+      "person_height": 208,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16440.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16440.jpg",
+      "width": 619,
+      "height": 527,
+      "person_width": 269,
+      "person_height": 229,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16451.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16451.jpg",
+      "width": 506,
+      "height": 438,
+      "person_width": 220,
+      "person_height": 190,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16460.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16460.jpg",
+      "width": 470,
+      "height": 828,
+      "person_width": 204,
+      "person_height": 360,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16468.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16468.jpg",
+      "width": 392,
+      "height": 449,
+      "person_width": 196,
+      "person_height": 195,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16692.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16692.jpg",
+      "width": 754,
+      "height": 640,
+      "person_width": 328,
+      "person_height": 324,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16697.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16697.jpg",
+      "width": 666,
+      "height": 682,
+      "person_width": 290,
+      "person_height": 340,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16703.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16703.jpg",
+      "width": 666,
+      "height": 503,
+      "person_width": 290,
+      "person_height": 219,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16717.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16717.jpg",
+      "width": 545,
+      "height": 460,
+      "person_width": 237,
+      "person_height": 200,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_16731.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_16731.jpg",
+      "width": 672,
+      "height": 542,
+      "person_width": 292,
+      "person_height": 236,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_3461.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_3461.jpg",
+      "width": 690,
+      "height": 411,
+      "person_width": 300,
+      "person_height": 227,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_3463.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_3463.jpg",
+      "width": 845,
+      "height": 443,
+      "person_width": 367,
+      "person_height": 193,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_4712.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_4712.jpg",
+      "width": 552,
+      "height": 449,
+      "person_width": 240,
+      "person_height": 195,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_3464.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_val_000_3464.jpg",
+      "width": 530,
+      "height": 378,
+      "person_width": 230,
+      "person_height": 164,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_3466.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_val_000_3466.jpg",
+      "width": 612,
+      "height": 301,
+      "person_width": 266,
+      "person_height": 131,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_15295.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_15295.jpg",
+      "width": 1425,
+      "height": 986,
+      "person_width": 656,
+      "person_height": 597,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_15316.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/single_swimmer_highres_20261007/crops/sds_train_001_15316.jpg",
+      "width": 704,
+      "height": 539,
+      "person_width": 306,
+      "person_height": 303,
+      "source_audit": "seadronessee_single_highres_review_20261008",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_000_10265.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_000_10265.jpg",
+      "width": 293,
+      "height": 353,
+      "person_width": 127,
+      "person_height": 160,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_4842.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_001_4842.jpg",
+      "width": 375,
+      "height": 174,
+      "person_width": 163,
+      "person_height": 76,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_10430.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_val_000_10430.jpg",
+      "width": 450,
+      "height": 156,
+      "person_width": 196,
+      "person_height": 68,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_002_5444.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_002_5444.jpg",
+      "width": 386,
+      "height": 194,
+      "person_width": 168,
+      "person_height": 84,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_4301.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_001_4301.jpg",
+      "width": 474,
+      "height": 319,
+      "person_width": 259,
+      "person_height": 139,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_5336.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_train_001_5336.jpg",
+      "width": 368,
+      "height": 163,
+      "person_width": 160,
+      "person_height": 71,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_002_5532.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_002_5532.jpg",
+      "width": 375,
+      "height": 198,
+      "person_width": 163,
+      "person_height": 86,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_000_10254.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_000_10254.jpg",
+      "width": 248,
+      "height": 358,
+      "person_width": 108,
+      "person_height": 211,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_002_5535.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_train_002_5535.jpg",
+      "width": 321,
+      "height": 201,
+      "person_width": 162,
+      "person_height": 87,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_000_10195.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_000_10195.jpg",
+      "width": 535,
+      "height": 202,
+      "person_width": 233,
+      "person_height": 88,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_3478.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_val_000_3478.jpg",
+      "width": 523,
+      "height": 318,
+      "person_width": 227,
+      "person_height": 138,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_000_10190.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_train_000_10190.jpg",
+      "width": 467,
+      "height": 213,
+      "person_width": 203,
+      "person_height": 93,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_001_4839.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_001_4839.jpg",
+      "width": 375,
+      "height": 181,
+      "person_width": 163,
+      "person_height": 79,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_002_5393.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_002_5393.jpg",
+      "width": 431,
+      "height": 164,
+      "person_width": 187,
+      "person_height": 99,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_train_002_5427.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_train_002_5427.jpg",
+      "width": 368,
+      "height": 124,
+      "person_width": 160,
+      "person_height": 54,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_10433.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_val_000_10433.jpg",
+      "width": 495,
+      "height": 145,
+      "person_width": 215,
+      "person_height": 63,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_3487.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/submerged_sequences_20261007/crops/sds_val_000_3487.jpg",
+      "width": 644,
+      "height": 417,
+      "person_width": 280,
+      "person_height": 181,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "sds_val_000_3512.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/seadronessee_v2/selective_highres_20261007/crops/sds_val_000_3512.jpg",
+      "width": 478,
+      "height": 120,
+      "person_width": 208,
+      "person_height": 52,
+      "source_audit": "diverse_sharp_submerged_pose_v1_20261016",
+      "role": "core_real_drone"
+    },
+    {
+      "filename": "desktop_aux_00.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_00.jpg",
+      "width": 1280,
+      "height": 959,
+      "person_width": 915,
+      "person_height": 619,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "butterfly_pose_and_surface_splash",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/002_US Marines butterfly stroke.jpg",
+      "source_sha256": "8f747eeafffbb7804e078c46d692d9e3b765cbb78cc2ca02f9b75068f08d88f0",
+      "source_person_box_xyxy": [
+        157,
+        253,
+        1072,
+        872
+      ],
+      "crop_box_xyxy": [
+        0,
+        83,
+        1280,
+        1042
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    },
+    {
+      "filename": "desktop_aux_20.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_20.jpg",
+      "width": 372,
+      "height": 603,
+      "person_width": 240,
+      "person_height": 389,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "extended_pose_and_refraction",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/1100848702706211822.jpg",
+      "source_sha256": "e6e85b9d94fa887546da542b26f6401ce91b7d7b1fecfb393ae2bb1c1498543c",
+      "source_person_box_xyxy": [
+        138,
+        290,
+        378,
+        679
+      ],
+      "crop_box_xyxy": [
+        72,
+        183,
+        444,
+        786
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    },
+    {
+      "filename": "desktop_aux_25.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_25.jpg",
+      "width": 335,
+      "height": 1215,
+      "person_width": 207,
+      "person_height": 784,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "asymmetric_crawl_and_leg_refraction",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/395964992244582638.jpg",
+      "source_sha256": "f3bad7a56b14332481573f034acd07a1a0526f1aeccc5ef430ff90504dfe8e9f",
+      "source_person_box_xyxy": [
+        259,
+        266,
+        466,
+        1050
+      ],
+      "crop_box_xyxy": [
+        195,
+        35,
+        530,
+        1250
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    },
+    {
+      "filename": "desktop_aux_47.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_47.jpg",
+      "width": 625,
+      "height": 622,
+      "person_width": 403,
+      "person_height": 401,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "asymmetric_pose_and_translucent_water",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Playing mermaid.jpg",
+      "source_sha256": "8c44d08dbc2f25bc3c7f3a6d6faf2bdd7477271caeffb8da827e16f4d6df1465",
+      "source_person_box_xyxy": [
+        212,
+        317,
+        615,
+        718
+      ],
+      "crop_box_xyxy": [
+        101,
+        206,
+        726,
+        828
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    },
+    {
+      "filename": "desktop_aux_50.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_50.jpg",
+      "width": 736,
+      "height": 329,
+      "person_width": 614,
+      "person_height": 201,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "butterfly_pose_and_water_crossing",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Swimming is fun and helps me keep myself fit you\u2026.jpg",
+      "source_sha256": "bb2fdf27bc64ac873ee9b03cc2a5f18f665e967344876878edde7281be96a5d3",
+      "source_person_box_xyxy": [
+        47,
+        199,
+        661,
+        400
+      ],
+      "crop_box_xyxy": [
+        0,
+        135,
+        736,
+        464
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    },
+    {
+      "filename": "desktop_aux_58.jpg",
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_drone_auxiliary_v1_20261019/auxiliary_crops/desktop_aux_58.jpg",
+      "width": 1387,
+      "height": 1319,
+      "person_width": 895,
+      "person_height": 851,
+      "role": "auxiliary_pose_or_refraction",
+      "contribution": "open_water_refraction_and_pose",
+      "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+      "source_sha256": "1ed3df375720d3c2212eae4772a03d94666ed73e9fa95b9b167b5f2ac30837e2",
+      "source_person_box_xyxy": [
+        1515,
+        1371,
+        2410,
+        2222
+      ],
+      "crop_box_xyxy": [
+        1269,
+        1137,
+        2656,
+        2456
+      ],
+      "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+    }
+  ]
+}

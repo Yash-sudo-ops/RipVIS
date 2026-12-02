@@ -1,0 +1,327 @@
+{
+  "source": "https://zenodo.org/records/5996890/files/MOBDrone_videos.zip",
+  "license": "Creative Commons Attribution (see official MOBDrone page)",
+  "policy": "Review only; no frame is approved or copied into training by this sampler",
+  "items": [
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 0,
+      "second": 0,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t000.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 149,
+      "second": 5,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t005.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 299,
+      "second": 10,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t010.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 449,
+      "second": 15,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t015.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 599,
+      "second": 20,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t020.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 749,
+      "second": 25,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t025.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 899,
+      "second": 30,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t030.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 1048,
+      "second": 35,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t035.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 1198,
+      "second": 40,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t040.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 1348,
+      "second": 45,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t045.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0030_20m_1.mp4",
+      "frame": 1498,
+      "second": 50,
+      "fps": 29.97002997002997,
+      "duration_seconds": 52.052,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0030_20m_1_t050.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 0,
+      "second": 0,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t000.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 149,
+      "second": 5,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t005.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 299,
+      "second": 10,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t010.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 449,
+      "second": 15,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t015.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 599,
+      "second": 20,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t020.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 749,
+      "second": 25,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t025.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0020_30m.mp4",
+      "frame": 899,
+      "second": 30,
+      "fps": 29.980611711847505,
+      "duration_seconds": 32.28753333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0020_30m_t030.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 0,
+      "second": 0,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t000.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 149,
+      "second": 5,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t005.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 299,
+      "second": 10,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t010.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 449,
+      "second": 15,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t015.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 599,
+      "second": 20,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t020.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 749,
+      "second": 25,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t025.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 899,
+      "second": 30,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t030.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1049,
+      "second": 35,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t035.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1199,
+      "second": 40,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t040.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1348,
+      "second": 45,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t045.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1498,
+      "second": 50,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t050.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1648,
+      "second": 55,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t055.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1798,
+      "second": 60,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t060.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 1948,
+      "second": 65,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t065.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2098,
+      "second": 70,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t070.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2248,
+      "second": 75,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t075.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2398,
+      "second": 80,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t080.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2548,
+      "second": 85,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t085.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2697,
+      "second": 90,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t090.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2847,
+      "second": 95,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t095.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 2997,
+      "second": 100,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t100.jpg"
+    },
+    {
+      "video": "video_split_fullhd/DJI_0915_0001_40m.mp4",
+      "frame": 3147,
+      "second": 105,
+      "fps": 29.97726081910031,
+      "duration_seconds": 110.25023333333333,
+      "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_probe_20261022/probe_frames/DJI_0915_0001_40m_t105.jpg"
+    }
+  ]
+}

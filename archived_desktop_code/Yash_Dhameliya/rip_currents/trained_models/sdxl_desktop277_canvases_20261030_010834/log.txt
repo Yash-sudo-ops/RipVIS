@@ -1,0 +1,2 @@
+[train] step 25/1500 loss=0.14012 elapsed=1.2m peak_vram=8.0GB
+[train] step 50/1500 loss=0.12308 elapsed=2.4m peak_vram=8.0GB

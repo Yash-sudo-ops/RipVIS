@@ -1,0 +1,62 @@
+{
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "prompt": "photorealistic nadir drone photo of one adult swimmer at the ocean surface, complete natural anatomy, no life jacket, head and upper torso above water, hips and legs beneath translucent water, waves crossing the body",
+  "captions": {
+    "desktop_305.png": "Overhead photograph of one adult swimming face down in turquoise sea, dark trunks, both arms and legs connected, water and foam crossing the upper back, legs trailing at the surface.",
+    "desktop_541.png": "Oblique pool photograph of one adult swimmer moving face forward, head and shoulders above the water, both arms reaching forward, hips and legs visible through water and foam.",
+    "desktop_8.png": "Overhead pool photograph of one face-down swimmer, two extended arms and two trailing legs visible through translucent blue water, face beneath the surface.",
+    "sds_sds_train_000_10190.png": "Overhead drone photograph of one adult in a black wetsuit sculling in green sea water, arms open with lower body beneath the ripples.",
+    "sds_sds_train_000_10195.png": "Overhead drone photograph of one adult in a black wetsuit sculling at the sea surface, head and upper torso above water, dark lower body partly covered by waves.",
+    "sds_sds_train_000_10265.png": "Overhead drone photograph of one swimmer in dark clothing at the surface, head and arms visible with legs under rippled water.",
+    "sds_sds_train_001_5336.png": "Overhead drone photograph of one swimmer in light green shorts, head near the surface, two arms forward and legs visible through pale water.",
+    "sds_sds_train_002_5393.png": "Overhead drone photograph of one swimmer in dark shorts, one arm reaching outward, complete torso and kicking legs beneath pale sea water.",
+    "sds_sds_train_002_5427.png": "Overhead drone photograph of one swimmer with both arms forward, dark clothing, lower legs beneath green surface ripples.",
+    "sds_sds_train_002_5532.png": "Overhead drone photograph of one swimmer in green trunks, one arm outstretched and one arm bent, both legs visible through rippling green water.",
+    "sds_sds_val_000_10430.png": "Overhead drone photograph of one adult in dark swimwear swimming in green sea, connected head, torso and limbs, splashing water crossing the body.",
+    "sds_sds_val_000_3478.png": "Oblique drone photograph of one adult swimmer in a green top at the sea surface, arms extended and legs partly visible through green water."
+  },
+  "controlnet": null,
+  "openpose": false,
+  "training_target": "real swimmer interacting with real water",
+  "approved_samples": 12,
+  "train_samples": [
+    "desktop_305.png",
+    "desktop_541.png",
+    "desktop_8.png",
+    "sds_sds_train_000_10190.png",
+    "sds_sds_train_000_10195.png",
+    "sds_sds_train_000_10265.png",
+    "sds_sds_train_001_5336.png",
+    "sds_sds_train_002_5393.png",
+    "sds_sds_train_002_5427.png",
+    "sds_sds_val_000_3478.png"
+  ],
+  "train_groups": [
+    "desktop_305",
+    "desktop_541",
+    "desktop_8",
+    "sds_sequence_101",
+    "sds_sequence_102",
+    "sds_sequence_34",
+    "sds_sequence_5336",
+    "sds_sequence_5393",
+    "sds_sequence_5427"
+  ],
+  "validation_samples": [
+    "sds_sds_train_002_5532.png",
+    "sds_sds_val_000_10430.png"
+  ],
+  "validation_groups": [
+    "sds_sequence_104",
+    "sds_sequence_55"
+  ],
+  "steps": 1600,
+  "rank": 16,
+  "initial_lora": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora/pytorch_lora_weights.safetensors",
+  "learning_rate": 5e-06,
+  "image_size": 512,
+  "seed": 3107,
+  "early_stop_patience": 4,
+  "early_stop_min_delta": 0.0005,
+  "core_sampling_fraction": null
+}

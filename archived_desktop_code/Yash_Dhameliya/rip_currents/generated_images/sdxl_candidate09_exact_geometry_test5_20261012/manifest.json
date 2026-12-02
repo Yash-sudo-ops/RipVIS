@@ -1,0 +1,154 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.38,
+  "surface_refine_enabled": true,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "original RipVIS restored outside broad edit region; no person alpha, veil, recolouring, or sharpening",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_full_20261012/lora",
+  "lora_scale": 0.9,
+  "life_jacket_requested": true,
+  "testing_profile": "candidate09",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 81,
+  "frames": [
+    "video_19_frames_frame_0000.jpg",
+    "video_19_frames_frame_0012.jpg",
+    "video_19_frames_frame_0024.jpg",
+    "video_19_frames_frame_0036.jpg",
+    "video_19_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_left",
+      "prompt": "relaxed crawl; asymmetric arms, connected torso, two legs beneath surface ripples. photorealistic nadir drone photo; one complete adult swimmer physically intersecting the ocean surface; natural anatomy; a visible surface waterline crosses the waist; head and shoulders above water; hips and complete legs visible beneath translucent waves; water is in front of the lower body; realistic refraction and reduced underwater contrast; clear skin and realistic swimwear; wearing a fitted orange life jacket",
+      "edge_error": 0.021,
+      "frame": "video_19_frames_frame_0000.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_right",
+      "prompt": "relaxed crawl; asymmetric arms, connected torso, two legs beneath surface ripples. photorealistic nadir drone photo; one complete adult swimmer physically intersecting the ocean surface; natural anatomy; a visible surface waterline crosses the waist; head and shoulders above water; hips and complete legs visible beneath translucent waves; water is in front of the lower body; realistic refraction and reduced underwater contrast; clear skin and realistic swimwear; wearing a fitted orange life jacket",
+      "edge_error": 0.029,
+      "frame": "video_19_frames_frame_0012.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_breathe",
+      "prompt": "relaxed crawl; asymmetric arms, connected torso, two legs beneath surface ripples. photorealistic nadir drone photo; one complete adult swimmer physically intersecting the ocean surface; natural anatomy; a visible surface waterline crosses the waist; head and shoulders above water; hips and complete legs visible beneath translucent waves; water is in front of the lower body; realistic refraction and reduced underwater contrast; clear skin and realistic swimwear; wearing a fitted orange life jacket",
+      "edge_error": 0.029,
+      "frame": "video_19_frames_frame_0024.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_kick",
+      "prompt": "relaxed crawl; asymmetric arms, connected torso, two legs beneath surface ripples. photorealistic nadir drone photo; one complete adult swimmer physically intersecting the ocean surface; natural anatomy; a visible surface waterline crosses the waist; head and shoulders above water; hips and complete legs visible beneath translucent waves; water is in front of the lower body; realistic refraction and reduced underwater contrast; clear skin and realistic swimwear; wearing a fitted orange life jacket",
+      "edge_error": 0.018,
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "seed": 105170,
+      "text_pose": "relaxed_crawl_left",
+      "prompt": "relaxed crawl; asymmetric arms, connected torso, two legs beneath surface ripples. photorealistic nadir drone photo; one complete adult swimmer physically intersecting the ocean surface; natural anatomy; a visible surface waterline crosses the waist; head and shoulders above water; hips and complete legs visible beneath translucent waves; water is in front of the lower body; realistic refraction and reduced underwater contrast; clear skin and realistic swimwear; wearing a fitted orange life jacket",
+      "edge_error": 0.021,
+      "frame": "video_19_frames_frame_0048.jpg",
+      "center": [
+        1004,
+        743
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    }
+  ]
+}

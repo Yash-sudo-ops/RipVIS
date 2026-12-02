@@ -1,0 +1,14 @@
+{
+  "samples": 18,
+  "source_groups": 10,
+  "pose_classes": {
+    "asymmetric_crawl": 3,
+    "back_float": 1,
+    "freestyle": 3,
+    "front_crawl_recovery": 2,
+    "sculling": 2,
+    "surface_swim": 7
+  },
+  "min_sharpness": 25.0,
+  "max_per_sequence": 2
+}

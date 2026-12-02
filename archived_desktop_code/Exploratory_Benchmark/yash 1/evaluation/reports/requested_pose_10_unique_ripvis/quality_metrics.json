@@ -1,0 +1,551 @@
+{
+  "dataset_audit": {
+    "source": "SeaDronesSee+MOBDrone",
+    "target_backgrounds": "RipVIS",
+    "counts": {
+      "selected_seadrone_train": 6,
+      "selected_mobdrone": 4,
+      "ripvis": 400
+    },
+    "excluded_held_out_references": [
+      "crop_23407_4683.png",
+      "crop_23424_4690.png"
+    ],
+    "source_dataset": "SeaDronesSee+MOBDrone",
+    "target_background_dataset": "RipVIS",
+    "pilot_variant": 1,
+    "pose_set": "requested10",
+    "pose_labels": [
+      "streamlined_both_arms_forward",
+      "supine_side_float",
+      "prone_wide_arm_kick",
+      "side_scull_extended_legs",
+      "compact_front_tread",
+      "compact_wetsuit_tread",
+      "single_arm_backstroke",
+      "diagonal_front_crawl",
+      "white_shirt_backstroke",
+      "upright_single_arm_tread"
+    ],
+    "pilot_source_sequences": [
+      "DJI_0057.MP4",
+      "DJI_0804_0004_20m",
+      "DJI_0915_0012_30m",
+      "DJI_0915_0031_20m",
+      "NorthSea_Sat_DJI_0126.MP4"
+    ],
+    "provenance_note": "All person pixels come from reviewed SeaDronesSee+MOBDrone crops"
+  },
+  "samples": [
+    {
+      "sample_id": 0,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "streamlined_both_arms_forward",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00000.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00000.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00000_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00000_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00000_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00000_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0000.jpg",
+      "placement_xy": [
+        330,
+        320
+      ],
+      "target_extent_px": 160,
+      "bbox_xywh": [
+        256,
+        287,
+        149,
+        68
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21962_4470.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 420,
+      "mask_metrics": {
+        "body_fraction": 0.13942525959913066,
+        "elongation": 3.4381818259458052,
+        "angle_deg": -23.67378044128418,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.3796,
+        "zoom_person_confidence": 0.2988,
+        "full_frame_person_confidence": 0.0674,
+        "review_box_xyxy": [
+          320.0,
+          288.0,
+          394.6,
+          326.0
+        ],
+        "review_confidence": 0.0674,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 1,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "supine_side_float",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00001.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00001.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00001_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00001_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00001_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00001_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0015.jpg",
+      "placement_xy": [
+        310,
+        328
+      ],
+      "target_extent_px": 155,
+      "bbox_xywh": [
+        239,
+        304,
+        144,
+        49
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21971_4473.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 465,
+      "mask_metrics": {
+        "body_fraction": 0.16951409697033415,
+        "elongation": 3.723208551501761,
+        "angle_deg": -12.380757331848145,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.6387,
+        "zoom_person_confidence": 0.0,
+        "full_frame_person_confidence": 0.0846,
+        "review_box_xyxy": [
+          261.8,
+          307.1,
+          379.9,
+          351.1
+        ],
+        "review_confidence": 0.0846,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 2,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "prone_wide_arm_kick",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00002.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00002.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00002_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00002_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00002_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00002_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0030.jpg",
+      "placement_xy": [
+        310,
+        314
+      ],
+      "target_extent_px": 155,
+      "bbox_xywh": [
+        241,
+        243,
+        139,
+        144
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_21976_4474.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 480,
+      "mask_metrics": {
+        "body_fraction": 0.17805128450004776,
+        "elongation": 1.6253548329405068,
+        "angle_deg": -54.727577209472656,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.5963,
+        "zoom_person_confidence": 0.7255,
+        "full_frame_person_confidence": 0.3176,
+        "review_box_xyxy": [
+          257.1,
+          245.6,
+          374.3,
+          386.5
+        ],
+        "review_confidence": 0.3176,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 3,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "side_scull_extended_legs",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00003.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00003.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00003_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00003_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00003_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00003_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_22_frames/frame_0045.jpg",
+      "placement_xy": [
+        310,
+        310
+      ],
+      "target_extent_px": 155,
+      "bbox_xywh": [
+        239,
+        245,
+        144,
+        131
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_22012_4480.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 570,
+      "mask_metrics": {
+        "body_fraction": 0.1601877033008052,
+        "elongation": 2.4862193169802365,
+        "angle_deg": -40.03025817871094,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.6755,
+        "zoom_person_confidence": 0.3688,
+        "full_frame_person_confidence": 0.2949,
+        "review_box_xyxy": [
+          247.1,
+          246.7,
+          366.9,
+          367.6
+        ],
+        "review_confidence": 0.2949,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 4,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "compact_front_tread",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00004.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00004.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00004_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00004_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00004_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00004_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_24_frames/frame_0000.jpg",
+      "placement_xy": [
+        802,
+        307
+      ],
+      "target_extent_px": 145,
+      "bbox_xywh": [
+        736,
+        258,
+        134,
+        100
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_22017_4480.png",
+      "source_sequence": "DJI_0057.MP4",
+      "source_frame": 570,
+      "mask_metrics": {
+        "body_fraction": 0.22496766727928663,
+        "elongation": 1.2469790648364771,
+        "angle_deg": -67.1412353515625,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.7698,
+        "zoom_person_confidence": 0.4452,
+        "full_frame_person_confidence": 0.348,
+        "review_box_xyxy": [
+          754.2,
+          259.3,
+          866.4,
+          339.5
+        ],
+        "review_confidence": 0.348,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 5,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real SeaDronesSee person",
+      "source_dataset": "SeaDronesSee",
+      "background_dataset": "RipVIS",
+      "pose_label": "compact_wetsuit_tread",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00005.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00005.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00005_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00005_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00005_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00005_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_24_frames/frame_0015.jpg",
+      "placement_xy": [
+        863,
+        350
+      ],
+      "target_extent_px": 145,
+      "bbox_xywh": [
+        798,
+        306,
+        132,
+        90
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/crop_70641_10278.png",
+      "source_sequence": "NorthSea_Sat_DJI_0126.MP4",
+      "source_frame": 3885,
+      "mask_metrics": {
+        "body_fraction": 0.19038161441339196,
+        "elongation": 1.0992974250989604,
+        "angle_deg": -34.01934814453125,
+        "border_touch": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.2491,
+        "zoom_person_confidence": 0.5062,
+        "full_frame_person_confidence": 0.7507,
+        "review_box_xyxy": [
+          803.3,
+          308.9,
+          926.0,
+          388.8
+        ],
+        "review_confidence": 0.7507,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 6,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real MOBDrone person",
+      "source_dataset": "MOBDrone",
+      "background_dataset": "RipVIS",
+      "pose_label": "single_arm_backstroke",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00006.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00006.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00006_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00006_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00006_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00006_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_24_frames/frame_0030.jpg",
+      "placement_xy": [
+        804,
+        309
+      ],
+      "target_extent_px": 150,
+      "bbox_xywh": [
+        781,
+        240,
+        48,
+        141
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/mobdrone_images_recovered/mob_crop_2_DJI_0804_0004_20m_90.png",
+      "source_sequence": "DJI_0804_0004_20m",
+      "source_frame": null,
+      "mask_metrics": {
+        "sharpness": 692.8152249984045,
+        "body_fraction": 0.20737281399046104,
+        "elongation": 3.166242658009973,
+        "cut": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.5305,
+        "zoom_person_confidence": 0.1934,
+        "full_frame_person_confidence": 0.3039,
+        "review_box_xyxy": [
+          783.6,
+          269.6,
+          827.2,
+          377.0
+        ],
+        "review_confidence": 0.3039,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 7,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real MOBDrone person",
+      "source_dataset": "MOBDrone",
+      "background_dataset": "RipVIS",
+      "pose_label": "diagonal_front_crawl",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00007.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00007.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00007_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00007_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00007_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00007_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_24_frames/frame_0045.jpg",
+      "placement_xy": [
+        812,
+        312
+      ],
+      "target_extent_px": 150,
+      "bbox_xywh": [
+        744,
+        246,
+        137,
+        133
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/mobdrone_images_recovered/mob_crop_31_DJI_0915_0012_30m_390.png",
+      "source_sequence": "DJI_0915_0012_30m",
+      "source_frame": null,
+      "mask_metrics": {
+        "sharpness": 2140.721615986197,
+        "body_fraction": 0.13830369357045144,
+        "elongation": 3.748792674357124,
+        "cut": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.0,
+        "zoom_person_confidence": 0.3644,
+        "full_frame_person_confidence": 0.4862,
+        "review_box_xyxy": [
+          747.1,
+          265.9,
+          851.4,
+          373.5
+        ],
+        "review_confidence": 0.4862,
+        "review_source": "full_frame",
+        "passed": false
+      }
+    },
+    {
+      "sample_id": 8,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real MOBDrone person",
+      "source_dataset": "MOBDrone",
+      "background_dataset": "RipVIS",
+      "pose_label": "white_shirt_backstroke",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00008.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00008.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00008_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00008_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00008_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00008_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_7_frames/frame_0000.jpg",
+      "placement_xy": [
+        774,
+        300
+      ],
+      "target_extent_px": 150,
+      "bbox_xywh": [
+        705,
+        249,
+        139,
+        104
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/mobdrone_images_recovered/mob_crop_35_DJI_0915_0031_20m_1290.png",
+      "source_sequence": "DJI_0915_0031_20m",
+      "source_frame": null,
+      "mask_metrics": {
+        "sharpness": 1607.751317827511,
+        "body_fraction": 0.14634599312842417,
+        "elongation": 1.8177676645584606,
+        "cut": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.3328,
+        "zoom_person_confidence": 0.8598,
+        "full_frame_person_confidence": 0.5391,
+        "review_box_xyxy": [
+          765.6,
+          264.6,
+          840.1,
+          348.0
+        ],
+        "review_confidence": 0.5391,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    },
+    {
+      "sample_id": 9,
+      "approach": "A_procedural_real_person_composite",
+      "label": "composite of a real MOBDrone person",
+      "source_dataset": "MOBDrone",
+      "background_dataset": "RipVIS",
+      "pose_label": "upright_single_arm_tread",
+      "image_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/images/approach_a_requested_mixed_00009.jpg",
+      "label_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/labels/approach_a_requested_mixed_00009.txt",
+      "preview_path": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/previews/approach_a_requested_mixed_00009_preview.jpg",
+      "body_mask": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00009_body.png",
+      "contact_ring": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00009_contact.png",
+      "water_over_body": "/home/cvl_project_ss26_dumitriu/Desktop/Exploratory_Benchmark/RIP_CURRENT/student_1_physics_compositing/outputs/requested_pose_10/mask_reviews/approach_a_requested_mixed_00009_water_over_body.png",
+      "background_path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset/video_7_frames/frame_0015.jpg",
+      "placement_xy": [
+        713,
+        320
+      ],
+      "target_extent_px": 145,
+      "bbox_xywh": [
+        680,
+        254,
+        67,
+        134
+      ],
+      "source_crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/crops/mobdrone_images_recovered/mob_crop_33_DJI_0915_0012_30m_840.png",
+      "source_sequence": "DJI_0915_0012_30m",
+      "source_frame": null,
+      "mask_metrics": {
+        "sharpness": 3053.8905115193215,
+        "body_fraction": 0.18808390622245724,
+        "elongation": 2.476080812428919,
+        "cut": 0.0
+      },
+      "outside_max_abs_difference": 0,
+      "yolo11n": {
+        "weights": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/yolo11n.pt",
+        "source_person_confidence": 0.0841,
+        "zoom_person_confidence": 0.1927,
+        "full_frame_person_confidence": 0.7246,
+        "review_box_xyxy": [
+          681.8,
+          277.4,
+          741.5,
+          384.4
+        ],
+        "review_confidence": 0.7246,
+        "review_source": "full_frame",
+        "passed": true
+      }
+    }
+  ]
+}

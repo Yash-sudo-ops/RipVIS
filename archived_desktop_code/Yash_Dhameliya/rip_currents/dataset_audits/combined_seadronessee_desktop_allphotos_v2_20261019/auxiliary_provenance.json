@@ -1,0 +1,1510 @@
+[
+  {
+    "filename": "desktop_aux_00.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_00.jpg",
+    "width": 1280,
+    "height": 959,
+    "person_width": 915,
+    "person_height": 619,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "butterfly_pose_and_surface_splash",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/002_US Marines butterfly stroke.jpg",
+    "source_sha256": "8f747eeafffbb7804e078c46d692d9e3b765cbb78cc2ca02f9b75068f08d88f0",
+    "source_person_box_xyxy": [
+      157,
+      253,
+      1072,
+      872
+    ],
+    "crop_box_xyxy": [
+      0,
+      83,
+      1280,
+      1042
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_01.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_01.jpg",
+    "width": 1158,
+    "height": 484,
+    "person_width": 747,
+    "person_height": 312,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/006_Testing Swedish Waters 6845580.jpg",
+    "source_sha256": "0e9d049bc3ab4b6a0eee1197586ddc8f0007f01afb4e4d498e358424b10fa404",
+    "source_person_box_xyxy": [
+      0,
+      289,
+      747,
+      601
+    ],
+    "crop_box_xyxy": [
+      0,
+      203,
+      1158,
+      687
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_02.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_02.jpg",
+    "width": 211,
+    "height": 231,
+    "person_width": 83,
+    "person_height": 103,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "treading",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/007_Mandy Swimming away To Sua Ocean Trench .jpg",
+    "source_sha256": "6d30405e11f4523f4135c393feec872afeda8b0294c077a0a6b046a62b8bdee0",
+    "source_person_box_xyxy": [
+      666,
+      581,
+      749,
+      684
+    ],
+    "crop_box_xyxy": [
+      602,
+      517,
+      813,
+      748
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_03.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_03.jpg",
+    "width": 1122,
+    "height": 865,
+    "person_width": 724,
+    "person_height": 558,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "underwater_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/007_US Navy retired Parachute Rigger 3rd Cla.jpg",
+    "source_sha256": "c4a78c50a814273045b30f515d9eb5443eec8fd92dcad8b7654cbf8390b27c78",
+    "source_person_box_xyxy": [
+      430,
+      200,
+      1154,
+      758
+    ],
+    "crop_box_xyxy": [
+      158,
+      46,
+      1280,
+      911
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_04.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_04.jpg",
+    "width": 274,
+    "height": 288,
+    "person_width": 146,
+    "person_height": 160,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "treading",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/008_Swim1942.jpg",
+    "source_sha256": "ea9a54e12fadd8bfb86c733dd769aaba87c31da71dba6f3e62fb100f98bb71ff",
+    "source_person_box_xyxy": [
+      136,
+      235,
+      282,
+      395
+    ],
+    "crop_box_xyxy": [
+      72,
+      171,
+      346,
+      459
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_05.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_05.jpg",
+    "width": 1211,
+    "height": 850,
+    "person_width": 781,
+    "person_height": 627,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/008_Wounded warriors compete 121114-F-ZB240-.jpg",
+    "source_sha256": "78a884c0a8e6ab7b3cbf6df30df36cc9b38c9ab216ce5d0272e47fdb7e875c36",
+    "source_person_box_xyxy": [
+      359,
+      14,
+      1140,
+      641
+    ],
+    "crop_box_xyxy": [
+      69,
+      0,
+      1280,
+      850
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_07.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_07.jpg",
+    "width": 750,
+    "height": 417,
+    "person_width": 572,
+    "person_height": 269,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/009_Swimmingbreaststrokearp750pix.jpg",
+    "source_sha256": "85d67ce6692e00e4cb3babc34f5a0fb36c45ae6f60fdbc96fde9a67520683435",
+    "source_person_box_xyxy": [
+      56,
+      65,
+      628,
+      334
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      750,
+      417
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_08.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_08.jpg",
+    "width": 518,
+    "height": 605,
+    "person_width": 334,
+    "person_height": 401,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/011_US Army Capt Shaun McIntosh trains for a.jpg",
+    "source_sha256": "4a3f6732642bb4a984a7d9dcd3737e11f56b2f00099af2e841bb65727c2008ee",
+    "source_person_box_xyxy": [
+      274,
+      84,
+      608,
+      485
+    ],
+    "crop_box_xyxy": [
+      182,
+      0,
+      700,
+      605
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_09.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_09.jpg",
+    "width": 1248,
+    "height": 361,
+    "person_width": 805,
+    "person_height": 233,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/012_US Marine Corps Lance Cpl Michael Ludvik.jpg",
+    "source_sha256": "acd6c5cc6890a8dae5dd67d51c218e68a16ef8e2e0357a378761c52d5766a9c6",
+    "source_person_box_xyxy": [
+      51,
+      295,
+      856,
+      528
+    ],
+    "crop_box_xyxy": [
+      0,
+      231,
+      1248,
+      592
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_10.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_10.jpg",
+    "width": 1269,
+    "height": 499,
+    "person_width": 819,
+    "person_height": 322,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/013_2018-06-22 Berliner Meisterschaften und .jpg",
+    "source_sha256": "157146f77bc2a9bf780423d6b51d750ced8f4d62d6be0d439f848828d60cf78b",
+    "source_person_box_xyxy": [
+      353,
+      175,
+      1172,
+      497
+    ],
+    "crop_box_xyxy": [
+      11,
+      86,
+      1280,
+      585
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_11.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_11.jpg",
+    "width": 1280,
+    "height": 437,
+    "person_width": 936,
+    "person_height": 282,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/015_US Marine Corps Sgt Tyrel Schodowski adm.jpg",
+    "source_sha256": "a78af9a55424fb6a4ce20cae248592a7219e810ff0fce7bf9578c5369d7c5fd6",
+    "source_person_box_xyxy": [
+      53,
+      382,
+      989,
+      664
+    ],
+    "crop_box_xyxy": [
+      0,
+      304,
+      1280,
+      741
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_12.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_12.jpg",
+    "width": 750,
+    "height": 1149,
+    "person_width": 484,
+    "person_height": 741,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/017_US Navy 060816-N-1648R-042 US Marine Cor.jpg",
+    "source_sha256": "897bb7214dbf1ef08c71eaae6019af254af3de963bbb83c72693cc419bd1bbf3",
+    "source_person_box_xyxy": [
+      538,
+      89,
+      1022,
+      830
+    ],
+    "crop_box_xyxy": [
+      405,
+      0,
+      1155,
+      1149
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_13.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_13.jpg",
+    "width": 801,
+    "height": 642,
+    "person_width": 517,
+    "person_height": 414,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/018_Floating a\u05d0 the Dead Sea.jpg",
+    "source_sha256": "41eadb28fa7ec2c6aa8bd43166ff49f6a32b08c10e5bb8d0c69fea3983bb6e54",
+    "source_person_box_xyxy": [
+      405,
+      1201,
+      922,
+      1615
+    ],
+    "crop_box_xyxy": [
+      263,
+      1087,
+      1064,
+      1729
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_14.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_14.jpg",
+    "width": 1280,
+    "height": 639,
+    "person_width": 924,
+    "person_height": 412,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/018_US Navy 110520-N-CD297-119 Lt Melanie Mo.jpg",
+    "source_sha256": "7a9cdb16d637b86693c3ae2f3381f1f66c296aaa3c83c85fd05d279d6ec46ac9",
+    "source_person_box_xyxy": [
+      323,
+      278,
+      1247,
+      690
+    ],
+    "crop_box_xyxy": [
+      0,
+      164,
+      1280,
+      803
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_15.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_15.jpg",
+    "width": 581,
+    "height": 331,
+    "person_width": 375,
+    "person_height": 203,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/019_160611-A-OF234-274 27061725343.jpg",
+    "source_sha256": "6e1416c58dc40ce09aee17020f2bf3d643c4f881661e777afd8113e04020e037",
+    "source_person_box_xyxy": [
+      354,
+      231,
+      729,
+      434
+    ],
+    "crop_box_xyxy": [
+      251,
+      167,
+      832,
+      498
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_16.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_16.jpg",
+    "width": 426,
+    "height": 345,
+    "person_width": 275,
+    "person_height": 217,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/020_2016 DoD Warrior Games Swimming 160620-N.jpg",
+    "source_sha256": "d1a571b35e5e71600af948516e797990d6197a8a80efd0ac78caa2afaeea45a8",
+    "source_person_box_xyxy": [
+      0,
+      656,
+      275,
+      873
+    ],
+    "crop_box_xyxy": [
+      0,
+      531,
+      426,
+      876
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_17.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_17.jpg",
+    "width": 914,
+    "height": 316,
+    "person_width": 592,
+    "person_height": 188,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/032_By Carlos Barretta stk 001363 8020941466.jpg",
+    "source_sha256": "5ae589b061bd058cca17a89ce9a1ad018bd8d81724d1820d92ef2031ec89d6d7",
+    "source_person_box_xyxy": [
+      209,
+      146,
+      801,
+      334
+    ],
+    "crop_box_xyxy": [
+      0,
+      82,
+      914,
+      398
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_19.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_19.jpg",
+    "width": 321,
+    "height": 322,
+    "person_width": 193,
+    "person_height": 194,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "treading",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/036_2015 Department of Defense Warrior Games.jpg",
+    "source_sha256": "2952ef15733ed7bf5d2c2f98a5a622fd3551fc798bb2080f271131f256ff9831",
+    "source_person_box_xyxy": [
+      582,
+      181,
+      775,
+      375
+    ],
+    "crop_box_xyxy": [
+      518,
+      117,
+      839,
+      439
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_20.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_20.jpg",
+    "width": 372,
+    "height": 603,
+    "person_width": 240,
+    "person_height": 389,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "extended_pose_and_refraction",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/1100848702706211822.jpg",
+    "source_sha256": "e6e85b9d94fa887546da542b26f6401ce91b7d7b1fecfb393ae2bb1c1498543c",
+    "source_person_box_xyxy": [
+      138,
+      290,
+      378,
+      679
+    ],
+    "crop_box_xyxy": [
+      72,
+      183,
+      444,
+      786
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_21.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_21.jpg",
+    "width": 370,
+    "height": 1200,
+    "person_width": 239,
+    "person_height": 884,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/11K views \u00b7 227 reactions | Butterfly \ud83e\udd8b #swimming #swim #butterfly @ne\u0302u ba\u0323\u0302t | \u0110inh Thua\u0302\u0300n | Facebook.jpg",
+    "source_sha256": "8744d8a14ff8e3696de9d268b83ea5a07187d406dea456c1caa1bbf24825f487",
+    "source_person_box_xyxy": [
+      220,
+      316,
+      459,
+      1200
+    ],
+    "crop_box_xyxy": [
+      154,
+      0,
+      524,
+      1200
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_22.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_22.jpg",
+    "width": 736,
+    "height": 794,
+    "person_width": 488,
+    "person_height": 512,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/26388347813853387.jpg",
+    "source_sha256": "814e9046887660ef1150bda38e567e12f0989889addb094b1d026d7a48583476",
+    "source_person_box_xyxy": [
+      118,
+      463,
+      606,
+      975
+    ],
+    "crop_box_xyxy": [
+      0,
+      322,
+      736,
+      1116
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_23.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_23.jpg",
+    "width": 704,
+    "height": 381,
+    "person_width": 608,
+    "person_height": 246,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/30 iPhone Wallpapers That Celebrate Swimming.jpg",
+    "source_sha256": "c9115851867c114b6f085301ab3ccf1b5cd57e6e23d6eaddb2509ff921122938",
+    "source_person_box_xyxy": [
+      40,
+      539,
+      648,
+      785
+    ],
+    "crop_box_xyxy": [
+      0,
+      472,
+      704,
+      853
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_25.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_25.jpg",
+    "width": 335,
+    "height": 1215,
+    "person_width": 207,
+    "person_height": 784,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "asymmetric_crawl_and_leg_refraction",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/395964992244582638.jpg",
+    "source_sha256": "f3bad7a56b14332481573f034acd07a1a0526f1aeccc5ef430ff90504dfe8e9f",
+    "source_person_box_xyxy": [
+      259,
+      266,
+      466,
+      1050
+    ],
+    "crop_box_xyxy": [
+      195,
+      35,
+      530,
+      1250
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_26.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_26.jpg",
+    "width": 247,
+    "height": 754,
+    "person_width": 119,
+    "person_height": 559,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/431290101827879902.jpg",
+    "source_sha256": "269e113f4d55c5414ef55481f73c132b20d849a288a70f17985c80c4e89ef0b8",
+    "source_person_box_xyxy": [
+      126,
+      157,
+      245,
+      716
+    ],
+    "crop_box_xyxy": [
+      62,
+      0,
+      309,
+      754
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_27.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_27.jpg",
+    "width": 269,
+    "height": 1083,
+    "person_width": 141,
+    "person_height": 793,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/446137906854076131.jpg",
+    "source_sha256": "17ab9c37f2855139023e9f5276900b16502660c4376dcd3475afd1c5c5d06e0a",
+    "source_person_box_xyxy": [
+      311,
+      241,
+      452,
+      1034
+    ],
+    "crop_box_xyxy": [
+      247,
+      0,
+      516,
+      1083
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_28.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_28.jpg",
+    "width": 736,
+    "height": 540,
+    "person_width": 573,
+    "person_height": 356,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/463589355388531311.jpg",
+    "source_sha256": "93cbcd875d82d8736aaa92c57129a79e089b70ec03c378dcbccca3785d46ca4a",
+    "source_person_box_xyxy": [
+      45,
+      142,
+      618,
+      498
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      736,
+      540
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_29.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_29.jpg",
+    "width": 564,
+    "height": 290,
+    "person_width": 412,
+    "person_height": 162,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/54043264259003847.jpg",
+    "source_sha256": "276fc26dc3aa9cde439d2fa6c5e6938f5e21a9bec64104b35cc321372683546e",
+    "source_person_box_xyxy": [
+      110,
+      199,
+      522,
+      361
+    ],
+    "crop_box_xyxy": [
+      0,
+      135,
+      564,
+      425
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_30.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_30.jpg",
+    "width": 735,
+    "height": 901,
+    "person_width": 647,
+    "person_height": 747,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/547609635939121471.jpg",
+    "source_sha256": "bd59009df4be4649573d1c8957b0cac01f11d9e6cbd7a4156920a0a08d09072a",
+    "source_person_box_xyxy": [
+      2,
+      105,
+      649,
+      852
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      735,
+      901
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_31.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_31.jpg",
+    "width": 736,
+    "height": 981,
+    "person_width": 476,
+    "person_height": 645,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/605382374955764403.jpg",
+    "source_sha256": "6279fc69f4d69f2503130c1c8d10c61427f0fc90f7d3ad300184851b860c3d0d",
+    "source_person_box_xyxy": [
+      43,
+      196,
+      519,
+      841
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      736,
+      981
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_32.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_32.jpg",
+    "width": 736,
+    "height": 920,
+    "person_width": 551,
+    "person_height": 709,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/741757001132938055.jpg",
+    "source_sha256": "78472ebe9cf277b6c9bfef0a27948696fe12b0bed924c57fd29c9d812d4554f7",
+    "source_person_box_xyxy": [
+      80,
+      133,
+      631,
+      842
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      736,
+      920
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_33.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_33.jpg",
+    "width": 549,
+    "height": 456,
+    "person_width": 354,
+    "person_height": 294,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/829999406307358280.jpg",
+    "source_sha256": "ff32f0aeaa4cccb8c951bbf8be0a740f1bdf161821a37b848a69aedf6b27becb",
+    "source_person_box_xyxy": [
+      242,
+      205,
+      596,
+      499
+    ],
+    "crop_box_xyxy": [
+      91,
+      124,
+      640,
+      580
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_35.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_35.jpg",
+    "width": 736,
+    "height": 763,
+    "person_width": 489,
+    "person_height": 492,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/928093435720920471.jpg",
+    "source_sha256": "324837d744d0ebcdf5d0d9a00f1060c4074c4d37911577667f870e027a58a169",
+    "source_person_box_xyxy": [
+      0,
+      610,
+      489,
+      1102
+    ],
+    "crop_box_xyxy": [
+      0,
+      341,
+      736,
+      1104
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_36.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_36.jpg",
+    "width": 572,
+    "height": 784,
+    "person_width": 572,
+    "person_height": 658,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/928656385683819931.jpg",
+    "source_sha256": "68621980d62151fd1afc534de44f847cd511d96c07b10748cea260125783f0d3",
+    "source_person_box_xyxy": [
+      0,
+      126,
+      572,
+      784
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      572,
+      784
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_37.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_37.jpg",
+    "width": 735,
+    "height": 275,
+    "person_width": 563,
+    "person_height": 147,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Aerial top view of woman in swimming pool water from above, tropical vacation holiday concept.jpg",
+    "source_sha256": "23f5464fc8a0271b20dc31887aab93d6ab2f7e1c3efbbd1a35bfc2677f64cf1e",
+    "source_person_box_xyxy": [
+      88,
+      133,
+      651,
+      280
+    ],
+    "crop_box_xyxy": [
+      0,
+      69,
+      735,
+      344
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_38.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_38.jpg",
+    "width": 555,
+    "height": 202,
+    "person_width": 358,
+    "person_height": 74,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Butterfly stroke.jpg",
+    "source_sha256": "811b14df6d320f8b37e1e16247132c03913a9bdfabc7b4684c993bfc3f0da54e",
+    "source_person_box_xyxy": [
+      259,
+      58,
+      617,
+      132
+    ],
+    "crop_box_xyxy": [
+      160,
+      0,
+      715,
+      202
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_40.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_40.jpg",
+    "width": 294,
+    "height": 192,
+    "person_width": 166,
+    "person_height": 64,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Dreamy outdoor pools in England to visit now.jpg",
+    "source_sha256": "6c4442a89a6169bb90ee4be7e8fff4d770f1b181272c872ad9c02e305592c2b7",
+    "source_person_box_xyxy": [
+      294,
+      260,
+      460,
+      324
+    ],
+    "crop_box_xyxy": [
+      230,
+      196,
+      524,
+      388
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_41.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_41.jpg",
+    "width": 555,
+    "height": 309,
+    "person_width": 358,
+    "person_height": 181,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Floating Person Water.jpg",
+    "source_sha256": "21343f00dcd32662b70adcc66125e3bc460c3dfc4eef29a15c1a43c8ac46fac5",
+    "source_person_box_xyxy": [
+      201,
+      113,
+      559,
+      294
+    ],
+    "crop_box_xyxy": [
+      102,
+      49,
+      657,
+      358
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_42.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_42.jpg",
+    "width": 736,
+    "height": 295,
+    "person_width": 614,
+    "person_height": 167,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Incredible photos of Olympic swimmers at the peak of their fitness.jpg",
+    "source_sha256": "22437c0b68cc89195b4ebe3bffd0d558deb72f125a77ea7741ef96a8f331d4ce",
+    "source_person_box_xyxy": [
+      115,
+      67,
+      729,
+      234
+    ],
+    "crop_box_xyxy": [
+      0,
+      3,
+      736,
+      298
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_43.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_43.jpg",
+    "width": 713,
+    "height": 1045,
+    "person_width": 460,
+    "person_height": 674,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Is Swimming Good For Shoulder Injuries?.jpg",
+    "source_sha256": "5bcd373559e7dddfd39bd4fd2372b35a4b3b1bc059d7a5cf28b1ee4457b8e504",
+    "source_person_box_xyxy": [
+      261,
+      256,
+      721,
+      930
+    ],
+    "crop_box_xyxy": [
+      23,
+      59,
+      736,
+      1104
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_44.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_44.jpg",
+    "width": 274,
+    "height": 400,
+    "person_width": 264,
+    "person_height": 279,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/MLB News, Scores, Standings & Stats.jpg",
+    "source_sha256": "e6e17578d1cbb18646d3d7a1b90c6f8d18de8899ccf5d314be929b822ebfc2f7",
+    "source_person_box_xyxy": [
+      4,
+      70,
+      268,
+      349
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      274,
+      400
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_45.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_45.jpg",
+    "width": 736,
+    "height": 319,
+    "person_width": 680,
+    "person_height": 191,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Master the Butterfly Stroke | Swimming Technique & Power Tip.jpg",
+    "source_sha256": "7716fe081849529d8c34f06930f88da89100aa8d3169a7b70803a63e87b35236",
+    "source_person_box_xyxy": [
+      26,
+      574,
+      706,
+      765
+    ],
+    "crop_box_xyxy": [
+      0,
+      510,
+      736,
+      829
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_46.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_46.jpg",
+    "width": 735,
+    "height": 603,
+    "person_width": 619,
+    "person_height": 451,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Ocean Girl Aesthetic | Summer Escape.jpg",
+    "source_sha256": "ea755ef6140eef1bb71384c4d34924acd70b47bc178c65c2e759a8e381d99de3",
+    "source_person_box_xyxy": [
+      83,
+      146,
+      702,
+      597
+    ],
+    "crop_box_xyxy": [
+      0,
+      0,
+      735,
+      603
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_47.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_47.jpg",
+    "width": 625,
+    "height": 622,
+    "person_width": 403,
+    "person_height": 401,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "asymmetric_pose_and_translucent_water",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Playing mermaid.jpg",
+    "source_sha256": "8c44d08dbc2f25bc3c7f3a6d6faf2bdd7477271caeffb8da827e16f4d6df1465",
+    "source_person_box_xyxy": [
+      212,
+      317,
+      615,
+      718
+    ],
+    "crop_box_xyxy": [
+      101,
+      206,
+      726,
+      828
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_48.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_48.jpg",
+    "width": 736,
+    "height": 451,
+    "person_width": 513,
+    "person_height": 291,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Relaxing Pool Floating & Active Recovery | Summer Wellness Vibes.jpg",
+    "source_sha256": "ded193142396e68515b0b826b41c8657e6529d6e9c7e37399673df493ca4e173",
+    "source_person_box_xyxy": [
+      136,
+      266,
+      649,
+      557
+    ],
+    "crop_box_xyxy": [
+      0,
+      186,
+      736,
+      637
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_49.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_49.jpg",
+    "width": 735,
+    "height": 431,
+    "person_width": 618,
+    "person_height": 278,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Summer Beach Workout \u2013 Staying Fit on Vacation.jpg",
+    "source_sha256": "4faa37b28a1614c2e2bb860e6b333d5f715269a52ba21e10ddd97bc011fe3c47",
+    "source_person_box_xyxy": [
+      59,
+      105,
+      677,
+      383
+    ],
+    "crop_box_xyxy": [
+      0,
+      28,
+      735,
+      459
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_50.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_50.jpg",
+    "width": 736,
+    "height": 329,
+    "person_width": 614,
+    "person_height": 201,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "butterfly_pose_and_water_crossing",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Swimming is fun and helps me keep myself fit you\u2026.jpg",
+    "source_sha256": "bb2fdf27bc64ac873ee9b03cc2a5f18f665e967344876878edde7281be96a5d3",
+    "source_person_box_xyxy": [
+      47,
+      199,
+      661,
+      400
+    ],
+    "crop_box_xyxy": [
+      0,
+      135,
+      736,
+      464
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_52.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_52.jpg",
+    "width": 398,
+    "height": 445,
+    "person_width": 257,
+    "person_height": 341,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "treading",
+    "surface_label": "underwater_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/The Ultimate Guide To Swimming Butterfly.jpg",
+    "source_sha256": "f3296e2aca5024c11af787b8ed1bb2399ca1b99aaeeb34cb8d6c4976f4d78ed2",
+    "source_person_box_xyxy": [
+      269,
+      54,
+      526,
+      395
+    ],
+    "crop_box_xyxy": [
+      198,
+      0,
+      596,
+      445
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_53.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_53.jpg",
+    "width": 735,
+    "height": 415,
+    "person_width": 492,
+    "person_height": 268,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "underwater_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/Underwater Streamline Mechanics | Core Engagement & Hydrodynamic Form.jpg",
+    "source_sha256": "b983a4fe31f3a184fc2fd515cc7f6bbbb25a33e1ffe05d08c266993bc82d1c0b",
+    "source_person_box_xyxy": [
+      95,
+      146,
+      587,
+      414
+    ],
+    "crop_box_xyxy": [
+      0,
+      72,
+      735,
+      487
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_54.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_54.jpg",
+    "width": 2395,
+    "height": 1424,
+    "person_width": 1545,
+    "person_height": 919,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "swimming",
+    "surface_label": "underwater_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/adult-beautiful-woman-black-swimsuit-swims-blue-pool-leisure-vacation-time-bird-s-eye-view-pool-top-view.jpg",
+    "source_sha256": "aa8ce82c19e8269c32b357bbc7e26f7096312f992def4f5213698c46d1dd7431",
+    "source_person_box_xyxy": [
+      1724,
+      1087,
+      3269,
+      2006
+    ],
+    "crop_box_xyxy": [
+      1299,
+      834,
+      3694,
+      2258
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_56.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_56.jpg",
+    "width": 4807,
+    "height": 4016,
+    "person_width": 3101,
+    "person_height": 3516,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/high-angle-swimmer-with-cap-goggles-posing-while-swimming-water.jpg",
+    "source_sha256": "bb954b39644ee78ab05de7a04fb110f048a18abe89097087f7eba3ffb694371a",
+    "source_person_box_xyxy": [
+      1305,
+      439,
+      4406,
+      3955
+    ],
+    "crop_box_xyxy": [
+      452,
+      0,
+      5259,
+      4016
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_57.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_57.jpg",
+    "width": 338,
+    "height": 248,
+    "person_width": 210,
+    "person_height": 120,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "auxiliary_pose_or_water_texture",
+    "split": "train",
+    "source_domain": "pool_or_other",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/istock_929952650_woman_floating_pool_preview.jpg",
+    "source_sha256": "b63071beaec52693113726f1d8573f33c3ce58ab44060739dab05228f245ddee",
+    "source_person_box_xyxy": [
+      230,
+      118,
+      440,
+      238
+    ],
+    "crop_box_xyxy": [
+      166,
+      54,
+      504,
+      302
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  },
+  {
+    "filename": "desktop_aux_58.jpg",
+    "path": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/combined_seadronessee_desktop_allphotos_v2_20261019/auxiliary_crops/desktop_aux_58.jpg",
+    "width": 1387,
+    "height": 1319,
+    "person_width": 895,
+    "person_height": 851,
+    "role": "auxiliary_pose_or_refraction",
+    "contribution": "open_water_refraction_and_pose",
+    "split": "train",
+    "source_domain": "open_water",
+    "pose_label": "floating",
+    "surface_label": "surface_view",
+    "source": "/home/cvl_project_ss26_dumitriu/Desktop/training dataset/wide-shot-person-wearing-pink-white-swimsuit-swimming-clear-sea.jpg",
+    "source_sha256": "1ed3df375720d3c2212eae4772a03d94666ed73e9fa95b9b167b5f2ac30837e2",
+    "source_person_box_xyxy": [
+      1515,
+      1371,
+      2410,
+      2222
+    ],
+    "crop_box_xyxy": [
+      1269,
+      1137,
+      2656,
+      2456
+    ],
+    "limitations": "Not a verified example of drone-scale partial submersion; pool/domain cues are captioned honestly."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "total": 336,
+  "status_counts": {
+    "reject": 316,
+    "reference_only": 20
+  },
+  "core_training_pairs": 0,
+  "reference_masks": 2,
+  "method": "contact-sheet screen of all source photos; native-size review of named near misses",
+  "note": "Unknown means not visually established; it must not be interpreted as absent or present."
+}

@@ -1,0 +1,35 @@
+{
+  "mode": "builtin_imagegen_precise_object_edit",
+  "purpose": "Visual target edits adding realistic partial submersion and correcting swimmer-water interaction.",
+  "provenance_note": "These are external image edits of Stage A evaluation images. They are not raw outputs from the locally trained SDXL LoRA checkpoint and must not be used as evidence that the checkpoint learned submersion.",
+  "generation_constraints": {
+    "preserve_scene": true,
+    "localized_edit": "swimmer and immediately adjacent water",
+    "partial_submersion": "head, shoulders, and upper back above water; waterline across torso/hips; legs beneath translucent water",
+    "anatomy": "one connected person, exactly two arms and two legs, no life jacket",
+    "forbidden": [
+      "dry floating body",
+      "pasted cutout",
+      "halo",
+      "rectangular patch",
+      "extra, missing, or fused limbs",
+      "blur",
+      "grain",
+      "text",
+      "watermark"
+    ]
+  },
+  "prompt": "Use case: precise-object-edit. Asset type: photorealistic drone-training image. Input image: edit target. Preserve the complete aerial photograph exactly: same ocean, coastline, rocks/waves, lighting, camera angle, framing, swimmer location, pose direction, and drone-scale size. Change only the swimmer and water immediately touching the swimmer. Correct the person to complete connected natural anatomy, exactly two arms and two legs, no life jacket. Make the body genuinely intersect the water surface: head, shoulders, and part of upper back above water; waterline crossing mid torso and hips; both legs visibly beneath translucent water at lower contrast with mild refraction; natural wavelets crossing and partly occluding hips and legs; subtle attached wake. No dry floating body, pasted cutout, halo, rectangular patch, extra/missing/fused limbs, blur, grain, changes elsewhere, text, or watermark.",
+  "items": [
+    {"source": "../images/candidate_00.jpg", "output": "candidate_00_submerged.png"},
+    {"source": "../images/candidate_01.jpg", "output": "candidate_01_submerged.png"},
+    {"source": "../images/candidate_02.jpg", "output": "candidate_02_submerged.png"},
+    {"source": "../images/candidate_03.jpg", "output": "candidate_03_submerged.png"},
+    {"source": "../images/candidate_04.jpg", "output": "candidate_04_submerged.png"},
+    {"source": "../images/candidate_05.jpg", "output": "candidate_05_submerged.png"},
+    {"source": "../images/candidate_06.jpg", "output": "candidate_06_submerged.png"},
+    {"source": "../images/candidate_07.jpg", "output": "candidate_07_submerged.png"},
+    {"source": "../images/candidate_08.jpg", "output": "candidate_08_submerged.png"},
+    {"source": "../images/candidate_09.jpg", "output": "candidate_09_submerged.png"}
+  ]
+}

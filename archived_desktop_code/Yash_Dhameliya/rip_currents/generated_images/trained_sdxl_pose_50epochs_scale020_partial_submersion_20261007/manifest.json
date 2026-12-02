@@ -1,0 +1,25 @@
+{
+  "source_run": "generated_images/trained_sdxl_pose_50epochs_scale020_test_20261007",
+  "method": "pose-guided GrabCut silhouette + pose-aware submersion",
+  "final_swimmer_length_px": 90,
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 4107,
+      "pose": "freestyle_left",
+      "patch_tint": 0.39
+    },
+    {
+      "candidate": 1,
+      "seed": 14114,
+      "pose": "freestyle_right",
+      "patch_tint": 1.86
+    },
+    {
+      "candidate": 2,
+      "seed": 24121,
+      "pose": "breaststroke",
+      "patch_tint": 1.07
+    }
+  ]
+}

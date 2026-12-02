@@ -1,0 +1,114 @@
+{
+  "dataset_name": "Realistic Submerged Swimmer Benchmark (RipVIS Open Water)",
+  "pipeline_description": "Authentic SeaDronesSee & MOBDrone swimmer crops seamlessly blended into RipVIS open ocean plates. Head/vest dry in sunlight outside water; legs submerged with Beer-Lambert optical depth attenuation.",
+  "total_samples": 4,
+  "classes": [
+    "swimmer_in_water"
+  ],
+  "samples": [
+    {
+      "id": 0,
+      "filename": "realistic_submerged_0000.jpg",
+      "preview": "preview_realistic_submerged_0000.jpg",
+      "label_file": "realistic_submerged_0000.txt",
+      "crop_source": "crop_21933_4463.png",
+      "is_flipped": false,
+      "ripvis_background": "video_19_frames_frame_0024.jpg",
+      "center_xy": [
+        551,
+        170
+      ],
+      "bbox_px": [
+        514,
+        119,
+        589,
+        221
+      ],
+      "yolo_norm": [
+        0.28724,
+        0.157407,
+        0.039062,
+        0.094444
+      ],
+      "target_h": 102
+    },
+    {
+      "id": 1,
+      "filename": "realistic_submerged_0001.jpg",
+      "preview": "preview_realistic_submerged_0001.jpg",
+      "label_file": "realistic_submerged_0001.txt",
+      "crop_source": "crop_21934_4463.png",
+      "is_flipped": true,
+      "ripvis_background": "video_22_frames_frame_0048.jpg",
+      "center_xy": [
+        1082,
+        274
+      ],
+      "bbox_px": [
+        996,
+        218,
+        1169,
+        330
+      ],
+      "yolo_norm": [
+        0.563802,
+        0.253704,
+        0.090104,
+        0.103704
+      ],
+      "target_h": 112
+    },
+    {
+      "id": 2,
+      "filename": "realistic_submerged_0002.jpg",
+      "preview": "preview_realistic_submerged_0002.jpg",
+      "label_file": "realistic_submerged_0002.txt",
+      "crop_source": "crop_21935_4463.png",
+      "is_flipped": false,
+      "ripvis_background": "video_19_frames_frame_0000.jpg",
+      "center_xy": [
+        1120,
+        582
+      ],
+      "bbox_px": [
+        1082,
+        534,
+        1158,
+        630
+      ],
+      "yolo_norm": [
+        0.583333,
+        0.538889,
+        0.039583,
+        0.088889
+      ],
+      "target_h": 96
+    },
+    {
+      "id": 3,
+      "filename": "realistic_submerged_0003.jpg",
+      "preview": "preview_realistic_submerged_0003.jpg",
+      "label_file": "realistic_submerged_0003.txt",
+      "crop_source": "crop_21936_4463.png",
+      "is_flipped": true,
+      "ripvis_background": "video_106_frames_frame_0012.jpg",
+      "center_xy": [
+        806,
+        221
+      ],
+      "bbox_px": [
+        779,
+        170,
+        833,
+        272
+      ],
+      "yolo_norm": [
+        0.419792,
+        0.20463,
+        0.028125,
+        0.094444
+      ],
+      "target_h": 102
+    }
+  ]
+}

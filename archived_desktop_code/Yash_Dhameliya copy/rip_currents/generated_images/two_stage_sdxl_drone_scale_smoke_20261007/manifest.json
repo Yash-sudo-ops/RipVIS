@@ -1,0 +1,31 @@
+{
+  "pipeline": "SDXL ControlNet img2img anatomy -> pose-aware submersion",
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "controlnet": "xinsir/controlnet-openpose-sdxl-1.0",
+  "prompt": "photorealistic nadir drone photo of one adult full-body freestyle swimmer, face-down horizontal swimming pose, complete connected torso, exactly two natural arms and two complete separated legs, correct shoulders elbows hips knees ankles, dark fitted swimsuit, ocean water",
+  "negative_prompt": "life jacket, flotation device, curled body, fetal pose, sitting, standing, cropped, missing limb, extra limb, fused legs, disconnected body, malformed anatomy, doll, CGI, illustration, text",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    1432,
+    297
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 2026,
+      "patch_tint": 23.76
+    },
+    {
+      "candidate": 1,
+      "seed": 12033,
+      "patch_tint": 19.96
+    },
+    {
+      "candidate": 2,
+      "seed": 22040,
+      "patch_tint": 17.79
+    }
+  ]
+}

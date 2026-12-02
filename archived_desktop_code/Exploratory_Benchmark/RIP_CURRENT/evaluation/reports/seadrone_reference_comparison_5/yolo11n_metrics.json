@@ -1,0 +1,182 @@
+[
+  {
+    "sample": 0,
+    "method": "A | GitHub Poisson",
+    "full_yolo11n": 0.6524,
+    "zoom_yolo11n": 0.6012,
+    "bbox_xywh": [
+      772,
+      245,
+      134,
+      115
+    ]
+  },
+  {
+    "sample": 0,
+    "method": "B | contact harmonized",
+    "full_yolo11n": 0.6455,
+    "zoom_yolo11n": 0.5948,
+    "bbox_xywh": [
+      772,
+      245,
+      134,
+      115
+    ]
+  },
+  {
+    "sample": 0,
+    "method": "C | temporal frame 7",
+    "full_yolo11n": 0.4443,
+    "zoom_yolo11n": 0.7581,
+    "bbox_xywh": [
+      244,
+      230,
+      134,
+      115
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "A | GitHub Poisson",
+    "full_yolo11n": 0.0978,
+    "zoom_yolo11n": 0.8248,
+    "bbox_xywh": [
+      239,
+      284,
+      144,
+      91
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "B | contact harmonized",
+    "full_yolo11n": 0.0619,
+    "zoom_yolo11n": 0.8554,
+    "bbox_xywh": [
+      239,
+      285,
+      144,
+      90
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "C | temporal frame 7",
+    "full_yolo11n": 0.1117,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      586,
+      420,
+      144,
+      90
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "A | GitHub Poisson",
+    "full_yolo11n": 0.1679,
+    "zoom_yolo11n": 0.1988,
+    "bbox_xywh": [
+      253,
+      279,
+      139,
+      74
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "B | contact harmonized",
+    "full_yolo11n": 0.1398,
+    "zoom_yolo11n": 0.125,
+    "bbox_xywh": [
+      253,
+      279,
+      139,
+      74
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "C | temporal frame 7",
+    "full_yolo11n": 0.2519,
+    "zoom_yolo11n": 0.0901,
+    "bbox_xywh": [
+      625,
+      293,
+      139,
+      74
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "A | GitHub Poisson",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      257,
+      302,
+      152,
+      61
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "B | contact harmonized",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      257,
+      302,
+      152,
+      61
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "C | temporal frame 7",
+    "full_yolo11n": 0.5151,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      775,
+      308,
+      152,
+      61
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "A | GitHub Poisson",
+    "full_yolo11n": 0.0714,
+    "zoom_yolo11n": 0.7218,
+    "bbox_xywh": [
+      227,
+      250,
+      89,
+      124
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "B | contact harmonized",
+    "full_yolo11n": 0.0683,
+    "zoom_yolo11n": 0.7392,
+    "bbox_xywh": [
+      227,
+      250,
+      89,
+      124
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "C | temporal frame 7",
+    "full_yolo11n": 0.4002,
+    "zoom_yolo11n": 0.4298,
+    "bbox_xywh": [
+      236,
+      1146,
+      89,
+      124
+    ]
+  }
+]

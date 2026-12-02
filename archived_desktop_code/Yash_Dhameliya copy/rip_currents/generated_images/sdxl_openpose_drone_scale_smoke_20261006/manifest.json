@@ -1,0 +1,105 @@
+{
+  "mode": "sdxl",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": "xinsir/controlnet-openpose-sdxl-1.0",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "prompt": "photorealistic nadir drone photo, one small adult freestyle swimmer face-down mostly underwater, complete connected anatomy, natural joints, exactly two arms and two legs, dark fitted swimsuit, head and shoulders at surface, waist and complete legs visible through translucent teal water, ripples",
+  "negative_prompt": "life jacket, life vest, flotation device, standing, vertical person, diving through air, flying, missing arm, missing leg, extra arm, extra leg, fused limbs, disconnected limbs, amputated, malformed anatomy, doll, mannequin, insect, bird, manta ray, cartoon, CGI, illustration, text, watermark",
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    1432,
+    297
+  ],
+  "joints": [
+    [
+      318.260009765625,
+      512.0
+    ],
+    [
+      371.1000061035156,
+      512.0
+    ],
+    [
+      410.7300109863281,
+      460.3900146484375
+    ],
+    [
+      353.4800109863281,
+      401.4100036621094
+    ],
+    [
+      296.239990234375,
+      427.2099914550781
+    ],
+    [
+      410.7300109863281,
+      563.6099853515625
+    ],
+    [
+      498.7900085449219,
+      629.9600219726562
+    ],
+    [
+      564.8400268554688,
+      589.4099731445312
+    ],
+    [
+      556.030029296875,
+      484.3500061035156
+    ],
+    [
+      639.6900024414062,
+      475.1400146484375
+    ],
+    [
+      727.760009765625,
+      464.0799865722656
+    ],
+    [
+      556.030029296875,
+      539.6500244140625
+    ],
+    [
+      644.0999755859375,
+      552.5499877929688
+    ],
+    [
+      727.760009765625,
+      563.6099853515625
+    ],
+    [
+      311.6499938964844,
+      499.1000061035156
+    ],
+    [
+      311.6499938964844,
+      524.9000244140625
+    ],
+    [
+      318.260009765625,
+      480.6700134277344
+    ],
+    [
+      318.260009765625,
+      543.3300170898438
+    ]
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 2026,
+      "patch_tint": 21.03
+    },
+    {
+      "candidate": 1,
+      "seed": 12033,
+      "patch_tint": 22.28
+    },
+    {
+      "candidate": 2,
+      "seed": 22040,
+      "patch_tint": 19.84
+    }
+  ]
+}

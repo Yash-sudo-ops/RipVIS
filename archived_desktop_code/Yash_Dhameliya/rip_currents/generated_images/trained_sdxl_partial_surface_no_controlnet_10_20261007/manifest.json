@@ -1,0 +1,91 @@
+{
+  "pipeline": "plain SDXL img2img + trained LoRA; text-only anatomy",
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "anatomy_masks": false,
+  "stage_3": "preserve full model-generated centre; match and feather only outer water border",
+  "lora_path": "trained_models/sdxl_pose_bulk_50epochs_20261007/lora",
+  "lora_scale": 0.2,
+  "negative_prompt": "fully underwater, deep underwater, dry body on top of water, pasted cutout, floating above water, life jacket, cropped, missing limb, extra limb, fused limb, disconnected limb, malformed anatomy, duplicate, close-up, CGI, illustration, text",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame": "video_106_frames_frame_0000.jpg",
+  "center": [
+    694,
+    319
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 9107,
+      "text_pose": "freestyle_left",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, freestyle crawl, left arm reaching forward, right arm sweeping beside hip",
+      "edge_error": 0.621
+    },
+    {
+      "candidate": 1,
+      "seed": 19114,
+      "text_pose": "freestyle_right",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, freestyle crawl, right arm reaching forward, left arm sweeping beside hip",
+      "edge_error": 0.587
+    },
+    {
+      "candidate": 2,
+      "seed": 29121,
+      "text_pose": "freestyle_recovery",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, front crawl, one bent elbow recovering above water, opposite arm forward underwater",
+      "edge_error": 0.609
+    },
+    {
+      "candidate": 3,
+      "seed": 39128,
+      "text_pose": "breaststroke_pull",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, breaststroke pull, both elbows bent outward, hands sweeping toward chest",
+      "edge_error": 0.614
+    },
+    {
+      "candidate": 4,
+      "seed": 49135,
+      "text_pose": "breaststroke_kick",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, breaststroke glide, arms forward, two frog-kick legs bent outward",
+      "edge_error": 0.622
+    },
+    {
+      "candidate": 5,
+      "seed": 59142,
+      "text_pose": "butterfly",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, butterfly stroke, both arms entering water ahead of shoulders, separated dolphin-kick legs",
+      "edge_error": 0.561
+    },
+    {
+      "candidate": 6,
+      "seed": 69149,
+      "text_pose": "streamline",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, streamline glide, both arms beyond head, long torso, two straight separated legs",
+      "edge_error": 0.625
+    },
+    {
+      "candidate": 7,
+      "seed": 79156,
+      "text_pose": "sidestroke",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, sidestroke, lower arm forward, upper arm at torso, scissor kick",
+      "edge_error": 0.579
+    },
+    {
+      "candidate": 8,
+      "seed": 89163,
+      "text_pose": "prone_kick",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, relaxed prone swimming, arms gently spread, two separated flutter-kick legs",
+      "edge_error": 0.557
+    },
+    {
+      "candidate": 9,
+      "seed": 99170,
+      "text_pose": "freestyle_breath",
+      "prompt": "photorealistic nadir drone photo, small adult swimmer at ocean surface, face down, correct full-body anatomy, dark swimwear, no life jacket, head upper back and one arm above surface, hips and legs underwater, ripples crossing torso, refracted underwater limbs, attached wake, front crawl breathing stroke, head turned slightly, one arm forward, other elbow raised",
+      "edge_error": 0.708
+    }
+  ]
+}

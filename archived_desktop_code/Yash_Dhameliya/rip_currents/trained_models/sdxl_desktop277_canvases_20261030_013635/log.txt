@@ -1,0 +1,76 @@
+[train] step 25/1500 loss=0.13224 elapsed=1.2m peak_vram=8.0GB
+[train] step 50/1500 loss=0.11197 elapsed=2.4m peak_vram=8.0GB
+[train] step 75/1500 loss=0.10504 elapsed=3.6m peak_vram=8.0GB
+[train] step 100/1500 loss=0.14056 elapsed=4.8m peak_vram=8.0GB
+[eval] step 100: val_loss=0.12036 best=0.12036@100
+[train] step 125/1500 loss=0.12368 elapsed=7.2m peak_vram=8.0GB
+[train] step 150/1500 loss=0.15611 elapsed=8.4m peak_vram=8.0GB
+[train] step 175/1500 loss=0.06600 elapsed=9.6m peak_vram=8.0GB
+[train] step 200/1500 loss=0.14372 elapsed=10.8m peak_vram=8.0GB
+[eval] step 200: val_loss=0.12008 best=0.12008@200
+[train] step 225/1500 loss=0.11269 elapsed=13.2m peak_vram=8.0GB
+[train] step 250/1500 loss=0.13998 elapsed=14.4m peak_vram=8.0GB
+[train] step 275/1500 loss=0.14700 elapsed=15.6m peak_vram=8.0GB
+[train] step 300/1500 loss=0.11031 elapsed=16.8m peak_vram=8.0GB
+[eval] step 300: val_loss=0.11982 best=0.11982@300
+[train] step 325/1500 loss=0.14551 elapsed=19.2m peak_vram=8.0GB
+[train] step 350/1500 loss=0.10257 elapsed=20.4m peak_vram=8.0GB
+[train] step 375/1500 loss=0.12382 elapsed=21.6m peak_vram=8.0GB
+[train] step 400/1500 loss=0.17344 elapsed=22.8m peak_vram=8.0GB
+[eval] step 400: val_loss=0.11971 best=0.11971@400
+[train] step 425/1500 loss=0.14844 elapsed=25.2m peak_vram=8.0GB
+[train] step 450/1500 loss=0.11971 elapsed=26.4m peak_vram=8.0GB
+[train] step 475/1500 loss=0.11984 elapsed=27.6m peak_vram=8.0GB
+[train] step 500/1500 loss=0.11940 elapsed=28.7m peak_vram=8.0GB
+[eval] step 500: val_loss=0.11960 best=0.11960@500
+[train] step 525/1500 loss=0.18827 elapsed=31.2m peak_vram=8.0GB
+[train] step 550/1500 loss=0.12072 elapsed=32.4m peak_vram=8.0GB
+[train] step 575/1500 loss=0.13932 elapsed=33.5m peak_vram=8.0GB
+[train] step 600/1500 loss=0.10348 elapsed=34.7m peak_vram=8.0GB
+[eval] step 600: val_loss=0.11948 best=0.11948@600
+[train] step 625/1500 loss=0.15696 elapsed=37.2m peak_vram=8.0GB
+[train] step 650/1500 loss=0.14896 elapsed=38.4m peak_vram=8.0GB
+[train] step 675/1500 loss=0.12373 elapsed=39.5m peak_vram=8.0GB
+[train] step 700/1500 loss=0.09978 elapsed=40.7m peak_vram=8.0GB
+[eval] step 700: val_loss=0.11944 best=0.11944@700
+[train] step 725/1500 loss=0.11007 elapsed=43.2m peak_vram=8.0GB
+[train] step 750/1500 loss=0.13796 elapsed=44.4m peak_vram=8.0GB
+[train] step 775/1500 loss=0.13288 elapsed=45.6m peak_vram=8.0GB
+[train] step 800/1500 loss=0.11600 elapsed=46.8m peak_vram=8.0GB
+[eval] step 800: val_loss=0.11934 best=0.11934@800
+[train] step 825/1500 loss=0.12120 elapsed=49.2m peak_vram=8.0GB
+[train] step 850/1500 loss=0.08820 elapsed=50.4m peak_vram=8.0GB
+[train] step 875/1500 loss=0.14872 elapsed=51.6m peak_vram=8.0GB
+[train] step 900/1500 loss=0.17085 elapsed=52.8m peak_vram=8.0GB
+[eval] step 900: val_loss=0.11931 best=0.11931@900
+[train] step 925/1500 loss=0.15031 elapsed=55.2m peak_vram=8.0GB
+[train] step 950/1500 loss=0.10528 elapsed=56.4m peak_vram=8.0GB
+[train] step 975/1500 loss=0.12716 elapsed=57.6m peak_vram=8.0GB
+[train] step 1000/1500 loss=0.13906 elapsed=58.7m peak_vram=8.0GB
+[eval] step 1000: val_loss=0.11929 best=0.11929@1000
+[train] step 1025/1500 loss=0.13396 elapsed=61.1m peak_vram=8.0GB
+[train] step 1050/1500 loss=0.10019 elapsed=62.3m peak_vram=8.0GB
+[train] step 1075/1500 loss=0.11829 elapsed=63.5m peak_vram=8.0GB
+[train] step 1100/1500 loss=0.12061 elapsed=64.7m peak_vram=8.0GB
+[eval] step 1100: val_loss=0.11924 best=0.11924@1100
+[train] step 1125/1500 loss=0.11928 elapsed=67.1m peak_vram=8.0GB
+[train] step 1150/1500 loss=0.11750 elapsed=68.3m peak_vram=8.0GB
+[train] step 1175/1500 loss=0.11131 elapsed=69.5m peak_vram=8.0GB
+[train] step 1200/1500 loss=0.15328 elapsed=70.7m peak_vram=8.0GB
+[eval] step 1200: val_loss=0.11917 best=0.11917@1200
+[train] step 1225/1500 loss=0.10425 elapsed=73.1m peak_vram=8.0GB
+[train] step 1250/1500 loss=0.14112 elapsed=74.3m peak_vram=8.0GB
+[train] step 1275/1500 loss=0.14298 elapsed=75.5m peak_vram=8.0GB
+[train] step 1300/1500 loss=0.13714 elapsed=76.7m peak_vram=8.0GB
+[eval] step 1300: val_loss=0.11916 best=0.11916@1300
+[train] step 1325/1500 loss=0.05619 elapsed=79.1m peak_vram=8.0GB
+[train] step 1350/1500 loss=0.15525 elapsed=80.3m peak_vram=8.0GB
+[train] step 1375/1500 loss=0.12857 elapsed=81.5m peak_vram=8.0GB
+[train] step 1400/1500 loss=0.11579 elapsed=82.7m peak_vram=8.0GB
+[eval] step 1400: val_loss=0.11915 best=0.11915@1400
+[train] step 1425/1500 loss=0.14067 elapsed=85.1m peak_vram=8.0GB
+[train] step 1450/1500 loss=0.10615 elapsed=86.3m peak_vram=8.0GB
+[train] step 1475/1500 loss=0.09701 elapsed=87.5m peak_vram=8.0GB
+[train] step 1500/1500 loss=0.13529 elapsed=88.6m peak_vram=8.0GB
+[eval] step 1500: val_loss=0.11917 best=0.11915@1400
+[done] best adapter=trained_models/sdxl_desktop277_canvases_20261030_013635/lora

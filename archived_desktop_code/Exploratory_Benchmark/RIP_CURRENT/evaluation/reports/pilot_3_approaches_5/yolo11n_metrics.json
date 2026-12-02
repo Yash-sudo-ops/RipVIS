@@ -1,0 +1,182 @@
+[
+  {
+    "sample": 0,
+    "method": "A GitHub Poisson",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      1110,
+      400,
+      55,
+      88
+    ]
+  },
+  {
+    "sample": 0,
+    "method": "B Poisson + wake",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      1110,
+      400,
+      55,
+      88
+    ]
+  },
+  {
+    "sample": 0,
+    "method": "C temporal frame 7",
+    "full_yolo11n": 0.6058,
+    "zoom_yolo11n": 0.463,
+    "bbox_xywh": [
+      871,
+      536,
+      65,
+      105
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "A GitHub Poisson",
+    "full_yolo11n": 0.0554,
+    "zoom_yolo11n": 0.2309,
+    "bbox_xywh": [
+      305,
+      192,
+      66,
+      103
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "B Poisson + wake",
+    "full_yolo11n": 0.2443,
+    "zoom_yolo11n": 0.1352,
+    "bbox_xywh": [
+      305,
+      192,
+      66,
+      103
+    ]
+  },
+  {
+    "sample": 1,
+    "method": "C temporal frame 7",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.4312,
+    "bbox_xywh": [
+      1794,
+      1300,
+      43,
+      102
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "A GitHub Poisson",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.4342,
+    "bbox_xywh": [
+      236,
+      243,
+      77,
+      116
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "B Poisson + wake",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.3102,
+    "bbox_xywh": [
+      236,
+      243,
+      77,
+      116
+    ]
+  },
+  {
+    "sample": 2,
+    "method": "C temporal frame 7",
+    "full_yolo11n": 0.0785,
+    "zoom_yolo11n": 0.0988,
+    "bbox_xywh": [
+      2474,
+      1292,
+      32,
+      68
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "A GitHub Poisson",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.2433,
+    "bbox_xywh": [
+      190,
+      178,
+      84,
+      96
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "B Poisson + wake",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.2222,
+    "bbox_xywh": [
+      190,
+      178,
+      84,
+      96
+    ]
+  },
+  {
+    "sample": 3,
+    "method": "C temporal frame 7",
+    "full_yolo11n": 0.0589,
+    "zoom_yolo11n": 0.0,
+    "bbox_xywh": [
+      799,
+      545,
+      146,
+      108
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "A GitHub Poisson",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.0846,
+    "bbox_xywh": [
+      243,
+      211,
+      75,
+      111
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "B Poisson + wake",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.1042,
+    "bbox_xywh": [
+      243,
+      211,
+      75,
+      111
+    ]
+  },
+  {
+    "sample": 4,
+    "method": "C temporal frame 7",
+    "full_yolo11n": 0.0,
+    "zoom_yolo11n": 0.7872,
+    "bbox_xywh": [
+      1810,
+      1259,
+      71,
+      71
+    ]
+  }
+]

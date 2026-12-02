@@ -1,0 +1,496 @@
+{
+  "pipeline": "two-pass native SDXL inpaint + trained LoRA",
+  "base_model": "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+  "controlnet": null,
+  "openpose": false,
+  "pose_maps": false,
+  "pose_detector_for_post_generation_mask_only": "models/yolo11m-pose.pt",
+  "anatomy_aware_water_mask": true,
+  "person_masks": false,
+  "edit_region": "broad non-anatomical water region",
+  "surface_refine_strength": 0.28,
+  "reference_water_rise": 0.0,
+  "anatomy_sharpen": 0.12,
+  "surface_refine_enabled": true,
+  "surface_refine_prompt": "same swimmer, same pose and connected anatomy; head, shoulders and upper back clearly above water; a visible wave crest crosses in front of the waist; translucent moving ocean water overlaps the hips and legs; both complete legs remain visible underwater with refraction and lower contrast; photorealistic surface ripples",
+  "postprocess": "broad anatomy-aligned water pass; preserve first-pass pixels outside that mask; mild unsharp inside interaction region; restore RipVIS outside it",
+  "lora_path": "trained_models/sdxl_submerged_lifejacket_pose_diverse_continued_pilot_retry_20261016/lora",
+  "lora_scale": 0.9,
+  "life_jacket_requested": false,
+  "pose_variant_prompts": true,
+  "pose_offset": 5,
+  "seed_stride": 997,
+  "testing_profile": "candidate09",
+  "reference_mask_source": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_sources/reference_masks_candidate09/edit_regions/candidate_09.png",
+  "negative_prompt": "pasted, floating above water, entire body above water, fully dry body, dry legs, water behind the whole body, cropped body, missing limbs, extra limbs, fused limbs, disconnected limbs, malformed anatomy, duplicate person, CGI, illustration, blur, noise",
+  "generation_size": 1024,
+  "final_swimmer_length_px": 90,
+  "frame_stride": 8,
+  "frame_name_filter": null,
+  "all_ripvis_videos": true,
+  "reference_fixed_spot": false,
+  "frames": [
+    "video_106_frames_frame_0000.jpg",
+    "video_106_frames_frame_0012.jpg",
+    "video_106_frames_frame_0024.jpg",
+    "video_106_frames_frame_0036.jpg",
+    "video_106_frames_frame_0048.jpg",
+    "video_19_frames_frame_0000.jpg",
+    "video_19_frames_frame_0012.jpg",
+    "video_19_frames_frame_0024.jpg",
+    "video_19_frames_frame_0036.jpg",
+    "video_19_frames_frame_0048.jpg",
+    "video_22_frames_frame_0000.jpg",
+    "video_22_frames_frame_0012.jpg",
+    "video_22_frames_frame_0024.jpg",
+    "video_22_frames_frame_0036.jpg",
+    "video_22_frames_frame_0048.jpg",
+    "video_24_frames_frame_0000.jpg",
+    "video_24_frames_frame_0012.jpg",
+    "video_24_frames_frame_0024.jpg",
+    "video_24_frames_frame_0036.jpg",
+    "video_24_frames_frame_0048.jpg",
+    "video_7_frames_frame_0000.jpg",
+    "video_7_frames_frame_0012.jpg",
+    "video_7_frames_frame_0024.jpg",
+    "video_7_frames_frame_0036.jpg",
+    "video_7_frames_frame_0048.jpg",
+    "video_90_frames_frame_0000.jpg",
+    "video_90_frames_frame_0012.jpg",
+    "video_90_frames_frame_0024.jpg",
+    "video_90_frames_frame_0036.jpg",
+    "video_90_frames_frame_0048.jpg",
+    "video_91_frames_frame_0000.jpg",
+    "video_91_frames_frame_0012.jpg",
+    "video_91_frames_frame_0024.jpg",
+    "video_91_frames_frame_0036.jpg",
+    "video_91_frames_frame_0048.jpg",
+    "video_94_frames_frame_0000.jpg",
+    "video_94_frames_frame_0012.jpg",
+    "video_94_frames_frame_0024.jpg",
+    "video_94_frames_frame_0036.jpg",
+    "video_94_frames_frame_0048.jpg"
+  ],
+  "candidates": [
+    {
+      "candidate": 0,
+      "seed": 112345,
+      "text_pose": "breaststroke_glide",
+      "prompt": "Breaststroke: both arms extended ahead, legs together in a glide.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.093,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.866,
+        "center": [
+          652,
+          570
+        ],
+        "axes": [
+          36,
+          39
+        ],
+        "complete_arms": true,
+        "complete_legs": true,
+        "leg_joints": [
+          [
+            480,
+            546
+          ],
+          [
+            447,
+            533
+          ],
+          [
+            529,
+            592
+          ],
+          [
+            399,
+            548
+          ],
+          [
+            510,
+            653
+          ],
+          [
+            318,
+            571
+          ]
+        ],
+        "shoulders": [
+          603,
+          538
+        ],
+        "hips": [
+          463,
+          539
+        ],
+        "knees": [
+          464,
+          570
+        ],
+        "ankles": [
+          414,
+          612
+        ],
+        "water_mask_aligned": true,
+        "refined_leg_joint_shift_px": 20.1,
+        "refine_preserved_legs": true
+      },
+      "frame": "video_106_frames_frame_0000.jpg",
+      "center": [
+        1197,
+        216
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "seed": 113342,
+      "text_pose": "sidestroke_left",
+      "prompt": "Left sidestroke: one arm leading, the other pulling, legs scissoring.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.201,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.901,
+        "center": [
+          534,
+          477
+        ],
+        "axes": [
+          32,
+          44
+        ],
+        "complete_arms": true,
+        "complete_legs": true,
+        "leg_joints": [
+          [
+            457,
+            552
+          ],
+          [
+            430,
+            516
+          ],
+          [
+            486,
+            595
+          ],
+          [
+            383,
+            514
+          ],
+          [
+            523,
+            652
+          ],
+          [
+            339,
+            579
+          ]
+        ],
+        "shoulders": [
+          516,
+          503
+        ],
+        "hips": [
+          444,
+          534
+        ],
+        "knees": [
+          434,
+          555
+        ],
+        "ankles": [
+          431,
+          616
+        ],
+        "water_mask_aligned": true,
+        "refined_leg_joint_shift_px": 9.7,
+        "refine_preserved_legs": true
+      },
+      "frame": "video_19_frames_frame_0036.jpg",
+      "center": [
+        837,
+        554
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "seed": 114339,
+      "text_pose": "sidestroke_right",
+      "prompt": "Right sidestroke: one arm leading, the other pulling, legs scissoring.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.003,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.938,
+        "center": [
+          497,
+          470
+        ],
+        "axes": [
+          60,
+          35
+        ],
+        "complete_arms": true,
+        "complete_legs": true,
+        "leg_joints": [
+          [
+            541,
+            561
+          ],
+          [
+            497,
+            566
+          ],
+          [
+            521,
+            643
+          ],
+          [
+            491,
+            650
+          ],
+          [
+            510,
+            638
+          ],
+          [
+            488,
+            645
+          ]
+        ],
+        "shoulders": [
+          502,
+          486
+        ],
+        "hips": [
+          519,
+          564
+        ],
+        "knees": [
+          506,
+          646
+        ],
+        "ankles": [
+          499,
+          642
+        ],
+        "water_mask_aligned": true,
+        "refined_leg_joint_shift_px": 11.5,
+        "refine_preserved_legs": true
+      },
+      "frame": "video_24_frames_frame_0012.jpg",
+      "center": [
+        649,
+        204
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "seed": 115336,
+      "text_pose": "crawl_recovery",
+      "prompt": "Front crawl: one elbow recovering above water, opposite hand extended.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.003,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.822,
+        "center": [
+          617,
+          551
+        ],
+        "axes": [
+          37,
+          39
+        ],
+        "complete_arms": true,
+        "complete_legs": true,
+        "leg_joints": [
+          [
+            480,
+            583
+          ],
+          [
+            448,
+            601
+          ],
+          [
+            426,
+            557
+          ],
+          [
+            375,
+            592
+          ],
+          [
+            400,
+            507
+          ],
+          [
+            367,
+            525
+          ]
+        ],
+        "shoulders": [
+          567,
+          575
+        ],
+        "hips": [
+          464,
+          592
+        ],
+        "knees": [
+          401,
+          575
+        ],
+        "ankles": [
+          384,
+          516
+        ],
+        "water_mask_aligned": true,
+        "refined_leg_joint_shift_px": 23.3,
+        "refine_preserved_legs": true
+      },
+      "frame": "video_7_frames_frame_0048.jpg",
+      "center": [
+        508,
+        848
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "seed": 116333,
+      "text_pose": "crawl_kick",
+      "prompt": "Front crawl: both arms reaching forward, legs flutter kicking underwater.. Overhead drone photo of one adult swimming horizontally in dark swimwear. Complete natural head, torso, two arms and two legs. Head and shoulders above water; a wave crosses the waist. Hips and legs visible underwater through clear ripples. Sharp realistic skin and water.",
+      "edge_error": 0.004,
+      "face_protection": {
+        "detected": true,
+        "confidence": 0.87,
+        "center": [
+          394,
+          604
+        ],
+        "axes": [
+          30,
+          43
+        ],
+        "complete_arms": true,
+        "complete_legs": true,
+        "leg_joints": [
+          [
+            555,
+            550
+          ],
+          [
+            538,
+            522
+          ],
+          [
+            581,
+            547
+          ],
+          [
+            548,
+            497
+          ],
+          [
+            643,
+            534
+          ],
+          [
+            620,
+            467
+          ]
+        ],
+        "shoulders": [
+          436,
+          583
+        ],
+        "hips": [
+          546,
+          536
+        ],
+        "knees": [
+          564,
+          522
+        ],
+        "ankles": [
+          631,
+          500
+        ],
+        "water_mask_aligned": true,
+        "refined_leg_joint_shift_px": 22.6,
+        "refine_preserved_legs": true
+      },
+      "frame": "video_91_frames_frame_0024.jpg",
+      "center": [
+        1338,
+        804
+      ],
+      "swimmer_length_px": 81,
+      "lora_scale": 0.9,
+      "mask": {
+        "center": [
+          504,
+          506
+        ],
+        "angle_deg": -14.8,
+        "axes": [
+          355,
+          219
+        ]
+      }
+    }
+  ]
+}

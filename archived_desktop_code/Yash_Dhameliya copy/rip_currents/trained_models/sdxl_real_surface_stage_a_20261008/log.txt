@@ -1,0 +1,21 @@
+[train] step 25/400 loss=0.24456 elapsed=0.4m peak_vram=6.0GB
+[train] step 50/400 loss=0.23199 elapsed=0.7m peak_vram=6.0GB
+[train] step 75/400 loss=0.21173 elapsed=1.1m peak_vram=6.0GB
+[train] step 100/400 loss=0.21559 elapsed=1.4m peak_vram=6.0GB
+[eval] step 100: val_loss=0.22876 best=0.22876@100
+[train] step 125/400 loss=0.11793 elapsed=1.8m peak_vram=6.0GB
+[train] step 150/400 loss=0.19992 elapsed=2.1m peak_vram=6.0GB
+[train] step 175/400 loss=0.17361 elapsed=2.4m peak_vram=6.0GB
+[train] step 200/400 loss=0.11373 elapsed=2.8m peak_vram=6.0GB
+[eval] step 200: val_loss=0.21155 best=0.21155@200
+[train] step 225/400 loss=0.20436 elapsed=3.2m peak_vram=6.0GB
+[train] step 250/400 loss=0.16559 elapsed=3.5m peak_vram=6.0GB
+[train] step 275/400 loss=0.22377 elapsed=3.8m peak_vram=6.0GB
+[train] step 300/400 loss=0.16514 elapsed=4.2m peak_vram=6.0GB
+[eval] step 300: val_loss=0.18509 best=0.18509@300
+[train] step 325/400 loss=0.16481 elapsed=4.5m peak_vram=6.0GB
+[train] step 350/400 loss=0.14110 elapsed=4.9m peak_vram=6.0GB
+[train] step 375/400 loss=0.15127 elapsed=5.2m peak_vram=6.0GB
+[train] step 400/400 loss=0.16184 elapsed=5.5m peak_vram=6.0GB
+[eval] step 400: val_loss=0.17753 best=0.17753@400
+[done] best adapter=trained_models/sdxl_real_surface_stage_a_20261008/lora

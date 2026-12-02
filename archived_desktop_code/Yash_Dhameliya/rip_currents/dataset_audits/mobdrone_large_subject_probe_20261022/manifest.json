@@ -1,0 +1,97 @@
+{
+  "source": "https://zenodo.org/records/5996890/files/MOBDrone_videos.zip",
+  "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+  "policy": "review only; no training approval from box size alone",
+  "items": [
+    {
+      "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+      "frame": 44,
+      "bbox": [
+        1062.67,
+        193.99,
+        182.63,
+        45.79
+      ],
+      "crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_large_subject_probe_20261022/DJI_0804_0003_10m_frame_000044.jpg",
+      "crop_box": [
+        943,
+        139,
+        1364,
+        294
+      ],
+      "approved_for_training": false
+    },
+    {
+      "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+      "frame": 48,
+      "bbox": [
+        1035.67,
+        230.99,
+        223.63,
+        50.81
+      ],
+      "crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_large_subject_probe_20261022/DJI_0804_0003_10m_frame_000048.jpg",
+      "crop_box": [
+        890,
+        170,
+        1404,
+        342
+      ],
+      "approved_for_training": false
+    },
+    {
+      "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+      "frame": 52,
+      "bbox": [
+        1050.67,
+        273.99,
+        203.63,
+        52.81
+      ],
+      "crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_large_subject_probe_20261022/DJI_0804_0003_10m_frame_000052.jpg",
+      "crop_box": [
+        918,
+        210,
+        1386,
+        390
+      ],
+      "approved_for_training": false
+    },
+    {
+      "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+      "frame": 87,
+      "bbox": [
+        1014.8,
+        681.51,
+        188.6,
+        80.89
+      ],
+      "crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_large_subject_probe_20261022/DJI_0804_0003_10m_frame_000087.jpg",
+      "crop_box": [
+        892,
+        584,
+        1325,
+        859
+      ],
+      "approved_for_training": false
+    },
+    {
+      "video": "video_split_fullhd/DJI_0804_0003_10m.mp4",
+      "frame": 90,
+      "bbox": [
+        1010.8,
+        713.51,
+        186.6,
+        79.89
+      ],
+      "crop": "/home/cvl_project_ss26_dumitriu/Desktop/Yash_Dhameliya/rip_currents/dataset_audits/mobdrone_large_subject_probe_20261022/DJI_0804_0003_10m_frame_000090.jpg",
+      "crop_box": [
+        889,
+        617,
+        1318,
+        889
+      ],
+      "approved_for_training": false
+    }
+  ]
+}

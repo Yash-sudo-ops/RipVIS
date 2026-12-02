@@ -1,0 +1,22 @@
+{
+  "sds_train_000_10195.jpg": "Nadir drone photograph of one adult swimmer sculling at the ocean surface, complete connected anatomy, no life jacket, head and chest above water, hips and legs beneath crossing waves.",
+  "sds_train_000_10211.jpg": "Nadir drone photograph of one adult surface swimmer with both arms spread, complete connected anatomy, no life jacket, upper torso above water and legs occluded beneath rippled water.",
+  "sds_train_000_10254.jpg": "Nadir drone photograph of one adult freestyle swimmer, one recovery arm raised and the other in water, no life jacket, complete body intersecting disturbed water.",
+  "sds_train_000_10265.jpg": "Nadir drone photograph of one adult swimmer in a natural asymmetric stroke, complete anatomy, no life jacket, head visible and lower body refracted beneath waves.",
+  "sds_train_001_4839.jpg": "High drone photograph of one adult swimmer in dark red swimwear, complete horizontal body, no life jacket, torso at the surface and legs under translucent water.",
+  "sds_train_001_4842.jpg": "High drone photograph of one adult swimmer changing stroke, connected arms and legs, no life jacket, upper body above water and lower body partly submerged.",
+  "sds_train_001_5359.jpg": "High nadir drone photograph of one adult streamlined swimmer with both arms extended forward, complete anatomy, no life jacket, legs visible below calm translucent water.",
+  "sds_train_002_5393.jpg": "High nadir drone photograph of one adult swimmer with arms extended in front, complete connected anatomy, no life jacket, hips and legs beneath the surface.",
+  "sds_train_002_5427.jpg": "High nadir drone photograph of one adult swimmer in a long symmetrical stroke, two arms and two legs visible, no life jacket, water crossing the waist.",
+  "sds_train_002_5444.jpg": "High nadir drone photograph of one adult freestyle swimmer creating a narrow wake, complete anatomy, no life jacket, upper back above water and kicking legs submerged.",
+  "sds_train_002_5457.jpg": "High nadir drone photograph of one adult swimmer in an extended surface stroke, natural connected limbs, no life jacket, lower torso and legs refracted underwater.",
+  "sds_train_002_5529.jpg": "High nadir drone photograph of one adult swimmer with asymmetric extended arms and separated legs, no life jacket, waves crossing the complete body.",
+  "sds_train_002_5532.jpg": "High nadir drone photograph of one adult swimmer in a wide freestyle posture, complete natural anatomy, no life jacket, upper torso at surface and legs underwater.",
+  "sds_val_000_10428.jpg": "Nadir drone photograph of one adult swimmer in dark swimwear, complete elongated posture, no life jacket, head above water and hips and legs beneath murky waves.",
+  "sds_val_000_10444.jpg": "Nadir drone photograph of one adult surface swimmer in dark swimwear, connected full body, no life jacket, lower body softened and refracted by water.",
+  "sds_train_001_3462.jpg": "Oblique drone photograph of one adult active swimmer in a green top, no flotation device, arms at the surface and hips and legs visibly underwater.",
+  "sds_train_001_4301.jpg": "Oblique drone photograph of one adult freestyle swimmer in a red top, no life jacket, reaching arms above the surface and kicking legs below dark waves.",
+  "sds_val_000_3465.jpg": "Oblique drone photograph of one adult swimmer in a green top, no life jacket, upper back and arms above water with lower body occluded underwater.",
+  "sds_val_000_3499.jpg": "Oblique drone photograph of one adult swimmer reaching forward, no life jacket, head and shoulders above water and hips and legs beneath rolling waves.",
+  "sds_val_000_3512.jpg": "Oblique drone photograph of one adult active swimmer, no life jacket, one arm and upper torso at the surface with the rest of the body submerged."
+}

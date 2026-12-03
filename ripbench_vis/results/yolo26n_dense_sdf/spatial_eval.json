@@ -1,0 +1,170 @@
+{
+  "pred_json": "/home/cvl_project_ss26_dumitriu/Desktop/RipVIS/ripbench_vis/results/yolo26n_dense_sdf/spatial_preds.json",
+  "selected_conf": 0.08,
+  "frame_metrics": {
+    "AP50": 0.48986955963337553,
+    "AP75": 0.10250127931808395,
+    "AP50_95": 0.19882212593916473,
+    "P50": 0.5246042670337233,
+    "R50": 0.5107202680067001,
+    "F1_50": 0.5175691733152266,
+    "F2_50": 0.5134379630877004,
+    "TP50": 3049,
+    "FP50": 2763,
+    "FN50": 2921,
+    "avgF2_50_95": 0.23519803314023977
+  },
+  "vis_metrics": {
+    "VIS_AP50": 0.0,
+    "VIS_AP75": 0.0,
+    "VIS_AP50_95": 0.0,
+    "VIS_P50": 0.0,
+    "VIS_R50": 0.0,
+    "VIS_F2_50": 0.0,
+    "VIS_TP50": 0,
+    "VIS_FP50": 5812,
+    "VIS_FN50": 48,
+    "mean_pred_tracks_per_gt": 0.0,
+    "n_pred_tracks": 5812,
+    "n_gt_tracks": 48
+  },
+  "strata_at_best_conf": {
+    "motion:complex": {
+      "TP": 218,
+      "FP": 51,
+      "FN": 32,
+      "P": 0.8104,
+      "R": 0.872,
+      "F2": 0.8589
+    },
+    "motion:not_annotated": {
+      "TP": 0,
+      "FP": 175,
+      "FN": 0,
+      "P": 0.0,
+      "R": 0.0,
+      "F2": 0.0
+    },
+    "motion:pan_tilt": {
+      "TP": 13,
+      "FP": 18,
+      "FN": 12,
+      "P": 0.4194,
+      "R": 0.52,
+      "F2": 0.4962
+    },
+    "motion:shake": {
+      "TP": 206,
+      "FP": 100,
+      "FN": 18,
+      "P": 0.6732,
+      "R": 0.9196,
+      "F2": 0.8569
+    },
+    "motion:static": {
+      "TP": 1989,
+      "FP": 488,
+      "FN": 455,
+      "P": 0.803,
+      "R": 0.8138,
+      "F2": 0.8116
+    },
+    "motion:translation": {
+      "TP": 564,
+      "FP": 1613,
+      "FN": 2282,
+      "P": 0.2591,
+      "R": 0.1982,
+      "F2": 0.2079
+    },
+    "motion:zoom": {
+      "TP": 59,
+      "FP": 318,
+      "FN": 122,
+      "P": 0.1565,
+      "R": 0.326,
+      "F2": 0.2679
+    },
+    "sig:boundary_associated": {
+      "TP": 13,
+      "FP": 18,
+      "FN": 12,
+      "P": 0.4194,
+      "R": 0.52,
+      "F2": 0.4962
+    },
+    "sig:breaking_wave_gap": {
+      "TP": 579,
+      "FP": 633,
+      "FN": 1019,
+      "P": 0.4777,
+      "R": 0.3623,
+      "F2": 0.3807
+    },
+    "sig:dark_gap": {
+      "TP": 2416,
+      "FP": 1864,
+      "FN": 1813,
+      "P": 0.5645,
+      "R": 0.5713,
+      "F2": 0.5699
+    },
+    "sig:foam_plume": {
+      "TP": 10,
+      "FP": 42,
+      "FN": 77,
+      "P": 0.1923,
+      "R": 0.1149,
+      "F2": 0.125
+    },
+    "sig:none": {
+      "TP": 0,
+      "FP": 175,
+      "FN": 0,
+      "P": 0.0,
+      "R": 0.0,
+      "F2": 0.0
+    },
+    "sig:sediment_plume": {
+      "TP": 31,
+      "FP": 31,
+      "FN": 0,
+      "P": 0.5,
+      "R": 1.0,
+      "F2": 0.8333
+    },
+    "viewpoint:aerial_bird's eye": {
+      "TP": 1449,
+      "FP": 121,
+      "FN": 12,
+      "P": 0.9229,
+      "R": 0.9918,
+      "F2": 0.9772
+    },
+    "viewpoint:aerial_tilted": {
+      "TP": 817,
+      "FP": 1586,
+      "FN": 1071,
+      "P": 0.34,
+      "R": 0.4327,
+      "F2": 0.4103
+    },
+    "viewpoint:elevated_beachfront": {
+      "TP": 783,
+      "FP": 971,
+      "FN": 1838,
+      "P": 0.4464,
+      "R": 0.2987,
+      "F2": 0.3199
+    },
+    "viewpoint:water_level_beachfront": {
+      "TP": 0,
+      "FP": 85,
+      "FN": 0,
+      "P": 0.0,
+      "R": 0.0,
+      "F2": 0.0
+    },
+    "no_rip_fp_frame_rate": 0.022
+  }
+}
